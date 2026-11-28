@@ -225,7 +225,7 @@ export const ASPECTS = {
   },
   "basilisk-eye": {
     name: "Basilisk Eye",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "282",
     effects: { "kill-at-a-distance": { name: "Kill at a distance", bonus: 8 }}
   },
@@ -402,7 +402,7 @@ export const ASPECTS = {
   },
   "catoblepas-esophagus": {
     name: "Catoblepas Esophagus",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "282",
     effects: { "kill-or-harm-humans": { name: "Kill or harm humans", bonus: 7 } }
   },  
@@ -447,7 +447,7 @@ export const ASPECTS = {
   },
   "chimera-tongue": {
     name: "Chimera Tongue",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "282",
     effects: { "create-fire": { name: "Create fire", bonus: 8 } }
   },
@@ -667,19 +667,19 @@ export const ASPECTS = {
   },
   "dragon-eye": {
     name: "Dragon Eye",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "283",
     effects: { "protection-against-ghosts": { name: "Protection against ghosts", bonus: 8 } }
   },
   "dragon-heart": {
     name: "Dragon Heart",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "283",
     effects: { intellego: { name: "Intellego", bonus: 7 } }
   },
   "dragon-teeth": {
     name: "Dragon Teeth",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "283",
     effects: { invisibility: { name: "Invisibility", bonus: 6 } }
   },
@@ -852,7 +852,7 @@ export const ASPECTS = {
   },
   "griffin-feather": {
     name: "Griffin Feather",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "283",
     effects: { strength: { name: "Strength", bonus: 5 }, flying: { name: "Flying", bonus: 6} }
   },
@@ -933,7 +933,7 @@ export const ASPECTS = {
   },
   "hippogriff-liver": {
     name: "Hippogriff Liver",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "283",
     effects: { "freedom-from-restraints": { name: "Freedom from restraints", bonus: 5 }, flying: { name: "Flying", bonus: 6} }
   },
@@ -1010,7 +1010,7 @@ export const ASPECTS = {
   },
   "hydra-teeth": {
     name: "Hydra Teeth",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "284",
     effects: { creo: { name: "Creo", bonus: 6 }, regeneration: { name: "Regeneration", bonus: 8} }
   },
@@ -1164,13 +1164,13 @@ export const ASPECTS = {
   },
   "magnes-stone-female": {
     name: "Magnes Stone (Female)",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "284",
     effects: { invisibility: { name: "Invisibility", bonus: 2 }, purification: { name: "Purification", bonus: 3 } }
   },
   "magnes-stone-male": {
     name: "Magnes Stone (Male)",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "284",
     effects: { divination: { name: "Divination", bonus: 3 }, "control-iron": { name: "Control Iron", bonus: 7 } }
   },
@@ -1262,7 +1262,7 @@ export const ASPECTS = {
   },
   "myrmecoleon-exoskeleton": {
     name: "Myrmecoleon Exoskeleton",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "284",
     effects: { "deprivation-and-starvation": { name: "Deprivation and Starvation", bonus: 6 }}
   },
@@ -1356,7 +1356,7 @@ export const ASPECTS = {
   },
   "panther-of-virtues-hide": {
     name: "Panther of Virtue's Hide",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "284",
     effects: { "song-and-melodius-sounds": { name: "Sound and melodious sounds", bonus: 6 }}
   },
@@ -1368,7 +1368,7 @@ export const ASPECTS = {
   },
   "pelican-of-virtues-beak": {
     name: "Pelican of Virtue's Beak",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "284",
     effects: { "healing-and-nurturing": { name: "Healing and nurturing", bonus: 8 }}
   },
@@ -1388,7 +1388,7 @@ export const ASPECTS = {
   },
   "phoenix-ashes": {
     name: "Phoenix Ashes",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "284",
     effects: { "rejuvenation-and-regeneration": { name: "Rejuvenation and regeneration", bonus: 11 }}
   },
@@ -1481,7 +1481,7 @@ export const ASPECTS = {
   },
   "remora-of-virtues-fins": {
     name: "Remora of Virtue's Fins",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "284",
     effects: { "slow-or-halt-moving-a-object": { name: "Slow or halt a moving object", bonus: 7 }}
   },
@@ -1579,7 +1579,7 @@ export const ASPECTS = {
   },
   "salamander-of-virtues-skin": {
     name: "Salamander of Virtue's Skin",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "285",
     effects: { "extinguish-fire": { name: "Extinguish Fire", bonus: 8 }}
   },
@@ -1804,7 +1804,7 @@ export const ASPECTS = {
   },
   "true-purple": {
     name: "True Purple",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "285",
     effects: {
 		"control-people": { name: "Control People", bonus: 5 },
@@ -1820,7 +1820,7 @@ export const ASPECTS = {
   },
   "unicorn-horn": {
     name: "Unicorn Horn",
-    src: "ArM5 Definitive",
+    src: "ArM5Def",
     page: "285",
     effects: {
 		healing: { name: "Healing", bonus: 8 },
