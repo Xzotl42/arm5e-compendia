@@ -6,6 +6,10 @@
 
 - Reduced the length of some base effects' name so their filenames wouldn't cause errors on git clone.
 
+### Changes
+
+- Updated shapes and materials list with Definition edtion content (thanks @Arkandos)
+
 ## Version 1.2.7
 
 ### Compendia updates
