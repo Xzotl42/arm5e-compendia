@@ -223,6 +223,12 @@ export const ASPECTS = {
     page: "137",
     effects: { ignem: { name: "Ignem", bonus: 3 }, perdo: { name: "Perdo", bonus: 3 } }
   },
+  "basilisk-eye": {
+    name: "Basilisk Eye",
+    src: "ArM5Def",
+    page: "282",
+    effects: { "kill-at-a-distance": { name: "Kill at a distance", bonus: 8 }}
+  },
   basket: {
     name: "Basket",
     src: "HoH:MC",
@@ -394,6 +400,12 @@ export const ASPECTS = {
     page: "110",
     effects: { "versus-malign-corpus": { name: "Versus malign corpus", bonus: 3 } }
   },
+  "catoblepas-esophagus": {
+    name: "Catoblepas Esophagus",
+    src: "ArM5Def",
+    page: "282",
+    effects: { "kill-or-harm-humans": { name: "Kill or harm humans", bonus: 7 } }
+  },  
   "cedar-tree": {
     name: "Cedar tree",
     src: "HoH:MC",
@@ -432,6 +444,12 @@ export const ASPECTS = {
     src: "HoH:MC",
     page: "137",
     effects: { justice: { name: "Justice", bonus: 3 }, honesty: { name: "Honesty", bonus: 4 } }
+  },
+  "chimera-tongue": {
+    name: "Chimera Tongue",
+    src: "ArM5Def",
+    page: "282",
+    effects: { "create-fire": { name: "Create fire", bonus: 8 } }
   },
   cinnabar: {
     name: "Cinnabar",
@@ -647,6 +665,24 @@ export const ASPECTS = {
     page: "110",
     effects: { silence: { name: "Silence", bonus: 3 } }
   },
+  "dragon-eye": {
+    name: "Dragon Eye",
+    src: "ArM5Def",
+    page: "283",
+    effects: { "protection-against-ghosts": { name: "Protection against ghosts", bonus: 8 } }
+  },
+  "dragon-heart": {
+    name: "Dragon Heart",
+    src: "ArM5Def",
+    page: "283",
+    effects: { intellego: { name: "Intellego", bonus: 7 } }
+  },
+  "dragon-teeth": {
+    name: "Dragon Teeth",
+    src: "ArM5Def",
+    page: "283",
+    effects: { invisibility: { name: "Invisibility", bonus: 6 } }
+  },
   drum: {
     name: "Drum",
     src: "ArM5",
@@ -814,6 +850,12 @@ export const ASPECTS = {
     page: "110",
     effects: { necromancy: { name: "Necromancy", bonus: 4 } }
   },
+  "griffin-feather": {
+    name: "Griffin Feather",
+    src: "ArM5Def",
+    page: "283",
+    effects: { strength: { name: "Strength", bonus: 5 }, flying: { name: "Flying", bonus: 6} }
+  },
   hall: {
     name: "Hall",
     src: "ArM5",
@@ -889,6 +931,12 @@ export const ASPECTS = {
       "wearers-sight-bonus-to-affect": { name: "Wearer's sight, bonus to affect", bonus: 6 }
     }
   },
+  "hippogriff-liver": {
+    name: "Hippogriff Liver",
+    src: "ArM5Def",
+    page: "283",
+    effects: { "freedom-from-restraints": { name: "Freedom from restraints", bonus: 5 }, flying: { name: "Flying", bonus: 6} }
+  },
   hickory: {
     name: "Hickory",
     src: "HoH:MC",
@@ -960,6 +1008,12 @@ export const ASPECTS = {
     page: "110",
     effects: { "healing-wounds": { name: "Healing wounds", bonus: 2 } }
   },
+  "hydra-teeth": {
+    name: "Hydra Teeth",
+    src: "ArM5Def",
+    page: "284",
+    effects: { creo: { name: "Creo", bonus: 6 }, regeneration: { name: "Regeneration", bonus: 8} }
+  },
   "ink-of-hermes": {
     name: "Ink of Hermes",
     src: "TMRE",
@@ -985,7 +1039,7 @@ export const ASPECTS = {
     name: "Ivory",
     src: "HoH:MC",
     page: "137",
-    effects: { "healing-wounds": { name: "Healing wounds", bonus: 5 } }
+    effects: { healing: { name: "Healing", bonus: 5 } }
   },
   jade: { name: "Jade", src: "ArM5", page: "110", effects: { aquam: { name: "Aquam", bonus: 4 } } },
   jasper: {
@@ -993,7 +1047,7 @@ export const ASPECTS = {
     src: "ArM5",
     page: "110",
     effects: {
-      "healing-wounds": { name: "Healing wounds", bonus: 2 },
+      healing: { name: "Healing", bonus: 2 },
       "versus-demons": { name: "Versus demons", bonus: 2 }
     }
   },
@@ -1108,6 +1162,18 @@ export const ASPECTS = {
       "music-bonus-to-affect": { name: "Music, bonus to affect", bonus: 5 }
     }
   },
+  "magnes-stone-female": {
+    name: "Magnes Stone (Female)",
+    src: "ArM5Def",
+    page: "284",
+    effects: { invisibility: { name: "Invisibility", bonus: 2 }, purification: { name: "Purification", bonus: 3 } }
+  },
+  "magnes-stone-male": {
+    name: "Magnes Stone (Male)",
+    src: "ArM5Def",
+    page: "284",
+    effects: { divination: { name: "Divination", bonus: 3 }, "control-iron": { name: "Control Iron", bonus: 7 } }
+  },
   magnet: {
     name: "Magnet",
     src: "TMRE",
@@ -1193,6 +1259,12 @@ export const ASPECTS = {
       "display-images": { name: "Display images", bonus: 6 },
       illusions: { name: "Illusions", bonus: 7 }
     }
+  },
+  "myrmecoleon-exoskeleton": {
+    name: "Myrmecoleon Exoskeleton",
+    src: "ArM5Def",
+    page: "284",
+    effects: { "deprivation-and-starvation": { name: "Deprivation and Starvation", bonus: 6 }}
   },
   myrrh: {
     name: "Myrrh",
@@ -1282,11 +1354,23 @@ export const ASPECTS = {
       "faerie-emotions-bonus-to-affect": { name: "Faerie emotions, bonus to affect", bonus: 6 }
     }
   },
+  "panther-of-virtues-hide": {
+    name: "Panther of Virtue's Hide",
+    src: "ArM5Def",
+    page: "284",
+    effects: { "song-and-melodius-sounds": { name: "Sound and melodious sounds", bonus: 6 }}
+  },
   pearl: {
     name: "Pearl",
     src: "ArM5",
     page: "110",
     effects: { "detect-of-eliminate-poisons": { name: "Detect of eliminate poisons", bonus: 5 } }
+  },
+  "pelican-of-virtues-beak": {
+    name: "Pelican of Virtue's Beak",
+    src: "ArM5Def",
+    page: "284",
+    effects: { "healing-and-nurturing": { name: "Healing and nurturing", bonus: 8 }}
   },
   pepper: {
     name: "Pepper",
@@ -1301,6 +1385,12 @@ export const ASPECTS = {
     effects: {
       "protection-against-nightmares": { name: "Protection against nightmares", bonus: 3 }
     }
+  },
+  "phoenix-ashes": {
+    name: "Phoenix Ashes",
+    src: "ArM5Def",
+    page: "284",
+    effects: { "rejuvenation-and-regeneration": { name: "Rejuvenation and regeneration", bonus: 11 }}
   },
   phylactery: {
     name: "Phylactery",
@@ -1329,8 +1419,8 @@ export const ASPECTS = {
       light: { name: "Light", bonus: 3 }
     }
   },
-  "pitch-fork": {
-    name: "Pitch fork",
+  pitchfork: {
+    name: "Pitchfork",
     src: "HoH:MC",
     page: "137",
     effects: { "gathering-reaped-grain": { name: "Gathering reaped grain", bonus: 2 } }
@@ -1351,7 +1441,10 @@ export const ASPECTS = {
     name: "Poplar, white",
     src: "HoH:MC",
     page: "137",
-    effects: { divination: { name: "Divination", bonus: 3 } }
+    effects: {
+		divination: { name: "Divination", bonus: 3 },
+		mind: {name: "Mind", bonus: 4 }
+	}
   },
   "pure-honey": {
     name: "Pure Honey",
@@ -1385,6 +1478,12 @@ export const ASPECTS = {
     src: "TMRE",
     page: "33",
     effects: { perdo: { name: "Perdo", bonus: 1 }, war: { name: "War", bonus: 4 } }
+  },
+  "remora-of-virtues-fins": {
+    name: "Remora of Virtue's Fins",
+    src: "ArM5Def",
+    page: "284",
+    effects: { "slow-or-halt-moving-a-object": { name: "Slow or halt a moving object", bonus: 7 }}
   },
   rhodocrosite: {
     name: "Rhodocrosite",
@@ -1460,7 +1559,7 @@ export const ASPECTS = {
     src: "ArM5",
     page: "110",
     effects: {
-      "those-upon-it-bonus-to-affect": { name: "Those upon it, bonus to affect", bonus: 3 }
+      "affect-those-upon-it": { name: "Affect those upon it", bonus: 3 }
     }
   },
   saddle: {
@@ -1468,8 +1567,8 @@ export const ASPECTS = {
     src: "ArM5",
     page: "110",
     effects: {
-      "horse-bonus-to-affect": { name: "Horse, bonus to affect", bonus: 4 },
-      "riding-bonus-to-affect": { name: "Riding, bonus to affect", bonus: 7 }
+      "affect-horse": { name: "Affect horse", bonus: 4 },
+      "affect-riding": { name: "Affect riding", bonus: 7 }
     }
   },
   saffron: {
@@ -1477,6 +1576,12 @@ export const ASPECTS = {
     src: "TMRE",
     page: "33",
     effects: { "physical-strength": { name: "Physical strength", bonus: 4 } }
+  },
+  "salamander-of-virtues-skin": {
+    name: "Salamander of Virtue's Skin",
+    src: "ArM5Def",
+    page: "285",
+    effects: { "extinguish-fire": { name: "Extinguish Fire", bonus: 8 }}
   },
   sapphire: {
     name: "Sapphire",
@@ -1603,7 +1708,6 @@ export const ASPECTS = {
     src: "HoH:MC",
     page: "137",
     effects: {
-      "move-earth": { name: "Move earth", bonus: 2 },
       "move-or-destroy-earth": { name: "Move or destroy earth", bonus: 4 }
     }
   },
@@ -1698,11 +1802,31 @@ export const ASPECTS = {
     page: "137",
     effects: { building: { name: "Building", bonus: 2 } }
   },
+  "true-purple": {
+    name: "True Purple",
+    src: "ArM5Def",
+    page: "285",
+    effects: {
+		"control-people": { name: "Control People", bonus: 5 },
+		"rulership-and-authority": { name: "Rulership and authority", bonus: 7 },
+		royalty: { name: "Royalty", bonus: 10 }
+	}
+  },
   turquoise: {
     name: "Turquoise",
     src: "HoH:MC",
     page: "137",
     effects: { necromancy: { name: "Necromancy", bonus: 4 } }
+  },
+  "unicorn-horn": {
+    name: "Unicorn Horn",
+    src: "ArM5Def",
+    page: "285",
+    effects: {
+		healing: { name: "Healing", bonus: 8 },
+		"detect-poison": { name: "Detect poison", bonus: 10 },
+		fertility: { name: "Fertility", bonus: 11 }
+	}
   },
   vent: {
     name: "Vent",
