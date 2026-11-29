@@ -1,5 +1,5 @@
 {
-  "name": "Hurl a hard projectile with enough force to do +5 damage (range increment of 20 paces). (see desc)",
+  "name": "Create a magical shell which prevents Intellego spells  from learning any details about the magic",
   "type": "baseEffect",
   "img": "icons/commodities/materials/parchment-secrets.webp",
   "effects": [],
@@ -8,12 +8,12 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "arm5e",
-    "systemVersion": "3.0.0.11",
+    "systemVersion": "3.0.1.24",
     "createdTime": 1752302469202,
-    "modifiedTime": 1777107941865,
-    "lastModifiedBy": "6SdI10VpXHcBvx2J",
+    "modifiedTime": 1795940431754,
+    "lastModifiedBy": "CrnmQQhMqEaHWCMk",
     "exportSource": null
   },
   "ownership": {
@@ -23,7 +23,7 @@
   },
   "system": {
     "technique": {
-      "value": "re"
+      "value": "cr"
     },
     "technique-req": {
       "cr": false,
@@ -33,7 +33,7 @@
       "re": false
     },
     "form": {
-      "value": "te"
+      "value": "vi"
     },
     "form-req": {
       "an": false,
@@ -47,9 +47,9 @@
       "te": false,
       "vi": false
     },
-    "baseEffectDescription": "<p>This applies magical force to the projectile at the moment of casting, and the projectile then moves naturally.</p>",
-    "baseLevel": 5,
-    "description": "",
+    "baseEffectDescription": "",
+    "baseLevel": 1,
+    "description": "<p>Create a magical shell which prevents Intellego spells with a level less than or equal to its level, plus one magnitude from learning any details about the magic on the target.</p>",
     "source": "ArM5Def",
     "page": 0,
     "indexKey": "",
@@ -57,7 +57,7 @@
     "reviewer": "orneen",
     "credits": ""
   },
-  "_id": "iOGLRUqZxJXu11Kj",
+  "_id": "DKxaaeEqxBi65OWJ",
   "sort": 0,
-  "_key": "!items!iOGLRUqZxJXu11Kj"
+  "_key": "!items!DKxaaeEqxBi65OWJ"
 }

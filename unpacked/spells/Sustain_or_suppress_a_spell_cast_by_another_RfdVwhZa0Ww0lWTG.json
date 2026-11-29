@@ -1,5 +1,5 @@
 {
-  "name": "Hurl a hard projectile with enough force to do +10 damage (range increment of 20 paces). This applies magical force to the projectile at the moment of casting, and the projectile then moves naturally.",
+  "name": "Sustain or suppress a spell cast by another",
   "type": "baseEffect",
   "img": "icons/commodities/materials/parchment-secrets.webp",
   "effects": [],
@@ -8,12 +8,12 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "arm5e",
-    "systemVersion": "3.0.0.11",
+    "systemVersion": "3.0.1.24",
     "createdTime": 1752302469202,
-    "modifiedTime": 1777105098804,
-    "lastModifiedBy": "6SdI10VpXHcBvx2J",
+    "modifiedTime": 1795941028716,
+    "lastModifiedBy": "CrnmQQhMqEaHWCMk",
     "exportSource": null
   },
   "ownership": {
@@ -33,7 +33,7 @@
       "re": false
     },
     "form": {
-      "value": "te"
+      "value": "vi"
     },
     "form-req": {
       "an": false,
@@ -48,8 +48,8 @@
       "vi": false
     },
     "baseEffectDescription": "",
-    "baseLevel": 10,
-    "description": "",
+    "baseLevel": 1,
+    "description": "<p>Sustain or suppress a spell cast by another with level less than or equal to half the (level + 5 magnitudes) of the Vim spell. This guideline may be used to target the spell itself or the caster of the spells.</p>",
     "source": "ArM5Def",
     "page": 0,
     "indexKey": "",
@@ -57,7 +57,7 @@
     "reviewer": "orneen",
     "credits": ""
   },
-  "_id": "ZOGaf0driltC3uzr",
+  "_id": "RfdVwhZa0Ww0lWTG",
   "sort": 0,
-  "_key": "!items!ZOGaf0driltC3uzr"
+  "_key": "!items!RfdVwhZa0Ww0lWTG"
 }
