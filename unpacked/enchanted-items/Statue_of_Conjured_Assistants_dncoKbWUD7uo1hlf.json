@@ -1,0 +1,142 @@
+{
+  "_id": "dncoKbWUD7uo1hlf",
+  "name": "Statue of Conjured Assistants",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The Statue of Conjured Assistants is a small marble statue of a man. The statue is approximately the size of a person’s hand. This statue closely resembles one of the two statues in the Sanctum.</p>",
+    "source": "LH",
+    "page": 109,
+    "indexKey": "statue-of-conjured-assistants",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "Y5Shy0220B2QxqCe",
+          "sizeMultiplier": "small",
+          "materialBase": "base4",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Summon the Stony Servants",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "Y5Shy0220B2QxqCe",
+          "system": {
+            "description": "<p>This effect summons two specific spirits of the elements, Ferox and Fidelius (see <em>Realms of Power: Magic</em> @ArsBook[rop-magic.nONuvklnS6cyhciI#florae-and-fauni p=104 title=\"Realms of Power: Magic\"]{page 104}, and statistics provided later), to the location of the Statue of Conjured Assistants. Arcane connections to the spirits are incorporated into the item.</p>\n<p>(Effect Base 15, +4 Arcane connection, +2 Group; Modifications, +4 levels 8 Penetration, +3 levels 6 uses per day)</p>",
+            "source": "LH",
+            "page": 110,
+            "indexKey": "summon-the-stony-servants",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 8,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "iQKEIha30wHYO00R",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "legends-of-hermes",
+      "anchor": "statue-of-conjured-assistants",
+      "review": [
+        "Summon the Stony Servants: no base level printed"
+      ],
+      "line": 4468
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!dncoKbWUD7uo1hlf"
+}

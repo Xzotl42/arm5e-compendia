@@ -2,7 +2,65 @@
   "name": "Aristotelian Training",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/generalVirtue.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Artes Liberales (grammar, logic, rhetoric) +1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": 1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "kQxbgFRvhnIqMkZ7",
+      "origin": null,
+      "_key": "!items.effects!6QueeLCz6avyi522.kQxbgFRvhnIqMkZ7"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -12,9 +70,9 @@
     }
   },
   "system": {
-    "description": "<p>The character is trained in the New Aristotle, having received his instruction from a teacher using recently translated texts of Aristotle in preference to the normal curriculum. The character gains a +1 bonus on Artes Liberales rolls for grammar, logic, and rhetoric, as well as a +1 bonus when calculating Disputatio Totals (see <em>Art and Academe, </em>page 103,<em> </em>for details). A magus with this Virtue may add +1 to his Lab Totals if attempting to synthesize the New Aristotle with Magic Theory (as described on page 11 of <em>Art and Academe</em>). This Virtue is compatible with Puissant Artes Liberales.</p>",
+    "description": "<p>The character is trained in the New Aristotle, having received his instruction from a teacher using recently translated texts of Aristotle in preference to the normal curriculum. The character gains a +1 bonus on Artes Liberales rolls for grammar, logic, and rhetoric, as well as a +1 bonus when calculating Disputatio Totals (see <em>Art and Academe, </em>@ArsBook[art-and-academe.XsrsfQPkJQ8FIwrW p=103 title=\"Art & Academe\"]{page 103},<em> </em>for details). A magus with this Virtue may add +1 to his Lab Totals if attempting to synthesize the New Aristotle with Magic Theory (as described on @ArsBook[art-and-academe.giyngRst59eAo7Ba#the-hermetic-intellectual-landscape p=11 title=\"Art & Academe\"]{page 11} of <em>Art and Academe</em>). This Virtue is compatible with Puissant Artes Liberales.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 70,
     "type": "general",
     "impact": {
       "value": "minor"

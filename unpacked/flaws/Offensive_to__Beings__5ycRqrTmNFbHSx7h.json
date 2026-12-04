@@ -5,7 +5,7 @@
   "system": {
     "description": "<p>This Flaw is associated with one of six classes of beings: animals, mundane humans, divine beings, faeries, demons, or magical creatures. These last four include characters associated with the Divine, Faerie, Infernal, or Magic realm, respectively, through Supernatural Virtues or Flaws, as well as beings with Might.&nbsp;</p><p>Beings of the chosen category react badly to the character, as if he had The Gift, which makes them very uncomfortable around him and gives him a –3 to all social interaction rolls with them.&nbsp;</p><p>You may not take this Flaw more than once; characters who are Offensive to more than one kind of being should take Magical Air instead. Characters with The Gift may take this Flaw only if they have the Gentle Gift, which makes this type of being react to them negatively while others are unaffected. Characters with Magical Air may not take it at all.</p><p>If you are offensive to animals, animals with a Might score react in different ways. In general, those that react negatively to The Gift react negatively to you, while those that react positively do not, unless you actually have The Gift.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 139,
     "indexKey": "offensive-to-beings",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -17,7 +17,68 @@
     "tainted": false,
     "ownership": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Social rolls -3 vs chosen beings",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Note which class of beings reacts badly to you; tick this penalty on social rolls with them."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "NdAoUntca3HlJDJ5",
+      "origin": null,
+      "_key": "!items.effects!5ycRqrTmNFbHSx7h.NdAoUntca3HlJDJ5"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {

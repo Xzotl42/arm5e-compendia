@@ -1,0 +1,139 @@
+{
+  "_id": "PmHeuDHZLr4FaQ85",
+  "name": "The Wakeful Nightmare",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This terrible liquid, if consumed, forbids the body from entering slumber, denying the unfortunate victim his daily rejuvenation. The target stays awake until the duration of the effect ends. Fatigue levels may not be restored, and slowly the sleep deprivation will start to drive the target insane. After every three successive days without rest, the target loses an additional Fatigue level from exhaustion. Once all the target’s Fatigue is lost, she starts taking physical wounds as her body shuts down. Each time the character loses another Fatigue level, she takes 5 + stress die in damage. These wounds cannot heal naturally until the character fully rests.</p>",
+    "source": "MoH",
+    "page": 29,
+    "indexKey": "the-wakeful-nightmare",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "z1OqkdX8TaNffF5q",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Wakeful Nightmare",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "z1OqkdX8TaNffF5q",
+          "system": {
+            "description": "<p>This terrible liquid, if consumed, forbids the body from entering slumber, denying the unfortunate victim his daily rejuvenation. The target stays awake until the duration of the effect ends. Fatigue levels may not be restored, and slowly the sleep deprivation will start to drive the target insane. After every three successive days without rest, the target loses an additional Fatigue level from exhaustion. Once all the target’s Fatigue is lost, she starts taking physical wounds as her body shuts down. Each time the character loses another Fatigue level, she takes 5 + stress die in damage. These wounds cannot heal naturally until the character fully rests.</p><p>(Base 4, +1 Touch, +3 Moon)</p>",
+            "source": "MoH",
+            "page": 29,
+            "indexKey": "the-wakeful-nightmare",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moon"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "the-wakeful-nightmare",
+      "line": 2334
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!PmHeuDHZLr4FaQ85"
+}

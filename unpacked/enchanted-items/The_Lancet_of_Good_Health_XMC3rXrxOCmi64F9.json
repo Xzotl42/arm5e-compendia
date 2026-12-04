@@ -1,0 +1,139 @@
+{
+  "_id": "XMC3rXrxOCmi64F9",
+  "name": "The Lancet of Good Health",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Anyone whose blood is let by this sharp scalpel receives a +6 to any Disease Recovery rolls for a Moon’s Duration.</p>",
+    "source": "TME",
+    "page": 127,
+    "indexKey": "the-lancet-of-good-health",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "ihSSF0z2Tzz1JkLE",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Lancet of Good Health",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "ihSSF0z2Tzz1JkLE",
+          "system": {
+            "description": "<p>Anyone whose blood is let by this sharp scalpel receives a +6 to any Disease Recovery rolls for a Moon’s Duration.</p><p>(Base 3, +2 Touch, +3 Moon; +5 24/day)</p>",
+            "source": "TME",
+            "page": 127,
+            "indexKey": "the-lancet-of-good-health",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moon"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "the-lancet-of-good-health",
+      "line": 4814
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!XMC3rXrxOCmi64F9"
+}

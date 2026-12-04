@@ -1,0 +1,205 @@
+{
+  "_id": "OQ6pbZKQzvxTDoVp",
+  "name": "Sanctum Door Hanging",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This tapestry, which is large enough to hang in front of a sizable door, bears a stark white sanctum marker against a deep red background. From a distance it appears plain, though threaded through with various shades. A closer look reveals unnerving images of damnation and death that loom out of the tapestry.</p>\n<p>The purpose of the tapestry is to protect whatever room Petalichus happens to be using as a temporary sanctum. He often has cause to travel, and ensures that he takes this device with him to warn curious servants and innkeepers away from the secrets of wizards.</p>\n<p>The sanctum marker design is for the benefit of magi, as Petalichus doubts the Penetration built into the device’s effects will stop a committed magus of any worth.</p>",
+    "source": "MoH",
+    "page": 103,
+    "indexKey": "sanctum-door-hanging",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "GcLFYpXmxaymLzqc",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Come No Further",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "GcLFYpXmxaymLzqc",
+          "system": {
+            "description": "<p>This constant effect causes all those who pass in front of or approach the tapestry to feel distinctly uneasy in its presence. Those affected by the spell must succeed in a Brave (or other appropriate) personality trait stress roll against an Ease Factor of 9 in order to touch the tapestry. The effect has a Penetration of +12, sufficient perhaps to warn off apprentices or inexperienced magi.</p><p>(Effect: base 4, +3 Sight, +2 Sun, +2 Room; Modifications: +1 2/day, +3 environmental trigger, +6 penetration)</p>",
+            "source": "MoH",
+            "page": 103,
+            "indexKey": "come-no-further",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "sight"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 12,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Weight of All Perdition Be Upon You",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "GcLFYpXmxaymLzqc",
+          "system": {
+            "description": "<p>Expires: 70 Years<br>\nOn touching the tapestry, the target feels a scalding pain in whatever part of his body came into contact with it. The pain does no damage and fades over the next few seconds, but it feels like a deep burn and the memory lingers.</p>\n<p>Alongside the pain, the target hears a thousand demonic voices crying out for his soul inside his mind in some unholy language. The affected target must succeed in a Brave Personality Trait against an Ease Factor of 9 in order to pass the tapestry. If the target has previously been affected by the <em>Come No Further</em> effect, he receives a –3 penalty to the roll.</p><p>(base 4, +1 Touch, +2 requisites; +10 unlimited/day, +10 penetration)</p>",
+            "source": "MoH",
+            "page": 103,
+            "indexKey": "the-weight-of-all-perdition-be-upon-you",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": true,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": true,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 20,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "sanctum-door-hanging",
+      "line": 8350
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!OQ6pbZKQzvxTDoVp"
+}

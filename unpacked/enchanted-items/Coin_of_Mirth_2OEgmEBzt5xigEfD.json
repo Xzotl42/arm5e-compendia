@@ -1,0 +1,139 @@
+{
+  "_id": "2OEgmEBzt5xigEfD",
+  "name": "Coin of Mirth",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Persephone makes these Charged Items in reasonable quantity, and keeps them on hand should she need a distraction. She makes them in the form of a common coin of the realm, usually something of low value that she distributes to her unknowing dupes in exchange for street food or trinkets. She triggers them remotely using her <em>Triggering the Distant Power</em> spell, which can activate several coins at once. The spectacle of two or three people simultaneously erupting into spontaneous laughter is usually sufficient distraction to allow Persephone to cast a spell with vulgar magical effects and remain unnoticed.</p>",
+    "source": "MoH",
+    "page": 93,
+    "indexKey": "coin-of-mirth",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "KrAhNE702zkaI63P",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Touch of Hilarity",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "KrAhNE702zkaI63P",
+          "system": {
+            "description": "<p>When activated, this coin causes the person who it is touching to burst into uncontrollable laughter. The target hoots, howls, chortles, guffaws, or otherwise expresses loud hilarity. The trigger for this effect is typically a chuckling sound.</p><p>(Base 4, +1 Touch, +1 Diam)</p>",
+            "source": "MoH",
+            "page": 93,
+            "indexKey": "touch-of-hilarity",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "coin-of-mirth",
+      "line": 7600
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!2OEgmEBzt5xigEfD"
+}

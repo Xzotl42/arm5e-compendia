@@ -2,7 +2,65 @@
   "name": "Light Touch",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/generalVirtue.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "+1 subtle manipulation",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": 1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "1gmYi1lg8CXla4Ve",
+      "origin": null,
+      "_key": "!items.effects!czOfbf4I6r5VqqVG.1gmYi1lg8CXla4Ve"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +72,7 @@
   "system": {
     "description": "<p>You have especially good hand-eye coordination and great proficiency for using your hands in precise, fast ways. You gain +1 to all rolls involving subtle manipulation of objects (like picking pockets) and roll one less botch die than you normally would in such activities (minimum of one). This bonus does not apply to archery, but does apply to playing musical instruments.</p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 91,
     "type": "general",
     "impact": {
       "value": "minor"

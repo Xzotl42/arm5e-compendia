@@ -1,0 +1,205 @@
+{
+  "_id": "EePxqEC070o3Q3kd",
+  "name": "The Garland of Prosperous Harvests",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The Garland of Prosperous Harvests usually takes the form of a tall pole bearing a circular wreath of greenery one pace in diameter at its top. Sometimes, the wreath is replaced by a life-sized jointed mannequin, of the sort used to scare birds as it rattles in the wind. The Garland of Prosperous Harvests has been prepared with 8 pawns of vis (it is a large item made of wood), and has 2 pawns unused. Other enchantments typically invested may include effects to keep out disease and vermin.</p>",
+    "source": "TME",
+    "page": 119,
+    "indexKey": "the-garland-of-prosperous-harvests",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "rpvNXUaQkhTVnShm",
+          "sizeMultiplier": "large",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "A Harvest of Figs",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "rpvNXUaQkhTVnShm",
+          "system": {
+            "description": "<p>This spell brings a plant from seed to maturity over the course of a day. The plant that results is a perfect specimen of its kind appropriate to the season; if cast in spring the plant has flowers, if cast in autumn it is in full fruit. It can affect a tree up to Size +6, about 25 feet tall (a base Individual of Herbam is Size +3). The plant only thrives beyond the spell’s duration if it can normally grow under the climate and soil conditions that it finds itself in.</p><p>(Base 15, +1 Touch, +2 Sun, +1 Size; +5 24/day)</p>",
+            "source": "TME",
+            "page": 120,
+            "indexKey": "a-harvest-of-figs",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 1,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Nourish the Displaced Vines",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "rpvNXUaQkhTVnShm",
+          "system": {
+            "description": "<p>Permits up to a hundred plants of Size +3 (or an equivalent volume, such as a thousand plants of Size +0 or ten trees of Size +6) to grow well regardless of the climate and soil conditions, although they may still be affected by disease. The plants must be growing close enough to each other for their roots or branches to touch, else they are not considered to be part of the same group.</p>\n<p>Plants affected by this spell for a year always produce their maximum yield of fruits, nuts, or seeds. A single bush of Size +3 produces anywhere between half to one bushel of produce, depending on the type of plant. A tree of Size +6 can bear five to ten bushels.</p><p>(Base 1, +1 Touch, +2 Sun, +2 Group, +1 Size; +1 2/day, +3 environmental trigger)</p>",
+            "source": "TME",
+            "page": 120,
+            "indexKey": "nourish-the-displaced-vines",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 1,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-the-garland-of-prosperous-harvests",
+      "line": 4592
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!EePxqEC070o3Q3kd"
+}

@@ -1,0 +1,406 @@
+{
+  "_id": "aTiNLX1PvbCDEBSC",
+  "name": "Signet of Hallam",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This Invested item effects a specific disguise — one impersonating Lord Richard of Hallam — that is commonly used by Persephone, Kore, or one of the maga’s trusted agents. The ring is made with two trigger words, one of which is used by male characters, and the other by female characters to initiate all of the same effects and also change the sexual characteristics of the target to those of a male. When the trigger word is said, each effect is initiated in the order presented below, one per round.</p>\n<p>Lord Richard of Hallam was a close friend of Persephone’s covenant, whose collusion proved very useful in a number of her schemes. When Richard died unexpectedly the covenant lost a powerful ally, so Persephone used her spells to take the place of the minor lord. After manufacturing an excuse for his prolonged absence, she took the time to make this item so that anyone could play the role of the lord. She has gradually improved the efficacy of the ring over time, and has been handsomely compensated by her covenant. Hallam’s widow Joanna is aware of the subterfuge and is glad of it, since the second husband her family would match her with is a bore and an idiot.</p>\n<p>The covenant is careful not to use the role of Lord Richard to meddle in mundane politics, but merely to defend their own interests in the region. Persephone has not been so conscientious when she takes over the disguise, though. After a problem involving a churchman with the Magic Sensitivity Ability, she added an effect to hide the various magical transformations.</p>\n<p>The item is a signet ring made of gold, with the seal made from onyx. It was opened with 12 pawns of vis, and has been invested with 11 pawns’ worth of effects.</p>",
+    "source": "MoH",
+    "page": 93,
+    "indexKey": "signet-of-hallam",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "hWReL7ZCPtrj5q7X",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base10",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Face of Lord Richard of Hallam",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "hWReL7ZCPtrj5q7X",
+          "system": {
+            "description": "<p>This spell works just like <em>@UUID[Compendium.arm5e-compendia.spells.Item.Fp8dhnmPJ6miw6LM]{Disguise of the New Visage}</em>, except that the effect can only duplicate the face of a single person — that of Lord Richard of Hallam. He has black hair and green eyes, and is clean shaven. The effect can be canceled at will, but can only be activated twice per day.</p>\n<p>This effect is triggered when the wearer of the ring rubs it and says either trigger word “vir Hallamus” or “mulier Hallamae.”</p><p>(Base 3, +1 Touch, +1 Conc, +1 Part; +1 2/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 94,
+            "indexKey": "face-of-lord-richard-of-hallam",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Voice of Lord Richard of Hallam",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "hWReL7ZCPtrj5q7X",
+          "system": {
+            "description": "<p>This spell works just like <em>@UUID[Compendium.arm5e-compendia.spells.Item.U4aOrL7mxo9LiVrt]{Voice of the Leucrota}</em>, except that the effect can only duplicate the voice of a single person — that of Lord Richard of Hallam. He has a deep voice with a distinctive Norman accent. The effect can be canceled at will, but can only be activated twice per day.</p>\n<p>This effect is triggered when the wearer of the ring rubs it and says either trigger word “vir Hallamus” or “mulier Hallamae.”</p><p>(Base 1, +1 Touch, +1 Conc; +1 2/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 94,
+            "indexKey": "voice-of-lord-richard-of-hallam",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Clothes of Lord Richard of Hallam",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "hWReL7ZCPtrj5q7X",
+          "system": {
+            "description": "<p>This spell works just like <em>@UUID[Compendium.arm5e-compendia.spells.Item.o55ZgbwScLYVqGTl]{Remake the Tailor’s Craft}</em>, except that the effect can only change the target’s clothes into those of a specific description: woolen doublet and hose of black with red ornamentation, a white linen shirt, leather riding boots and a riding cape. The outfit comes with a stylish felt hat bearing a red feather, and gloves.</p>\n<p>The effect can be canceled at will, but can only be activated twice per day. This effect is triggered when the wearer of the ring rubs it and says either trigger word “vir Hallamus” or “mulier Hallamae.”</p><p>(Base 2, +1 Touch, +1 Conc, +2 Group; +1 2/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 94,
+            "indexKey": "clothes-of-lord-richard-of-hallam",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": true,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Body of the Virile Male",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "hWReL7ZCPtrj5q7X",
+          "system": {
+            "description": "<p>The target’s body assumes male physical characteristics without altering other aspects of appearance. The effect can be canceled at will, but can only be activated twice per day. This effect is triggered when the wearer of the ring rubs it and says the trigger word “mulier Hallamae.”</p><p>(Base 3, +1 Touch, +1 Conc; +1 2/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 94,
+            "indexKey": "body-of-the-virile-male",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Masking the Odor of Magic",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "hWReL7ZCPtrj5q7X",
+          "system": {
+            "description": "<p>Prevents the detection of any of the effects in this item by magic, unless the Intellego Vim spell is greater than 30th level. A character with the Magic Sensitivity Supernatural Ability must have a score of 6 or greater to detect the magic of this item.</p><p>(Base effect (5), +1 Touch, +2 Sun, +2 Group; +1 2/day, +3 environmental trigger)</p>",
+            "source": "MoH",
+            "page": 94,
+            "indexKey": "masking-the-odor-of-magic",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "signet-of-hallam",
+      "review": [
+        "Masking the Odor of Magic: no base level printed"
+      ],
+      "line": 7626
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!aTiNLX1PvbCDEBSC"
+}

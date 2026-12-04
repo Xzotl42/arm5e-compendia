@@ -1,0 +1,139 @@
+{
+  "_id": "RrpkZFHiGS499pZJ",
+  "name": "Zephaniah’s Brazier",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This brazier is a copper dish about five inches in diameter. The color of the smoke in the brazier can be used to determine whether an individual is dead. To use the brazier it is lit, and the name of the target is spoken into the white smoke spiraling upwards from the dish. If the individual is dead, the smoke changes, becoming acrid and purple in color. The brazier may be used once per day.</p>",
+    "source": "AnM",
+    "page": 33,
+    "indexKey": "zephaniahs-brazier",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "RaCXlZvJdChXufAZ",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Zephaniah’s Brazier",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "RaCXlZvJdChXufAZ",
+          "system": {
+            "description": "<p>This brazier is a copper dish about five inches in diameter. The color of the smoke in the brazier can be used to determine whether an individual is dead. To use the brazier it is lit, and the name of the target is spoken into the white smoke spiraling upwards from the dish. If the individual is dead, the smoke changes, becoming acrid and purple in color. The brazier may be used once per day.</p><p>(Effect: Base 4, +3 Veil)</p>",
+            "source": "AnM",
+            "page": 33,
+            "indexKey": "zephaniahs-brazier",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "veil"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ZegE7XVcaghH9P6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "ancient-magic",
+      "anchor": "zephaniahs-brazier",
+      "line": 1181
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!RrpkZFHiGS499pZJ"
+}

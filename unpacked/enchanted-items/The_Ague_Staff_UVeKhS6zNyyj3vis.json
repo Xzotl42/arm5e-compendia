@@ -1,0 +1,142 @@
+{
+  "_id": "UVeKhS6zNyyj3vis",
+  "name": "The Ague Staff",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted item has been made to look superficially similar to a <em>Hippocratic Staff</em>. It contains two effects, one that causes disease, and the other shrouds the sigil of the item maker. The staff also has a magnitude 8 <em>@UUID[Compendium.arm5e-compendia.spells.Item.8MSM8o4PgVdSUdrZ]{Shell of False Determinations}</em> (see @ArsBook[arm5-core.kWrf0D19Eiy28QJ4#shell-of-false-determinations p=157 alt=arm5-de.zOocOc1bWoGQbX9H#shell-of-false-determinations title=\"Ars Magica Fifth Edition\"]{ArM5 , page 157} / @ArsBook[arm5-de.zOocOc1bWoGQbX9H#shell-of-false-determinations p=365 alt=arm5-core.kWrf0D19Eiy28QJ4#shell-of-false-determinations title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 365}) cast upon it, which makes the staff appear to be a <em>Hippocratic Staff</em> when magically investigated. The <em>Shell of False Determinations</em> is also shrouded.</p>",
+    "source": "AtD",
+    "page": 98,
+    "indexKey": "the-ague-staff",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "18TehGgps94PMnhc",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Disease Effect",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "18TehGgps94PMnhc",
+          "system": {
+            "description": "<p>This effect activates every dawn and inflicts the ague upon any character in the Room. This has no effect on a character who already has the ague, but if a character is cured or recovers, the disease he will be re-infected if the staff affects him again. The ague causes a Heavy Disease Wound.</p><p>(Base 15, +1 Touch, +3 Structure; +3 Environmental Trigger)</p>",
+            "source": "AtD",
+            "page": 98,
+            "indexKey": "disease-effect",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "struct"
+            },
+            "targetSize": 0,
+            "complexity": -1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "Environmental Trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gdo9HEDBeBUKhGy0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "against-the-dark-the-transylvanian-tribunal",
+      "anchor": "the-ague-staff",
+      "review": [
+        "Disease Effect: Base note's magnitudes (4) ≠ the 3 the level needs"
+      ],
+      "line": 3892
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!UVeKhS6zNyyj3vis"
+}

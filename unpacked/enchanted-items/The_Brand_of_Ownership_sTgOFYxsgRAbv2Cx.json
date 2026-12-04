@@ -1,0 +1,143 @@
+{
+  "_id": "sTgOFYxsgRAbv2Cx",
+  "name": "The Brand of Ownership",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This brand creates an illusory image of the beast’s owner, sitting atop or standing next to the creature. The illusion looks like the owner and announces his name repeatedly until the effect ends. It is activated whenever anyone touches the beast. The owner should be aware that</p>\n<p>this brand is a blatant display of magical power, and might not work in areas where subtlety is preferred.</p>",
+    "source": "HP",
+    "page": 130,
+    "indexKey": "the-brand-of-ownership",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "YFY4Q3EYNDIQzD45",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Brand of Ownership",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "YFY4Q3EYNDIQzD45",
+          "system": {
+            "description": "<p>This brand creates an illusory image of the beast’s owner, sitting atop or standing next to the creature. The illusion looks like the owner and announces his name repeatedly until the effect ends. It is activated whenever anyone touches the beast. The owner should be aware that</p>\n<p>this brand is a blatant display of magical power, and might not work in areas where subtlety is preferred.</p><p>(Base 2 (create an image that affects two senses), +1 Touch, +1 Diameter, +1 for clear words; +10 frequency, +15 Penetration)</p>",
+            "source": "HP",
+            "page": 130,
+            "indexKey": "the-brand-of-ownership",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 30,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-brand-of-ownership",
+      "review": [
+        "The Brand of Ownership: Base note's magnitudes (13) ≠ the 3 the level needs",
+        "The Brand of Ownership: Base note's item modifiers (+15) ≠ fields (+25)"
+      ],
+      "line": 5778
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!sTgOFYxsgRAbv2Cx"
+}

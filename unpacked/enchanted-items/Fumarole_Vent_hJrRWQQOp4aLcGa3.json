@@ -1,0 +1,139 @@
+{
+  "_id": "hJrRWQQOp4aLcGa3",
+  "name": "Fumarole Vent",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted item is a vent that is placed over a window in a room. The fumarole vent destroys the toxic properties of the air passing into the room, in the same way that a <em>Fumarole Mask</em> does (see earlier). This allows people to freely breathe in a room that is in a building constructed in (or very near) a volcanic crater, or on a river of lava.</p>",
+    "source": "HP",
+    "page": 17,
+    "indexKey": "fumarole-vent",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "IjR5FNsu8Qmxyspv",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Fumarole Vent",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/au.png",
+          "receptacleId": "IjR5FNsu8Qmxyspv",
+          "system": {
+            "description": "<p>This enchanted item is a vent that is placed over a window in a room. The fumarole vent destroys the toxic properties of the air passing into the room, in the same way that a <em>Fumarole Mask</em> does (see earlier). This allows people to freely breathe in a room that is in a building constructed in (or very near) a volcanic crater, or on a river of lava.</p>\n<p>As the effect uses the Hermetic target Room, to target the air passing into the room, only one vent is required even if the room has multiple openings. However, if a building has multiple rooms it requires a vent in each room. A version of the vent with a target of Structure could be invented to protect the entire building.</p><p>(Base 15, +1 Touch, +2 Sun, +2 Room; +4 constant effect)</p>",
+            "source": "HP",
+            "page": 17,
+            "indexKey": "fumarole-vent",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "au"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "constant effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "fumarole-vent",
+      "line": 717
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!hJrRWQQOp4aLcGa3"
+}

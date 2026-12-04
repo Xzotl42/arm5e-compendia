@@ -1,0 +1,271 @@
+{
+  "_id": "gxceWWNonOQNu7Tw",
+  "name": "The Insightful Stylus",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Amid the dusty scrolls is a small sealed leather scroll case bearing the inscription “Conciatta ex Bonisagus.” On opening the lid, a slender silver stylus slides out onto the table. It is traced through with Hermetic and occult symbols (concerning the Infernal).</p>\n<p>The case also contains a small scrap of parchment describing the following effects. The first detects the presence and rough shape of an infernal regio boundary while the second animates the stylus against a wax tablet to trace out the line of that boundary in miniature. When in use, the stylus moves at the same relative pace as a magus drawing a casting circle in the ground.</p>\n<p>The stylus has been opened with 12 pawns of vis.</p>",
+    "source": "LH",
+    "page": 41,
+    "indexKey": "the-insightful-stylus",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "aNcz7lqbpX5p0Mu3",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Sense the Line",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "aNcz7lqbpX5p0Mu3",
+          "system": {
+            "description": "<p>This enchantment detects the line of the Infernal regio boundary. The information it collects is available to the <em>Inscribe the Line</em> effect described below.</p><p>(Base 3, +1 Touch, +2 Sun; +1 for 2/day, +3 triggered by sunrise/set)</p>",
+            "source": "LH",
+            "page": 41,
+            "indexKey": "sense-the-line",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Inscribe the Line",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "aNcz7lqbpX5p0Mu3",
+          "system": {
+            "description": "<p>While the stylus is touched to a wax tablet, the stylus is held perpendicular to its surface. When this effect receives information about a regio boundary, the stylus moves and inscribes the line of the regio boundary into the wax tablet.</p><p>(Base 2, +2 Sun, +2 affect metal; +1 for 2/day, +3 triggered by sunrise/set)</p>",
+            "source": "LH",
+            "page": 41,
+            "indexKey": "inscribe-the-line",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Note These Landmarks",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "aNcz7lqbpX5p0Mu3",
+          "system": {
+            "description": "<p>At the wielder’s verbal command, the stylus scribes markings onto the wax tablet that describe distances and landmarks sufficient to make the map of the regio boundary navigable. The stylus understands a set of Latin words, primarily numbers and distances, such as “twenty paces” or “thirteen feet”, and landscape features, such as “tree” or “door” and is able to form symbols to match. This effect can be used while the stylus is inscribing a regio boundary without damaging the map.</p><p>(Base 2, +2 affect metal; +10 for unlimited use)</p>",
+            "source": "LH",
+            "page": 41,
+            "indexKey": "note-these-landmarks",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "iQKEIha30wHYO00R",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "legends-of-hermes",
+      "anchor": "the-insightful-stylus",
+      "line": 1646
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!gxceWWNonOQNu7Tw"
+}

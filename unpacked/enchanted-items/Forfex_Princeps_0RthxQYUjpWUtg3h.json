@@ -1,0 +1,275 @@
+{
+  "_id": "0RthxQYUjpWUtg3h",
+  "name": "Forfex Princeps",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The “Prince of Shears” is Julia’s talisman. These clothier’s shears are two feet long and constructed from iron. Inlaid onto the blades are intricate filigrees of gold, copper, and lead. The invested item was initially prepared with ten pawns of Vim vis and currently has no enchantment space remaining.</p>\n<h4>Snip the Thread of a Faerie’s Might</h4>\n<p>PeVi 25<br>\nPen 20, 24/day<br>\nR: Voice, D: Mom, T: Ind<br>\nWeakens a faerie. If the effect penetrates the Faerie’s Might then it loses 10 points of Might.</p>\n<p>(Base 0, +2 Voice; +10 Pen 30, +5 24/day)</p>",
+    "source": "MoH",
+    "page": 60,
+    "indexKey": "forfex-princeps",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "Az1EJFtX3nmuBSe7",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Sever Wood and Bone",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "Az1EJFtX3nmuBSe7",
+          "system": {
+            "description": "<p>The shears can cut through any animal or plant substance that they can close around. This effect is rarely used for mundane tasks, since Julia is sufficiently skilled. Instead, she uses it where shears would not normally cut, like through bone or wood.</p><p>(Base 4, +1 Touch, +1 requisite; +2 3/day)</p>",
+            "source": "MoH",
+            "page": 60,
+            "indexKey": "sever-wood-and-bone",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": true,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Gather the Connection",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "Az1EJFtX3nmuBSe7",
+          "system": {
+            "description": "<p>When triggered, this effect snips a lock of hair from the target (either human or animal) and delivers it to the wielder’s hand. If done in a surreptitious fashion, the target must make a Perception + Awareness roll against an Ease Factor of 9 to realize that some of his hair has been stolen. Naturally Julia uses this effect to gain Arcane Connections, but uses it with caution for there is the real risk she could take hair from a magus unknowingly. This spell duplicates the mundane action of cutting hair, and does not need a Perdo requisite.</p><p>(Base 15, +2 Voice; +5 Pen 10)</p>",
+            "source": "MoH",
+            "page": 60,
+            "indexKey": "gather-the-connection",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": true,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 10,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Sunder Stone",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "Az1EJFtX3nmuBSe7",
+          "system": {
+            "description": "<p>The shears can cut through any mineral substance that they can close around — metal, glass, or stone.</p><p>(Base 3, +1 Touch, +2 affect metal; +2 3/day)</p>",
+            "source": "MoH",
+            "page": 60,
+            "indexKey": "sunder-stone",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-forfex-princeps",
+      "review": [
+        "Gather the Connection: Base note's magnitudes (7) ≠ the 2 the level needs",
+        "Snip the Thread of a Faerie’s Might: not automated, text only (base 0: arm5e's base level is 1 at least)"
+      ],
+      "line": 5101
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!0RthxQYUjpWUtg3h"
+}

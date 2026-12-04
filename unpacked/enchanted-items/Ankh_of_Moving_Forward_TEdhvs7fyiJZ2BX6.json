@@ -1,0 +1,139 @@
+{
+  "_id": "TEdhvs7fyiJZ2BX6",
+  "name": "Ankh of Moving Forward",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>When this silver ankh is placed around the neck of a character, all of her wounds are instantly healed and she no longer suffers any Wound Penalties.</p>\n<p>This enchanted item does not permanently heal the character; it actually suspends her natural healing, and when the ankh is removed all her wounds return. The intended use is that grogs may place this ankh around the neck of their grievously injured mistress, who can then cast spells and direct the grogs as to the best course of further action without penalty.</p>",
+    "source": "AtD",
+    "page": 99,
+    "indexKey": "ankh-of-moving-forward",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "xKt2vTPQiXVIgyIH",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Ankh of Moving Forward",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "xKt2vTPQiXVIgyIH",
+          "system": {
+            "description": "<p>When this silver ankh is placed around the neck of a character, all of her wounds are instantly healed and she no longer suffers any Wound Penalties.</p>\n<p>This enchanted item does not permanently heal the character; it actually suspends her natural healing, and when the ankh is removed all her wounds return. The intended use is that grogs may place this ankh around the neck of their grievously injured mistress, who can then cast spells and direct the grogs as to the best course of further action without penalty.</p>\n<p>Note that, as this item has low Penetration, a typical maga needs to suppress her Magic Resistance when she puts this item on, in order to be affected by it. Recall that if a maga is unconscious, then her Parma Magica will automatically cease at the next sunrise or sunset when she does not renew the ritual, leaving her protected only by her Corpus Form. The item’s Penetration is often enough to defeat that Magic Resistance, but not always.</p><p>(Base 35, +1 Touch, +2 Sun; +4 Constant Effect; +6 Penetration)</p>",
+            "source": "AtD",
+            "page": 99,
+            "indexKey": "ankh-of-moving-forward",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 35,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 12,
+            "maintainConc": false,
+            "environmentalTrigger": "Constant Effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gdo9HEDBeBUKhGy0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "against-the-dark-the-transylvanian-tribunal",
+      "anchor": "ankh-of-moving-forward",
+      "line": 3972
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!TEdhvs7fyiJZ2BX6"
+}

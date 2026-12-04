@@ -1,0 +1,473 @@
+{
+  "_id": "uQaD4W4dKhs9ul4X",
+  "name": "Paregro Mare",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Built by Maris’ own hand, the <em>Paregro Mare’s</em> design is based on an amalgam of the Knarr-type long ship, and the later Buss-type vessel. The ship still has the oars of a longship, but it is not designed to use them. It foregoes the shallow draft in favor of a lower deck, like the Buss. Supporting only a single mast with one sail, the <em>Paregro Mare</em> has room for about 30 tons of cargo and can reach up to 10 knots under favorable conditions. It holds a cramped sanctum below deck, and Maris has practically lived on this vessel ever since leaving the Novgorod Tribunal. Enchanted as his talisman soon after its completion, the <em>Paregro Mare</em> has had several effects instilled within it, as well as having had several enchanted devices attached to it that allow it to be sailed by Maris alone, and to withstand the worst man or nature can throw at it.</p>",
+    "source": "MoH",
+    "page": 78,
+    "indexKey": "paregro-mare",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "00zwtO9AuxLhYc1D",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Save Our Ship",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "00zwtO9AuxLhYc1D",
+          "system": {
+            "description": "<p>When <em>Save Our Ship</em> takes effect, all water in the hold of the ship is destroyed. This leaves everything in the hold slightly dehydrated, and destroys any drinking water, wine, or other liquids stored within.</p><p>(Base 10, +1 Touch, +2 Room; +2 3/day)</p>",
+            "source": "MoH",
+            "page": 78,
+            "indexKey": "save-our-ship",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Eye of the Storm",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "00zwtO9AuxLhYc1D",
+          "system": {
+            "description": "<p>All waves, crests, or other masses of water (mundane or otherwise) break and part around the <em>Paregro Mare.</em> While sailing the <em>Paregro Mare,</em> the Ease Factor for sailing rolls will not be increased due to rough seas or stormy weather. However, sailing through strong winds will increase the Ease Factor as normal. This effect also makes it extremely difficult to swamp the boat.</p><p>(Base 2, +2 Sun; +1 2/day, +3 environmental trigger: sunrise/set)</p>",
+            "source": "MoH",
+            "page": 78,
+            "indexKey": "eye-of-the-storm",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger: sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Ward the Drowning Waves",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "00zwtO9AuxLhYc1D",
+          "system": {
+            "description": "<p>Upon activation, <em>Ward the Drowning Waves</em> expels all water from the lower hold of the ship and keeps it out. This serves as a temporary fix long enough to conduct some quick repairs.</p><p>(Base 5, +1 Touch. +1 Conc, +2 Room; +3 6/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 78,
+            "indexKey": "ward-the-drowning-waves",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Control the Reckless Vessel",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "00zwtO9AuxLhYc1D",
+          "system": {
+            "description": "<p>This effect fills the <em>Paregro Mare’s</em> sails with a stiff breeze, as well as controlling the currents around the hull of the boat to drive the <em>Paregro Mare</em> with a speed and agility unknown to other boats of this type. This effect can be maintained while Maris is elsewhere, although it will only keep its last heading and speed. Controlling the winds and the seas allows the <em>Paregro Mare</em> to accomplish feats most other sailors can only dream of. The <em>Paregro Mare</em> can even maintain course without Maris needing to work the deck, allowing him to attend to other matters. If the rudder is pulled out of the water, the ship maintains its position, allowing it to “anchor” even in waters that are too deep for conventional equipment. <em>Control the Reckless Vessel</em> gives a bonus of +7 to any sailing checks made on the <em>Paregro Mare.</em></p>\n<p>Base 4, +1 Touch, +1 Conc, +2 Size, + 1 Req.; +5 24/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 78,
+            "indexKey": "control-the-reckless-vessel",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": true,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Hull of Unbreakable Iron",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "00zwtO9AuxLhYc1D",
+          "system": {
+            "description": "<p>The <em>Paregro Mare’s</em> hull has been enchanted to be as hard as metal. The thick timbers of the hull provide protection from accidental collisions, punctures, and damage of all types. The <em>Paregro Mare’s</em> hull is immune to ramming, and if another captain is foolish enough to try, he will successfully wreck his own ship if he fails the contested Int + Profession roll by more than his own Profession skill.</p><p>(Base 4, +2 Sun, +2 Size; +1 2/day, +3 environmental trigger: sunrise/set)</p>",
+            "source": "MoH",
+            "page": 78,
+            "indexKey": "hull-of-unbreakable-iron",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": true,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 2,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger: sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Helios’ Companionship",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "00zwtO9AuxLhYc1D",
+          "system": {
+            "description": "<p>The lower deck of the <em>Paregro Mare</em> has been enchanted to produce enough light to brighten the hold to the equivalent of torchlight, and to heat it to be as warm as a pleasant summer’s eve. Not only is this extremely convenient as well as comfortable, if you are using the optional rules from <em>Covenants</em> this grants the laboratory the Free Supernatural Virtue: <em>Magical Lighting (Superior)</em> and the Free Supernatural Virtue: <em>Magical Heating (Superior)</em> (@ArsBook[magi-of-hermes.abCIz7NMt2zZQnSZ#performance-magic-music p=118 title=\"Magi of Hermes\"]{pages 118-119}).</p>\n<p>Base 3, +2 Sun; +2 Room, +1 Heat; +1 2/day, +3 environmental trigger: sunrise/set)</p>",
+            "source": "MoH",
+            "page": 78,
+            "indexKey": "helios-companionship",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "Constant Effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-paregro-mare",
+      "review": [
+        "Control the Reckless Vessel: no base level printed",
+        "Helios’ Companionship: no base level printed"
+      ],
+      "line": 6394
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!uQaD4W4dKhs9ul4X"
+}

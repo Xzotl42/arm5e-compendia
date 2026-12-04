@@ -1,0 +1,139 @@
+{
+  "_id": "pjatX7fhSZYZuL64",
+  "name": "Potent Salts",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A common form for this Charged Item is a bag of crystalline material, akin to salt but with a slight metallic smell. A charge is used by scattering a pinch of the Potent Salts onto an amount of water up to the size of a base Individual of Aquam. As the crystals touch the water they initiate a rapidly expanding circle of pure white that expels the water as vapor and leaves the salt behind. A season in the laboratory creates the same number of pinches of crystal as charges; there is no effect from using less than a pinch.</p>",
+    "source": "TME",
+    "page": 118,
+    "indexKey": "potent-salts",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "p9sO009M3kMXaLtm",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Alchemical Separation of Brine",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "p9sO009M3kMXaLtm",
+          "system": {
+            "description": "<p>A pinch of these crystals converts salt water into pure salt through Rego Craft magic. Saltmaking is a skilled profession, and normally takes a month to turn brine into perfectly dry salt; this spell therefore requires a Dexterity + Finesse roll with an Ease Factor of 12 to successfully produce pure salt. Any sea creatures, seaweed and other flotsam are removed as part of the process and piled up next to the salt.</p>\n<p>Saltwater is usually about seven parts salt to two hundred parts water; this spell can affect up to 4,000 gallons of seawater (a base Individual of Aquam, assuming a circular body five paces diameter and two paces at the center), yielding 135 gallons of salt weighing 1130 pounds, or just over half a ton. Salt sells for 120 Mythic Pounds per ton (@ArsBook[city-and-guild.DpmOD9pVvMPo0MQn p=142 title=\"City & Guild\"]{City & Guild , page 142}) in a scarce market.</p><p>(Base 3, +1 Touch)</p>",
+            "source": "TME",
+            "page": 119,
+            "indexKey": "alchemical-separation-of-brine",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-potent-salts",
+      "line": 4569
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!pjatX7fhSZYZuL64"
+}

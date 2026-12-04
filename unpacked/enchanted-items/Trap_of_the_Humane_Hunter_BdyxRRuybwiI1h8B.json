@@ -1,0 +1,143 @@
+{
+  "_id": "BdyxRRuybwiI1h8B",
+  "name": "Trap of the Humane Hunter",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Instilled in a wand or a staff tipped with a topaz (+5 Shape and Material Bonus to Lab Total), this effect paralyzes an animal when the command word is spoken. The effect must Penetrate the target’s magic resistance to work. Care must be taken when used on birds and fish, because sudden paralysis will affect their means of locomotion and could cause injury. This effect will not prevent a magical animal from using its powers, which it can invoke without any necessary physical activity.</p>",
+    "source": "HP",
+    "page": 128,
+    "indexKey": "trap-of-the-humane-hunter",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "uJ0ITVUiDXub8Ei7",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Trap of the Humane Hunter",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "uJ0ITVUiDXub8Ei7",
+          "system": {
+            "description": "<p>Instilled in a wand or a staff tipped with a topaz (+5 Shape and Material Bonus to Lab Total), this effect paralyzes an animal when the command word is spoken. The effect must Penetrate the target’s magic resistance to work. Care must be taken when used on birds and fish, because sudden paralysis will affect their means of locomotion and could cause injury. This effect will not prevent a magical animal from using its powers, which it can invoke without any necessary physical activity.</p><p>(Base 5, +3 Sight, +2 Sun, +2 Size; +2 frequency, +15 Penetration)</p>",
+            "source": "HP",
+            "page": 128,
+            "indexKey": "trap-of-the-humane-hunter",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "sight"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 2,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 30,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "trap-of-the-humane-hunter",
+      "review": [
+        "Trap of the Humane Hunter: Base note's magnitudes (9) ≠ the 7 the level needs",
+        "Trap of the Humane Hunter: Base note's item modifiers (+15) ≠ fields (+17)"
+      ],
+      "line": 5635
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!BdyxRRuybwiI1h8B"
+}

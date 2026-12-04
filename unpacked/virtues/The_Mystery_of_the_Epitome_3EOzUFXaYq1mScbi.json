@@ -1,0 +1,106 @@
+{
+  "_id": "3EOzUFXaYq1mScbi",
+  "name": "The Mystery of the Epitome",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/generalVirtue.svg",
+  "system": {
+    "description": "<p><em>The Gifted man is a more Perfect Man, the Virtuous Beast is a more Perfect Beast.</em></p>\n<p>The Great Beast shows the magus how to perfect the form of his heartbeast so that it is a perfection of the base form and a closer reflection of the ideal form of that creature — a Beast of Virtue. A Beast of Virtue is a supernatural version of a mundane beast. In appearance it does not vary substantially from the mundane animal, although it may be larger and more impressive. This is the most common path of House Bjornaer, bringing the magus into closer contact with the essence of his true self.</p>\n<p>Upon being Initiated into this Mystery, the inner heartbeast is drawn out from the outer heartbeast. There are a number of benefits to this transformation:</p>\n<ul>\n<li>One Characteristic of the inner heartbeast (other than Intelligence) receives a permanent +3 bonus to the value of the base animal (ignoring any adjustments for the magus’s own Characteristics). That same Characteristic receives a permanent +1 bonus in human form as well, which might alter the Characteristics of the outer heartbeast in the usual fashion. The Characteristic raised in this fashion must be one for which the mundane beast is well-known, such as an eagle’s Perception, a wolf’s Presence, or a bear’s Stamina.</li>\n</ul>\n<p><em>Example: An eagle has a Perception of +2, but the Bjornaer magus’s human Perception is –1, so his outer heartbeast has a Perception of +1. However, his inner heartbeast acquires a Perception of +5, and his human form also gets a +1 bonus for a final Perception of 0. This means that his outer heartbeast finishes with a Perception of +5.</em></p>\n<ul>\n<li>The inner heartbeast may perform a Mythic Feat related to its increased Characteristic at a cost of 1 Confidence Point. A Mythic Feat is an automatically successful incredible action that would normally be covered by a single die roll, and cannot be used on an activity which usually takes days or seasons to perform.</li>\n<li>The inner heartbeast is a perfect specimen of its type. When in the form of his virtuous inner heartbeast, a Bjornaer magus does not suffer from any Physical Flaws that would normally affect his shape. A Lame magus is not lame as a Beast of Virtue, for example, although he is still affected by that Flaw as his outer heartbeast.</li>\n</ul>",
+    "source": "HoH:MC",
+    "page": 30,
+    "type": "other",
+    "impact": {
+      "value": "major"
+    },
+    "indexKey": "the-mystery-of-the-epitome",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "Characteristic +1 (human form)",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.characteristics.per.value",
+            "value": 1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "characteristics"
+          ],
+          "subtype": [
+            "per"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Change the Characteristic to the one your heartbeast is known for (not Intelligence)."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "S3cPUu5MV5fdn7Zb",
+      "origin": null,
+      "_key": "!items.effects!3EOzUFXaYq1mScbi.S3cPUu5MV5fdn7Zb"
+    }
+  ],
+  "folder": "nryxohyav8oGP6r8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hoh-mystery-cults",
+      "anchor": "the-mystery-of-the-epitome-major-house-mystery"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!3EOzUFXaYq1mScbi"
+}

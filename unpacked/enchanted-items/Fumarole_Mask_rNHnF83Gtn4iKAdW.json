@@ -1,0 +1,139 @@
+{
+  "_id": "rNHnF83Gtn4iKAdW",
+  "name": "Fumarole Mask",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This mask is made from porous volcanic rock and it destroys the toxic properties of any air that passes through it. This allows the wearer of the mask to breathe without trouble in the heart of a volcanic crater, or on a river of lava. The air affected by the mask tastes slightly unpleasant, but this does not cause any damage to the wearer.</p>",
+    "source": "HP",
+    "page": 16,
+    "indexKey": "fumarole-mask",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "5BTzJJDv0nlPUAGt",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Fumarole Mask",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/au.png",
+          "receptacleId": "5BTzJJDv0nlPUAGt",
+          "system": {
+            "description": "<p>This mask is made from porous volcanic rock and it destroys the toxic properties of any air that passes through it. This allows the wearer of the mask to breathe without trouble in the heart of a volcanic crater, or on a river of lava. The air affected by the mask tastes slightly unpleasant, but this does not cause any damage to the wearer.</p>\n<p>Although the mask is constantly active, once the toxicity of the air has been removed, the air itself is no longer the subject of a magical effect. This means that the air is not resisted by characters with Magic Resistance, so magi can breathe using the mask without lowering their Parma Magica.</p>\n<p>Note that Muto effects which change the air to be non-toxic are of little value to magi, as the effect only lasts as long as the spell duration. This means that when the magus tries to breathe the magically changed air, his Magic Resistance will resist the air as it is the subject of a magical effect. So the magus must either asphyxiate or lower his Parma Magica — both options are hazardous.</p>\n<p>This spell is based on the Perdo Aquam guideline to destroy a property of a liquid, and applied by analogy to the Auram Form.</p><p>(Base 15, +1 Touch, +2 Sun; +4 constant effect)</p>",
+            "source": "HP",
+            "page": 16,
+            "indexKey": "fumarole-mask",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "au"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "constant effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "fumarole-mask",
+      "line": 604
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!rNHnF83Gtn4iKAdW"
+}

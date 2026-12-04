@@ -1,0 +1,112 @@
+{
+  "_id": "vA4gXr5o6GMcicAf",
+  "name": "Yatu Magic",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>The sahir’s heritage comes from the yatus of Persia (see Mazandaran, Chapter 8). He is attuned to both Magic and Faerie auras, and his magical effects can be treated as either Magic or Faerie powers, depending upon which gives him the most favorable (or least unfavorable) aura bonus. He does not gain Warping Points from living in either type of aura.</p>",
+    "source": "C&C",
+    "page": 30,
+    "type": "supernatural",
+    "impact": {
+      "value": "minor"
+    },
+    "indexKey": "yatu-magic",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "Magic and Faerie aligned",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.realms.magic.aligned",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          },
+          {
+            "key": "system.realms.faeric.aligned",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "realm",
+            "realm"
+          ],
+          "subtype": [
+            "magic",
+            "faeric"
+          ],
+          "option": [
+            null,
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "NioPIIDr9WJcjm04",
+      "origin": null,
+      "_key": "!items.effects!vA4gXr5o6GMcicAf.NioPIIDr9WJcjm04"
+    }
+  ],
+  "folder": "BrKcudDhO4XVkfbh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "the-cradle-and-the-crescent",
+      "anchor": "yatu-magic"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!vA4gXr5o6GMcicAf"
+}

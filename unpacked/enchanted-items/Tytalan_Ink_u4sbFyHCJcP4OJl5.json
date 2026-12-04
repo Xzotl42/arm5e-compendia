@@ -1,0 +1,139 @@
+{
+  "_id": "u4sbFyHCJcP4OJl5",
+  "name": "Tytalan Ink",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Tytalan ink is a charged item that takes the form of colorless ink. A Dexterity + Artes Liberales roll of 9 or more is required to write legible text with ink that cannot be seen. Upon uttering the command word, the ink becomes black (or any other color determined at the ink’s creation) until the Duration expires, at which point it reverts to its colorless state. Each charge produces enough ink to for approximately two pages of writing; alternatively, multiple charges can be placed in the same vial of ink, allowing the message to be read multiple times.</p>",
+    "source": "HoH:S",
+    "page": 98,
+    "indexKey": "tytalan-ink",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "5XLGN9QENfD6u7k4",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Reveal the Hidden Words",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "5XLGN9QENfD6u7k4",
+          "system": {
+            "description": "<p>Any group of words written in the enchanted, colorless liquid becomes visible upon activating its magic, as the ink turns black for Diameter Duration.</p><p>(Base 2, +1 Diam, +2 Group)</p>",
+            "source": "HoH:S",
+            "page": 98,
+            "indexKey": "reveal-the-hidden-words",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "yqJ7ct8z9tc8cdOD",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hoh-societates",
+      "anchor": "tytalan-ink",
+      "line": 3911
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!u4sbFyHCJcP4OJl5"
+}

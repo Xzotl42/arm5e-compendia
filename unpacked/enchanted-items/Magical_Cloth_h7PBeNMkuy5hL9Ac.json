@@ -1,0 +1,210 @@
+{
+  "_id": "h7PBeNMkuy5hL9Ac",
+  "name": "Magical Cloth",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Julia’s stock in trade is the creation of fabulous cloths that cannot be duplicated with mundane craft. She makes these fabrics as charged items using her Craft Magic Virtue rather than the usual process for making charged items. While this means she uses her Casting Total rather than her Laboratory Total, it takes her mere days to instill the effects rather than a season. Since she can manufacture at least one sheet of fabric each day through mundane means, it takes her one day per charge to create these charged items. She usually instills one charge into each sheet. For example, if her Casting Total is 23, it takes four days to make four sheets of cloth containing the <em>Iridescence of the Mallard’s Head</em> effect, each holding one charge. She generally does not trigger the magic of the charged item until it has been formed into a garment, and each piece of cloth can have only a single magical effect. Julia’s Enduring Magic often extends the duration of each effect to be much longer than specified.</p>\n<h4>Iridescence of the Mallard’s Head</h4>\n<p>MuIm 4<br>\nPen 0, charged item<br>\nR: Per, D: Month, T: Ind<br>\nWhen triggered, this effect causes the dull green of the cloth to adopt an iridescent color not dissimilar to that found on the feathers of certain birds. When the effect fades the cloth reverts to its former color.</p>\n<p>(Base 1, +3 Month)</p>\n<h4>Staunch the Bloody Wound</h4>\n<p>CrCo 10<br>\nPen 0, charged item<br>\nR: Touch, D: Month, T: Ind<br>\nWhen triggered, bandages made from this cloth give a +3 to Wound Recovery rolls.</p>\n<p>(Base 2, +1 Touch, +3 Month)</p>\n<h4>Scintillation of the Phoenix</h4>\n<p>CrIg 10<br>\nPen 0, charged item<br>\nR: Per, D: Month, T: Ind<br>\nWhen triggered, this orange-yellow cloth glows with a light equivalent to torchlight and flickers like a living flame. This cloth is particularly popular among members of House Flambeau, who in the past have commissioned Julia to make ceremonial robes for attending the tribunal.</p>\n<p>(Base 3, +3 Month)</p>",
+    "source": "MoH",
+    "page": 59,
+    "indexKey": "magical-cloth",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "HTRaDkq2SGoycjU5",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Constrain the Shrewish Wife",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "HTRaDkq2SGoycjU5",
+          "system": {
+            "description": "<p>When triggered, clothes made from this cloth cause the wearer to become more considerate towards his or her loved ones. Julia occasionally hears of clients who are having trouble at home and make them clothes from this cloth to encourage better behavior.</p><p>(Base 3, +1 Touch, +3 Moon)</p>",
+            "source": "MoH",
+            "page": 59,
+            "indexKey": "constrain-the-shrewish-wife",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moon"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Curb the Straying Husband",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "HTRaDkq2SGoycjU5",
+          "system": {
+            "description": "<p>When triggered, clothes made from this cloth cause the wearer to become temperate, eschewing drink, violent behavior, and philandering. Julia makes clothing of this fabric for clients who have troublesome husbands.</p><p>(Base 3, +1 Touch, +3 Moon)</p>",
+            "source": "MoH",
+            "page": 60,
+            "indexKey": "curb-the-straying-husband",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moon"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "magical-cloth",
+      "review": [
+        "Iridescence of the Mallard’s Head: not automated, text only (R/D/T or Arts not recognised)",
+        "Staunch the Bloody Wound: not automated, text only (R/D/T or Arts not recognised)",
+        "Scintillation of the Phoenix: not automated, text only (R/D/T or Arts not recognised)"
+      ],
+      "line": 5047
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!h7PBeNMkuy5hL9Ac"
+}

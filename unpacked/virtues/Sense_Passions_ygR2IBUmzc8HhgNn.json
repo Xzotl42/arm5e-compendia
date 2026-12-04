@@ -2,7 +2,65 @@
   "name": "Sense Passions",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Xp bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.supernatural_SensePassions.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusSupernaturalAbility"
+          ],
+          "subtype": [
+            "supernatural"
+          ],
+          "option": [
+            "SensePassions"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "M0XTmJVHPQAcbINK",
+      "origin": null,
+      "_key": "!items.effects!ygR2IBUmzc8HhgNn.M0XTmJVHPQAcbINK"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -12,9 +70,9 @@
     }
   },
   "system": {
-    "description": "<p>The character can see into the hearts and minds of others, learning their weaknesses, fears, and evil thoughts. This gives her the Supernatural Ability Sense Passions at 1 (page @@).</p><p> </p>",
+    "description": "<p>The character can see into the hearts and minds of others, learning their weaknesses, fears, and evil thoughts. This gives her the Supernatural Ability Sense Passions at 1 (@ArsBook[arm5-de.zQiHYSCpcqEtnc89#premonitions-1 p=170 alt=arm5-core.gZxhghVeU6Wd1RbK#premonitions-1 title=\"Ars Magica Definitive Edition\"]{page 170}).</p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 107,
     "type": "supernatural",
     "impact": {
       "value": "major"

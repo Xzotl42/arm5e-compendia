@@ -1,0 +1,205 @@
+{
+  "_id": "ej83hS0St6gS8dKz",
+  "name": "Mask of the Predator",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This is a terrifying mask made from the skull of a wolf, with occult symbols inlaid in silver. It was created by Wolfgang of Bjornaer and granted to his favorite filia, Ulvisa, to help her follow in his footsteps in the Seat of the Predator. It was prepared with 15 pawns of vis, as the sum of the medium sized skull of bone and a tiny amount of silver decorations, and filled with only 8 pawns worth of effects. Several of the users of this mask have, through the centuries, developed spells to meld the bone mask to their bodies to be able to bring it along when changing shape, but have yet to add this as an effect in the device. Its cost is 26 Build Points.</p>",
+    "source": "TtA",
+    "page": 152,
+    "indexKey": "mask-of-the-predator",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "z9WyWjHarxh4c73I",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base3",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Immediate Sense of What Treads the Surface",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "z9WyWjHarxh4c73I",
+          "system": {
+            "description": "<p>The user has an instant sense of all creatures touching the ground within 1000 paces, with no more detail than rough mass, speed, and direction. It is activated by closing one’s eyes and touching the ear of the mask to the ground.</p><p>(Effect: Base 4, +1 Touch, +1 Part, +2 Size; Modifications +10 unlimited use)</p>",
+            "source": "TtA",
+            "page": 152,
+            "indexKey": "immediate-sense-of-what-treads-the-surface",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 2,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Eyes of the Bat",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/au.png",
+          "receptacleId": "z9WyWjHarxh4c73I",
+          "system": {
+            "description": "<p>As the spell of the same name found in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 127} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}. It is activated by closing one’s eyes and tilting one’s head rapidly once each to the left and to the right.</p><p>(Effect: Base 4, +1 Touch +1 Conc +3 Hearing; Modifications +5 maintains concentration, +4 uses/day)</p>",
+            "source": "TtA",
+            "page": 152,
+            "indexKey": "eyes-of-the-bat",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "au"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "hearing"
+            },
+            "targetSize": 0,
+            "complexity": -1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "mask-of-the-predator",
+      "line": 11292
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ej83hS0St6gS8dKz"
+}

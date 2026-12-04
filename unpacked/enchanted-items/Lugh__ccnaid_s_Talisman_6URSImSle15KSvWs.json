@@ -1,0 +1,413 @@
+{
+  "_id": "6URSImSle15KSvWs",
+  "name": "Lugh-éccnaid’s Talisman",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Lugh’s talisman is a slender staff of rowan wood that has developed a lustrous patina over nearly a century of use. An agate is affixed to the staff’s head, bound by strips of leather and resin. It has been opened to 20 pawns of vis so far, and 15 of those pawns have been spent on enchantments.</p>",
+    "source": "TtA",
+    "page": 104,
+    "indexKey": "lugh-eccnaids-talisman",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "9do1od0z2jA7WOsY",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Perfect Circle",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "9do1od0z2jA7WOsY",
+          "system": {
+            "description": "<p>The staff draws a geometrically-perfect standard-sized circle in the ground without the need for the magus to guide the staff, particularly useful when concentrating on other spells or preparing to cast a Circle spell. Note that a magus must still trace the circle by hand to actually cast a Ring or Circle spell (@ArsBook[arm5-core.692iXfUTOVE67j2k#no-hands p=56 alt=arm5-de.ZdmKVo5aptlcdnq7#no-hands title=\"Ars Magica Fifth Edition\"]{ArM5 , page 112} / @ArsBook[arm5-de.ZdmKVo5aptlcdnq7#no-hands p=139 alt=arm5-core.692iXfUTOVE67j2k#no-hands title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 139}).</p><p>(Effect: Base 3; Modifications: +10 Unlimited Use)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "perfect-circle",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Lifting the Dangling Puppet",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "9do1od0z2jA7WOsY",
+          "system": {
+            "description": "<p>As per the spell in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 134} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}.</p><p>(Effect: Base 4, +2 Voice, +1 Concentration; Modifications: +5 Device maintains concentration, +10 Unlimited Use, +10 for +20 penetration)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "lifting-the-dangling-puppet",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 20,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Invocation of Weariness",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "9do1od0z2jA7WOsY",
+          "system": {
+            "description": "<p>As per the spell in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 133} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}.</p><p>(Effect: Base 10 +2 Voice; Modifications: +10 Unlimited Use, +10 for +20 penetration)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "invocation-of-weariness",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 20,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Whispers Through the Black Gate",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "9do1od0z2jA7WOsY",
+          "system": {
+            "description": "<p>As per the spell in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 130} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}.</p><p>(Effect: Base 5, +1 Touch, +1 Concentration; Modifications: +10 Unlimited Use)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "whispers-through-the-black-gate",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": true,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Youthful Visage",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "9do1od0z2jA7WOsY",
+          "system": {
+            "description": "<p>Despite Lugh’s years, this effect returns his youthful appearance, becoming once more a man in his early thirties. In his vanity, he is rarely seen without this effect in operation, but mindful of additional Warping he suspends the effect when alone.</p><p>(Effect: Base 4, +1 Concentration; Modifications: +4 for 12/day, +5 device maintains concentration)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "the-youthful-visage",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": -1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "lugh-éccnaids-talisman",
+      "review": [
+        "Lifting the Dangling Puppet: Base note's magnitudes (2) ≠ the 3 the level needs",
+        "Lifting the Dangling Puppet: Base note's item modifiers (+26) ≠ fields (+25)",
+        "Invocation of Weariness: Base note's magnitudes (0) ≠ the 2 the level needs",
+        "Invocation of Weariness: Base note's item modifiers (+10) ≠ fields (+20)",
+        "Whispers Through the Black Gate: Base note's magnitudes (1) ≠ the 2 the level needs",
+        "Whispers Through the Black Gate: Base note's item modifiers (+11) ≠ fields (+10)",
+        "The Youthful Visage: Base note's magnitudes (0) ≠ the 1 the level needs",
+        "The Youthful Visage: Base note's item modifiers (+10) ≠ fields (+9)"
+      ],
+      "line": 7775
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!6URSImSle15KSvWs"
+}

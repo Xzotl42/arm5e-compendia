@@ -2,7 +2,74 @@
   "name": "Flawless Magic",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/hermetic.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Flawless Magic",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.arts.masteryXpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.bonuses.arts.masteryXpCoeff",
+            "value": 2,
+            "priority": null,
+            "type": "multiply"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "spellmastery",
+            "spellmastery"
+          ],
+          "subtype": [
+            "xpMod",
+            "xpCoeff"
+          ],
+          "option": [
+            null,
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "957TjQumMhRokvfu",
+      "origin": null,
+      "_key": "!items.effects!3wGfz0swU90h5KwO.957TjQumMhRokvfu"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +81,7 @@
   "system": {
     "description": "<p>You automatically master every spell that you learn. All your spells start with a score of 1 in the corresponding Spell Mastery Ability. You may choose a different special ability for every spell you have. Further, all your Advancement Totals for Spell Mastery Abilities are doubled.</p><p>&nbsp;</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 81,
     "type": "hermetic",
     "impact": {
       "value": "major"

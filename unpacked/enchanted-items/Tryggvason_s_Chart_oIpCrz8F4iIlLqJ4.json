@@ -1,0 +1,208 @@
+{
+  "_id": "oIpCrz8F4iIlLqJ4",
+  "name": "Tryggvason’s Chart",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This large circle of cured leather is attached to the <em>Paregro Mare’s</em> navigation console. Attached to the map is a weighted leader line that’s thrown off the back of the ship. On the map appears a real-time depiction of the surrounding ocean and all the information a sailor could need, including tides, depth information, and other ships. As long as the notation this map provides is understood by the sailor, he gets an additional +5 to his Navigation rolls.</p>",
+    "source": "MoH",
+    "page": 77,
+    "indexKey": "tryggvasons-chart",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "t3xwQp8qTVMWkX1H",
+          "sizeMultiplier": "large",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Reveal the Ocean’s Secrets",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "t3xwQp8qTVMWkX1H",
+          "system": {
+            "description": "<p><em>Reveal the Ocean’s Secrets</em> senses the motion, speed, and boundaries of the ocean up to 1500 feet in all directions. Tides, currents, obstacles, depth, and other such information are constantly gathered by this spell.</p><p>(Base 3, +1 Touch, +2 Sun, +1 Part, +2 Size, +1 Complexity; +1 2/day, +3 environmental trigger: sunrise/set)</p>",
+            "source": "MoH",
+            "page": 77,
+            "indexKey": "reveal-the-oceans-secrets",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 2,
+            "complexity": -2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger: sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Visualize the Water’s Flow",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "t3xwQp8qTVMWkX1H",
+          "system": {
+            "description": "<p>This effect produces an image of the information gathered by <em>Reveal the Ocean’s Secrets</em> in the form of a constantly updating, highly detailed map. The map uses a form of notation developed by Maris, and is not easily understood by those who are not taught their meanings.</p><p>(Base 1, +1 Touch, +2 Sun; +1 2/day, +3 environmental trigger: sunrise/set, +3 linked trigger)</p>",
+            "source": "MoH",
+            "page": 78,
+            "indexKey": "visualize-the-waters-flow",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger: sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "tryggvasons-chart",
+      "review": [
+        "Reveal the Ocean’s Secrets: Base note's magnitudes (7) ≠ the 4 the level needs"
+      ],
+      "line": 6370
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!oIpCrz8F4iIlLqJ4"
+}

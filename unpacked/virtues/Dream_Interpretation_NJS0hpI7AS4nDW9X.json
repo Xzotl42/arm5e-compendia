@@ -1,0 +1,103 @@
+{
+  "_id": "NJS0hpI7AS4nDW9X",
+  "name": "Dream Interpretation",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>The character can understand and interpret the secret meaning of dreams. This Virtue gives the Supernatural Ability Dream Interpretation 1, which may be used in place of Meditation to activate Holy Powers and also allows him to interpret dreams of a general nature. Mobeds may take Dream Interpretation, although it is not an Ability favored by their tradition. It may, however, be Initiated into as a Mystery Virtue.</p>",
+    "source": "C&C",
+    "page": 96,
+    "type": "supernatural",
+    "impact": {
+      "value": "major"
+    },
+    "indexKey": "dream-interpretation",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "XP bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.supernatural_DreamInterpretation.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusSupernaturalAbility"
+          ],
+          "subtype": [
+            "supernatural"
+          ],
+          "option": [
+            "DreamInterpretation"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "Wrtggo51aNKMCCI9",
+      "origin": null,
+      "_key": "!items.effects!NJS0hpI7AS4nDW9X.Wrtggo51aNKMCCI9"
+    }
+  ],
+  "folder": "BrKcudDhO4XVkfbh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "the-cradle-and-the-crescent",
+      "anchor": "dream-interpretation"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NJS0hpI7AS4nDW9X"
+}

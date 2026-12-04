@@ -1,0 +1,275 @@
+{
+  "_id": "9pf7Y6gXTNCv4hej",
+  "name": "Window on the World",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Throughout the Great Tower, there are large circular windows framed with a ring of stone. Some are glazed while others are open to the elements.</p>\n<p>These windows normally look out over the sky, offering light to the tower but no connection with the world beyond. But the stone ring is enchanted with two key effects. One effect affords a complete view over a distant place, and another displays that view within the ring.</p>\n<p>The Arcane Connection used by the first effect is placed in a small recess next to the window. The effect then shows the scene around the target, maintaining it constantly for as long as the Arcane Connection is active.</p>",
+    "source": "HP",
+    "page": 46,
+    "indexKey": "window-on-the-world",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "4M4rbokPdIvhg17y",
+          "sizeMultiplier": "large",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Summoning the Distant Senses",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "4M4rbokPdIvhg17y",
+          "system": {
+            "description": "<p>This effect uses all senses at Arcane Connection range, whether that connection is to a person or a place. All of these senses are gathered from the target area of approximately the same size as the room in which the device is housed. This is accommodated by the Special target, based on Room +1 magnitude. The effect has no particular point of view or field of vision, and species for all senses are gathered equally.</p>\n<p>If the target is mobile, then the effect follows the target and the scope of the collected images change as the target moves.</p>\n<p>The information gathered is directly accessible to the device’s user, but the additional effect described next ensures that all present in the room can also see the remote images.</p><p>(Base 5, +4 Arcane Connection, +2 Sun, +3 Special based on Room + 1 magnitude; +1 for 2/day, +3 triggered at sunrise and sunset)</p>",
+            "source": "HP",
+            "page": 46,
+            "indexKey": "summoning-the-distant-senses",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "special"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise and sunset",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Sight of Distant Places",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "4M4rbokPdIvhg17y",
+          "system": {
+            "description": "<p>This effect displays the images gained by the initial Intellego Imaginem effect. The illusion fills the room connected to the window. All of the information gathered by the first effect is reproduced and the user is able to move through the image by walking and turning within the room.</p>\n<p>The purpose of this effect is to display the Imaginem information gathered by the first effect. Without this second effect, the images (and sounds, tastes, smells, sensations) are accessible only to the device user, identified as the person who triggered the device by inserting the arcane connection into the receptacle. A variant device could be created that omitted this effect, which would limit the experience to a single user at a time.</p><p>(Base 5, +1 Touch, +2 Sun, +2 Room, +2 moving and complex images; +1 for 2/day, +3 triggered at sunrise and sunset)</p>",
+            "source": "HP",
+            "page": 47,
+            "indexKey": "sight-of-distant-places",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise and sunset",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Wizard’s Touch",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "4M4rbokPdIvhg17y",
+          "system": {
+            "description": "<p>Through this effect, the magus may manipulate any chosen item within the room or space to which the device has an active arcane connection. In fact, it is more proper to say that the magus may manipulate the room and its contents, but the illusory view of the place allows the magus a degree of control fine enough to identify and affect individual items.</p>\n<p>The prior effects enchanted into this device give him the sensory information he needs to be able to lift, turn, inspect, and move objects of size, up to the standard individual of its type. Typically this effect is activated by the magus physically interacting with the illusion of the objects cast around him in his own room. But there are limits to what the magus can do. As the spell has no Perdo requisite, the magus cannot destroy items (for instance, by crushing the illusions in his hands), but he could lift the item into the air and drop it, or throw it against a wall, perhaps causing it to smash.</p>\n<p>The effect design has a base Rego Terram level of 3 to control or move dirt in a very unnatural fashion, which allows for fine manual control by the device’s user. It also has two additional magnitudes allowing stone, glass, metal, and gemstones to be affected. The requisites listed are free, and simply allow the device to affect nonliving objects made of materials covered by those requisites.</p>\n<p>Note an Arcane Connection range, not Sight, is required in order to allow the user to manipulate these remote objects. As discussed in <em>Magi of Hermes</em>, the species displayed by the device are not sufficient to form a sight-based link between the magus and his target (@ArsBook[hermetic-projects.y1xgPWaz7PDiBSzQ#the-blade-of-lead p=101 title=\"Hermetic Projects\"]{page 101}).</p><p>(Base 3, +4 Arcane Connection, +1 Concentration, +3 Special based on Room +1, +2 affect metal and gemstones; +10 Unlimited Use)</p>",
+            "source": "HP",
+            "page": 47,
+            "indexKey": "the-wizards-touch",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": true,
+              "aq": true,
+              "au": false,
+              "co": true,
+              "he": true,
+              "ig": true,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "special"
+            },
+            "targetSize": 0,
+            "complexity": 5,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "window-on-the-world",
+      "review": [
+        "Summoning the Distant Senses: Base note's magnitudes (10) ≠ the 9 the level needs",
+        "The Wizard’s Touch: Base note's item modifiers (+11) ≠ fields (+10)"
+      ],
+      "line": 2025
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!9pf7Y6gXTNCv4hej"
+}

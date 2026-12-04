@@ -2,7 +2,65 @@
   "name": "Poor Hearing",
   "type": "flaw",
   "img": "systems/arm5e/assets/icons/VF/generalFlaw.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "-3 to rolls involving hearing",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "kE7cGiJuMQVs0jxj",
+      "origin": null,
+      "_key": "!items.effects!4XOLrwmTOdRWBOEc.kE7cGiJuMQVs0jxj"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +72,7 @@
   "system": {
     "description": "<p>Subtract 3 from rolls involving hearing. Speech that is hard for others to understand because of language, dialect, or accent is almost impossible for you to follow. You often pretend to be listening to people when in fact you are not.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 141,
     "type": "general",
     "impact": {
       "value": "minor"

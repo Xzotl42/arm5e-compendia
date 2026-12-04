@@ -1,0 +1,347 @@
+{
+  "_id": "mUb8xN63LdKzgeNz",
+  "name": "The Hermes",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The first vessel to be built at the completed Hermetic shipyard is a large ocean-going cog, <em>The Hermes</em>, so named for the Order and for the Greek god in his role as patron of travelers. <em>The Hermes</em> is opened for enchantment and invested with a number of effects to make the vessel more manageable and seaworthy. The key enchantment allows the ship to reconfigure the shape of its hull such that it can sail shallow inland waterways, as well as navigating the more challenging northern seas.</p>\n<h4>The Tillerman</h4>\n<p>ReHe 25<br>\nPen: +0, Constant Effect<br>\nR: Touch, D: Sun, T: Individual<br>\n<em>The Hermes</em> is fitted with a large rudder controlled by a sturdy tiller under the rear castle. Ordinarily, the tiller is manned with the tillerman taking commands from the captain or mate forward of the mast. But this effect allows the ship to take control of the rudder.</p>\n<p>By default, this effect keeps the tiller in the last position it was manually moved to. But this effect is unusual in that it is linked to and controlled by two other enchantments. The tiller is controlled according to the headings determined by both the Unerring Navigator and the Follow the Coast effects, shifting the rudder to keep <em>The Hermes</em> on course to its destination. While the tiller is being controlled by these effects the ship’s crew gain +3 to navigation and/or sailing rolls to reach the specified location, and +1 to navigate in relation to it.</p>\n<p>It has been enchanted as a constant effect but the additional control mechanisms have also been accounted for in the effect design.</p>\n<p>This effect allows <em>The Hermes</em> to sail with a smaller crew than normal without penalty to the ship’s handling.</p>\n<p>This effect has been enchanted into <em>The Hermes</em> as the rudder is often vulnerable and prone to damage in difficult waters. This allows the rudder to be replaced without losing the magic.</p>\n<p>(Base 3, +1 Touch, +2 Sun, +1 size; +1 for 2/day, +3 triggered at sunrise/set, +3 triggered by the Unerring Navigator, +3 triggered by Follow the Coast)</p>\n<p>Required Lab Total: 1 season (50), 2 seasons (38), 3 seasons (34), 4 seasons (32)<br></p>\n<p>Bonuses of +10 (ships), +5 (sailing), and +1 (Rego) apply to this enchantment, as does a bonus of +2 for prior Rego and/or Herbam effects.</p>\n<h4>Man the Sails</h4>\n<p>ReHe 26<br>\nPen: +0, Unlimited Use<br>\nR: Touch, D: Momentary, T: Group<br>\nWhen a crewman calls out his commands loudly and clearly, <em>The Hermes</em> obeys and draws the sails into the desired configuration. The target of the effect is whatever sails and rigging, treated as a Group, are rigged to the mast. Sails can be raised, lowered, or close-hauled, allowing the ship to tack through the wind. The crewman must make a Perception + Finesse Stress Roll against Ease Factor 6 to complete the action successfully.</p>\n<p>Use of this effect allows <em>The Hermes</em> to sail with a smaller crew than would otherwise be needed, and makes manipulating the sails quicker than mundane vessels, which also helps to make her more maneuverable.</p>\n<p>This effect is also controlled through the two navigational effects described earlier and the cost of the triggers for both of these are accommodated in the effect design.</p>\n<p>(Base 3, +1 Touch, +2 Group; +10 for unlimited use, +3 triggered by the Unerring Navigator, +3 triggered by Follow the Coast)</p>\n<p>Required Lab Total: 1 season (52), 2 seasons (39), 3 seasons (35), 4 seasons (33)<br></p>\n<p>Assuming this effect is enchanted within the Hermetic Shipyard, the magus receives the following bonuses to his Lab Total: +10 for ships, +5 for sailing, +1 for Rego, and +3 for prior Rego and/or Herbam effects.</p>",
+    "source": "HP",
+    "page": 67,
+    "indexKey": "the-hermes",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "vA1S3bOfrf8aTKkV",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Shape of the Coastal Buss",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "vA1S3bOfrf8aTKkV",
+          "system": {
+            "description": "<p>This effect allows <em>The Hermes</em> to change shape; its keel, deck, and strakes can transform from one design to another, in this case to a coastal buss able to navigate shallower waters and travel further upriver than a cog.</p>\n<p>Triggered by the captain or a crewman holding firm to the ship and calling for it to change, the ship reshapes itself, strakes pulling themselves free, decks folding themselves, planks stretching and contracting, and nails loosening themselves before finding new homes. At the end of the transformation the original cog is replaced by a smaller coastal buss. The effect is total, such that, where required, the construction of the ship can also change, from clinker-built to carvel, or vice versa. The ship’s rigging is also affected by these shape-changing spells, changing the sails in size and shape where needed.</p>\n<p>While the Rego technique governs the movement and control of the component parts, the Muto requisite changes them in size and shape, so that no new material is required and none is lost through the transformation. <em>The Hermes</em> itself maintains concentration on the transformation and the effect is ended either by command or by the vessel taking on another shape.</p>\n<p>The transformation is likely to be unnerving to first-timers, but the center of the top deck near to the mast is quite safe. Those at the side of the ship must take their chances.</p>\n<p>A distinct effect using the same level is required for each shape that the vessel can take, which means the same laboratory text cannot be used for subsequent shapes.</p><p>(Base 5, +1 Concentration, +3 size, +1 Muto requisite, +1 intricacy; +3 for 6 uses per day, +5 device maintains concentration)</p>",
+            "source": "HP",
+            "page": 68,
+            "indexKey": "shape-of-the-coastal-buss",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": true,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": true,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 3,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Magical Ballast",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "vA1S3bOfrf8aTKkV",
+          "system": {
+            "description": "<p>Weight and its distribution through the ship is vital to its handling. This effect ensures that <em>The Hermes</em> always comes to rest true and level in the water. <em>The Hermes</em> is treated as carrying a constant load, evenly distributed across the ship, no matter what cargo it is loaded with. This ensures that the crew can handle the ship as easily fully loaded as they can with an empty hold.</p>\n<p>Exceeding the ship’s tonnage causes the effect to fail and the ship’s handling to degrade, though it reasserts itself when the load has been reduced.</p><p>(Base 3, +2 Sun, +3 size; +1 2/day, +3 triggered at sunrise/set)</p>",
+            "source": "HP",
+            "page": 69,
+            "indexKey": "magical-ballast",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 3,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Unerring Navigator",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "vA1S3bOfrf8aTKkV",
+          "system": {
+            "description": "<p>This effect is activated by the magus or crewman calling for <em>The Hermes</em> to find a place represented by an arcane connection. The effect allows <em>The Hermes</em> to recognize the direction in which the target can be found. The arcane connection must remain in contact with the ship through the effect’s duration.</p>\n<p>While this effect, on its own, does not provide any bonus toward navigating the ship, later effects invested into <em>The Hermes</em> can use the knowledge that this effect provides.</p><p>(Base 4, +4 Arcane Connection, +1 Concentration; +5 maintain concentration, +10 for unlimited use)</p>",
+            "source": "HP",
+            "page": 69,
+            "indexKey": "the-unerring-navigator",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Follow the Coast",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "vA1S3bOfrf8aTKkV",
+          "system": {
+            "description": "<p>Activated by a crewman with clear sight of the coast, <em>The Hermes</em> can be commanded to follow the indicated coastline at a given distance. The coast must be sighted initially for targeting purposes, but does not thereafter need to be kept in sight by the crewman, as the enchantment grants this limited sensory ability to the vessel itself.</p>\n<p>The effect ends either by command by any of the crew or when the ship sails out of sight of the targeted coastline.</p>\n<p>The effect works by determining the direction and distance to the coast throughout the effect’s duration, which <em>The Hermes</em> itself maintains. As a navigational effect, it provides no bonuses or benefit to the crew unless used together with the Tillerman enchantment.</p><p>(Base 2, +1 Concentration, +4 Vision; +10 unlimited use, +5 maintain concentration)</p>",
+            "source": "HP",
+            "page": 69,
+            "indexKey": "follow-the-coast",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "building-the-hermes",
+      "review": [
+        "Shape of the Coastal Buss: Base note's magnitudes (5) ≠ the 6 the level needs",
+        "Shape of the Coastal Buss: Base note's item modifiers (+9) ≠ fields (+8)",
+        "The Unerring Navigator: Base note's magnitudes (4) ≠ the 5 the level needs",
+        "The Unerring Navigator: Base note's item modifiers (+16) ≠ fields (+15)",
+        "Follow the Coast: Base note's magnitudes (4) ≠ the 5 the level needs",
+        "Follow the Coast: Base note's item modifiers (+16) ≠ fields (+15)",
+        "The Tillerman: not automated, text only (spell part 21 (level 25 − item 4) unreachable from base 3)",
+        "Man the Sails: not automated, text only (spell part 13 (level 26 − item 13) unreachable from base 3)"
+      ],
+      "line": 2905
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!mUb8xN63LdKzgeNz"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "3BDWqFwnAEP0igZY",
+  "name": "The Gate of Countless Vistas",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The Gate of Countless Vistas is an arched doorway made of stone. It is usually set into a wall rather than standing free, but if the latter is preferred, the doorway is equipped with a stout oak door fastened with an impressive iron lock. This door is not part of the enchantment — it just stops covenfolk accidentally straying through the gateway. The arch has a particularly prominent keystone at its apex; this keystone has a rectangular niche cut into it.</p>",
+    "source": "TME",
+    "page": 109,
+    "indexKey": "the-gate-of-countless-vistas",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "tzzDP9OuoKLdBjbf",
+          "sizeMultiplier": "large",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Longest Step Made Short",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "tzzDP9OuoKLdBjbf",
+          "system": {
+            "description": "<p>Transports one person, his clothes, and his equipment to a location designated by the Arcane Connection placed in the Gate’s niche. Each time this effect is added to the enchantment, it is keyed to a different trigger word. Each user is given his own password, to be uttered as he steps over the threshold of the arch.</p><p>(Base 35, +1 Touch)</p>",
+            "source": "TME",
+            "page": 110,
+            "indexKey": "the-longest-step-made-short",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 35,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-the-gate-of-countless-vistas",
+      "line": 4271
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!3BDWqFwnAEP0igZY"
+}

@@ -1,0 +1,617 @@
+{
+  "_id": "BhFLnJwp5zyjm9p2",
+  "name": "Flint Wand",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Monica’s wand is a cylinder of flint with bronze bands. It has the following attunements, not all of which are used in the enchantments currently placed within it:</p>\n<p>+9 Causing Paralysis<br>\n+4 Control things at a distance<br>\n+4 Destroy things at a distance<br>\n+3 Ignem<br>\n+3 Project Missile<br>\n+6 Protection from faeries<br>\n+2 Repel things at a distance<br>\n+3 Terram</p>\n<h4>A Second Iteration of the Invisible Siege Engine</h4>\n<p>ReTe 15<br>\nPen +40, 24/day<br>\nR: Voice, D: Mom, T: Ind<br>\nThe same spell as earlier, reinvested once Monica became more powerful.</p>\n<p>(Effect: Base 4, +2 Voice; Modifications +5, 24 uses per day, +20 Penetration).</p>",
+    "source": "AtD",
+    "page": 33,
+    "indexKey": "flint-wand",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "hybWzJBOOwn9TgRK",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Earth Split Asunder",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "hybWzJBOOwn9TgRK",
+          "system": {
+            "description": "<p>As per <em>@UUID[Compendium.arm5e-compendia.spells.Item.mztwd3lXOZRUfFb0]{The Earth Split Asunder}</em> (@ArsBook[arm5-core.kP315QezhjDfG8NY#the-earth-split-asunder p=156 alt=arm5-de.fiWLL2fhZq9Eqg0Z#the-earth-split-asunder title=\"Ars Magica Fifth Edition\"]{ArM5 , page 156} / @ArsBook[arm5-de.fiWLL2fhZq9Eqg0Z#the-earth-split-asunder p=364 alt=arm5-core.kP315QezhjDfG8NY#the-earth-split-asunder title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 364}). Item maintains concentration.</p><p>(Effect: Base 3, +2 Voice, +1 Conc, +1 Part, +2 size, +1 fancy effect. Modifications +5, 24 uses per day, +5 maintains concentration)</p>",
+            "source": "AtD",
+            "page": 33,
+            "indexKey": "earth-split-asunder",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 2,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Endurance of the Berserkers",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "hybWzJBOOwn9TgRK",
+          "system": {
+            "description": "<p>As <em>@UUID[Compendium.arm5e-compendia.spells.Item.vK7rhT9LiKjzMdxx]{Endurance of the Berserkers}</em> (@ArsBook[arm5-core.Xj5nuvtgrBnZ8288#endurance-of-the-berserkers p=134 alt=arm5-de.yh9N0iS0wBb4Y907#endurance-of-the-berserkers title=\"Ars Magica Fifth Edition\"]{ArM5 , page 134} / @ArsBook[arm5-de.yh9N0iS0wBb4Y907#endurance-of-the-berserkers p=338 alt=arm5-core.Xj5nuvtgrBnZ8288#endurance-of-the-berserkers title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 338}), but with Touch range. Item maintains concentration.</p><p>(Effect: Base 10, +1 Touch, +1 Conc; Modifications +5, 24 uses per day, +5 maintains concentration)</p>",
+            "source": "AtD",
+            "page": 33,
+            "indexKey": "endurance-of-the-berserkers",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Invisible Siege Engine",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "hybWzJBOOwn9TgRK",
+          "system": {
+            "description": "<p>As <em>@UUID[Compendium.arm5e-compendia.spells.Item.h0GaBkQx59gfUnSf]{Wielding the Invisible Sling}</em> (@ArsBook[arm5-core.kP315QezhjDfG8NY#wielding-the-invisible-sling p=155 alt=arm5-de.fiWLL2fhZq9Eqg0Z#wielding-the-invisible-sling title=\"Ars Magica Fifth Edition\"]{ArM5 , page 155-156} / @ArsBook[arm5-de.fiWLL2fhZq9Eqg0Z#wielding-the-invisible-sling p=363 alt=arm5-core.kP315QezhjDfG8NY#wielding-the-invisible-sling title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 363}), but permits the flinging of objects up to three feet across.</p><p>(Effect: Base 4, +2 Voice; Modifications +5, 24 uses per day)</p>",
+            "source": "AtD",
+            "page": 33,
+            "indexKey": "the-invisible-siege-engine",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Object of Increased Size",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "hybWzJBOOwn9TgRK",
+          "system": {
+            "description": "<p>As per the spell of the same name (@ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 154} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}).</p><p>(Effect: Base 4, +1 Touch, +2 Sun; Modifications +5, 24 uses per day)</p>",
+            "source": "AtD",
+            "page": 33,
+            "indexKey": "object-of-increased-size",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Obliteration of the Metallic Barrier",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "hybWzJBOOwn9TgRK",
+          "system": {
+            "description": "<p>As per the spell of the same name (@ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 155} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}). Often used to follow <em>@UUID[Compendium.arm5e-compendia.spells.Item.5rn9s7Jlfj86olvE]{Wall of Protecting Stone}</em>.</p><p>(Effect: Base 5, +1 Touch, +1 size, +1 Rego to fling the objects away: Modifications +5, 24 uses per day)</p>",
+            "source": "AtD",
+            "page": 33,
+            "indexKey": "obliteration-of-the-metallic-barrier",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 1,
+            "complexity": -1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Sense the Feet That Tread the Earth",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "hybWzJBOOwn9TgRK",
+          "system": {
+            "description": "<p>As per the spell of the same name (@ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 154} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}). The talisman maintains concentration.</p><p>(Effect: Base 4, +1 Conc, +1 Touch, +1 Part, +3 size; Modifications +5, 24 uses per day, +5 maintains concentration)</p>",
+            "source": "AtD",
+            "page": 33,
+            "indexKey": "sense-the-feet-that-tread-the-earth",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 3,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Stone Tell of the Mind that Sits",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "hybWzJBOOwn9TgRK",
+          "system": {
+            "description": "<p>As per the spell of the same name (@ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 154} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}). The talisman maintains concentration.</p><p>(Effect: Base 20, +1 Touch, +1 Conc: Modifications +5 24 uses per day, +5 maintains concentration)</p>",
+            "source": "AtD",
+            "page": 33,
+            "indexKey": "stone-tell-of-the-mind-that-sits",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Wings of the Soaring Wind",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/au.png",
+          "receptacleId": "hybWzJBOOwn9TgRK",
+          "system": {
+            "description": "<p>As per the spell of the same name (@ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 126} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}). The talisman maintains concentration.</p><p>(Effect: Base 5, +1 Touch, +1 Conc, +2 highly unnatural, +1 requisite; Modifications +5, 24 uses per day, +5 maintains concentration)</p>",
+            "source": "AtD",
+            "page": 33,
+            "indexKey": "wings-of-the-soaring-wind",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": true
+            },
+            "form": {
+              "value": "au"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gdo9HEDBeBUKhGy0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "against-the-dark-the-transylvanian-tribunal",
+      "anchor": "talisman-flint-wand",
+      "review": [
+        "Earth Split Asunder: Base note's magnitudes (12) ≠ the 6 the level needs",
+        "Earth Split Asunder: Base note's item modifiers (+5) ≠ fields (+10)",
+        "Endurance of the Berserkers: Base note's magnitudes (7) ≠ the 2 the level needs",
+        "Endurance of the Berserkers: Base note's item modifiers (+5) ≠ fields (+10)",
+        "The Invisible Siege Engine: Base note's magnitudes (7) ≠ the 2 the level needs",
+        "Object of Increased Size: Base note's magnitudes (8) ≠ the 3 the level needs",
+        "Obliteration of the Metallic Barrier: Base note's magnitudes (8) ≠ the 3 the level needs",
+        "Sense the Feet That Tread the Earth: Base note's magnitudes (11) ≠ the 6 the level needs",
+        "Sense the Feet That Tread the Earth: Base note's item modifiers (+5) ≠ fields (+10)",
+        "Stone Tell of the Mind that Sits: Base note's magnitudes (1) ≠ the 2 the level needs",
+        "Stone Tell of the Mind that Sits: Base note's item modifiers (+6) ≠ fields (+10)",
+        "Wings of the Soaring Wind: Base note's magnitudes (10) ≠ the 5 the level needs",
+        "Wings of the Soaring Wind: Base note's item modifiers (+5) ≠ fields (+10)",
+        "A Second Iteration of the Invisible Siege Engine: not automated, text only (spell part -10 (level 15 − item 25) unreachable from base 4)"
+      ],
+      "line": 1448
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!BhFLnJwp5zyjm9p2"
+}

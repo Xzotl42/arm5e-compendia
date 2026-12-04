@@ -1,0 +1,205 @@
+{
+  "_id": "NEU7gfeHvyVWRel5",
+  "name": "The Thermal Bath of Good Humor",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This invested item is a bath in which the covenfolk (and magi) can bathe in water heated by the volcano. Regular bathing in these waters increases the health of the characters. On the other hand, a version of this bath <em>The Thermal Bath of Scalded Flesh</em> could be invented as a sadistic torture device.</p>\n<p>The bath is a huge item; if it is made of stone, it requires 20 pawns to open for enchantment (this takes one season and a Magic Theory Score of 10). If the bath is made of metal (iron or copper), it requires 25 pawns to open for enchantment (this takes one season and a Magic Theory Score of 13). The effects later only require 1 and 3 pawns to invest, which means that there is plenty of room in the bath for other effects.</p>",
+    "source": "HP",
+    "page": 22,
+    "indexKey": "the-thermal-bath-of-good-humor",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "yAyzGHgp0ez6Ms2q",
+          "sizeMultiplier": "huge",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Test the Water’s Effect",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "yAyzGHgp0ez6Ms2q",
+          "system": {
+            "description": "<p>This effect determines the temperature in the bath. When the temperature drops below a comfortable bathing temperature, it activates the heating effect <em>Fill the Bath</em>. If the bath is intended to be <em>The Thermal Bath of Scalded Flesh</em>, then this effect is invented to monitor around (and activate the <em>Fill the Bath</em> effect at) the boiling temperature of water.</p><p>(Base 2, +1 Touch, +2 Sun; +4 constant effect)</p>",
+            "source": "HP",
+            "page": 22,
+            "indexKey": "test-the-waters-effect",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "constant effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Fill the Bath Effect",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "yAyzGHgp0ez6Ms2q",
+          "system": {
+            "description": "<p>This effect causes the water in the bath to move through the air, pass over a volcanically heated region, and then back in a circle into the bath. The water travels in its circuit as a gentle stream suspended in the air at about waist height. The water returns to the bath warmed and dissolved in the water are a number of beneficial mineral salts.</p>\n<p>If the bath is being controlled to a comfortable bathing temperature, then any characters who bathe once a day for most of the year receives a +1 Living Condition modifier to their Aging Rolls for that year, and a +1 Modifier to any Recovery Rolls they make during the year (see @ArsBook[arm5-core.LF4dSXDcyU5vgUYz#living-conditions p=170 title=\"Ars Magica Fifth Edition\"]{ArM5 , pages 168} and 179). This modifier cannot be increased by more frequent bathing. These beneficial effects come from the mineral salts that are entrained in the water. The beneficial effects are not magical in origin, and a character who constantly uses the bath in this way does not gain Warping Points. The bath does not need to be able to detect the mineral salts as they are naturally present in the volcano. If for some reason, the mineral salts are lacking from the volcano (which would be highly unusual) then the bath has no beneficial effects on the bather — apart from cleanliness, of course!</p>\n<p>If the bath is being controlled to a scalding temperature, then any character immersed in the bath takes +12 damage each round due to the elevated temperature.</p>\n<p>The effect requires both the presence of water in the bath and a volcanic region to heat the water within Sight range. If either of these elements are missing the effect does not activate.</p><p>(Base 1, +3 Sight, +1 Diameter, +2 very unnatural effect; +10 unlimited uses per day, +3 linked trigger (<em>Test the Waters</em>))</p>",
+            "source": "HP",
+            "page": 22,
+            "indexKey": "fill-the-bath-effect",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "sight"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger (Test the Waters)",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-thermal-bath-of-good-humor",
+      "line": 932
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NEU7gfeHvyVWRel5"
+}

@@ -1,0 +1,337 @@
+{
+  "_id": "luDUTaDQHakDfeoY",
+  "name": "The Sphere of Caelus’ Octahedron",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Titus of Jerbiton created this device after acquiring a lodestone of Caelus’ Octahedron, to find a way into the regio.</p>\n<p>The Sphere is hollow, about six inches in diameter, and comprised of six wedges.</p>\n<p>The Sphere’s latitude and longitude marks are filled with opal dust (+4 travel, +5 sight). The sphere itself is made of silver (+2 Intellego effects) and is polished to a mirrored surface (+6 display images). It must have an Arcane Connection to a regio placed inside it before it can be used.</p>",
+    "source": "TTT",
+    "page": 19,
+    "indexKey": "the-sphere-of-caelus-octahedron",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "jwSWrEP3ZfCyzKJc",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Seek the Passage",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "jwSWrEP3ZfCyzKJc",
+          "system": {
+            "description": "<p>This effect finds the entrance to a Magic regio to which the Arcane Connection inside the sphere is connected. The direction is displayed on the surface of the sphere, and can easily be followed.</p><p>(Base 3, +4 Arc, +1 Conc; +10 unlimited uses)</p>",
+            "source": "TTT",
+            "page": 19,
+            "indexKey": "seek-the-passage",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Behold the Gate",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "jwSWrEP3ZfCyzKJc",
+          "system": {
+            "description": "<p>This effect allows the holder of the sphere to see the entrance to a Magic regio, and find his way between the levels, leading others if desired.</p><p>(Base 3, +1 Touch, +1 Conc, +4 Vision; +2 3 uses/day)</p>",
+            "source": "TTT",
+            "page": 19,
+            "indexKey": "behold-the-gate",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Scry Beyond the Mantle",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "jwSWrEP3ZfCyzKJc",
+          "system": {
+            "description": "<p>The wielder views the immediate area surrounding object to which the Arcane Connection is linked. Darkness and containers block vision, as normal. The effect includes a requisite to find a way through regio boundaries, and thus works even if a particular regio normally blocks magic across the boundary, as long as the regio can be entered by following a particular route. Note that the effect also works if the Arcane Connection is connected to something that is not in a regio.</p><p>(Base 4, +4 Arc, +1 Diameter, +1 requisite; +10 unlimited uses)</p>",
+            "source": "TTT",
+            "page": 19,
+            "indexKey": "scry-beyond-the-mantle",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": true
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Touch the Mantle",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "jwSWrEP3ZfCyzKJc",
+          "system": {
+            "description": "<p>The wielder of the sphere can cast effects on the item to which the Arcane Connection is linked, as through the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.zadpMfjKtjmkLPUD]{Opening the Intangible Tunnel}.</em> This effect can support spells of up to level 20. The effect includes a requisite to find a way through regio boundaries, and thus works even if a particular regio normally blocks magic across the boundary, as long as the regio can be entered by following a particular route. Note that the effect also works if the Arcane Connection is connected to something that is not in a regio.</p><p>(Base 3, +4 Arc, +1 Conc, +1 requisite; +10 unlimited uses, +5 item maintains concentration)</p>",
+            "source": "TTT",
+            "page": 20,
+            "indexKey": "touch-the-mantle",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": true,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "a40fyuKws1GM5VQa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "thrice-told-tales",
+      "anchor": "the-sphere-of-caelus-octahedron",
+      "line": 900
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!luDUTaDQHakDfeoY"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "uMNbUL9Kg2m3NnUM",
+  "name": "The Stonemason’s Art",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Given a single block of stone, this chisel enchanted with a Rego craft magic effect chips away at the stone under the control of its wielder to create the correctly formed shape, be it part of a column, a ceiling rose, or a fully-formed statue.</p>",
+    "source": "HP",
+    "page": 41,
+    "indexKey": "the-stonemasons-art",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "EhaznvZpIy2b6E4Y",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Stonemason’s Art",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "EhaznvZpIy2b6E4Y",
+          "system": {
+            "description": "<p>Given a single block of stone, this chisel enchanted with a Rego craft magic effect chips away at the stone under the control of its wielder to create the correctly formed shape, be it part of a column, a ceiling rose, or a fully-formed statue.</p>\n<p>A Per + Finesse stress roll is required to control this spell against an Ease Factor that increases with the complexity of the piece.</p>\n<table>\n<thead>\n<tr>\n<th>Item</th>\n<th>Ease Factor</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>An even stone block</td>\n<td>9</td>\n</tr>\n<tr>\n<td>A column drum</td>\n<td>12</td>\n</tr>\n<tr>\n<td>A ceiling vault rib</td>\n<td>15</td>\n</tr>\n</tbody>\n</table>\n<p>Use of this device adds +1 to the mason’s Craft: Mason when determining how long construction takes.</p>\n<p>The Perdo requisite is required as the spell does not simply process or rearrange components but diminishes the stone, by destroying parts of the block, in order to do its work.</p><p>(Base 2, +1 Touch, +1 stone, +1 flexibility; +10 for unlimited use)</p>",
+            "source": "HP",
+            "page": 41,
+            "indexKey": "the-stonemasons-art",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": true,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-stonemasons-art",
+      "line": 1735
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!uMNbUL9Kg2m3NnUM"
+}

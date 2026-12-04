@@ -1,0 +1,144 @@
+{
+  "_id": "2P3iJCOFgGqPcKeC",
+  "name": "The Eternally Changing Lyre",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A lyre made from a cinnamon tree, with a magnet and mercury inside a glass stone on the front. 16 pawns were used to open it, 7 for instilling effects. The original lyre was a great work from one of the finest instrument makers in France. It gives the user a +3 on all Music rolls (see @ArsBook[city-and-guild.vPubPGqekr2oMWLY#finished-goods-craft-levels p=69 title=\"City & Guild\"]{City & Guild , page 69}).</p>\n<h4>Invisible Musician</h4>\n<p>ReAn 5<br>\nPen +0, 12/day, item maintains concentration<br>\nR: Personal, D: Concentration, T: Individual<br>\nMakes the lyre play music that the user can change by concentrating.</p>\n<p>(Effect: Base 1, +1 Concentration, +1 complexity; +4 12/day, +5 maintains concentration for a total of 12 levels)</p>\n<h4>Dance Horror</h4>\n<p>ReMe 35<br>\nPen +0, 12/day<br>\nR: Voice, D: Sun, T: Individual<br>\nMakes the target dance until he has no Fatigue levels or the duration ends. Every round he has to make an Stamina roll against an Ease Factor of 6, or lose a Fatigue level.</p>\n<p>(Effect: Base 15, +2 Voice, +2 Sun; +4 12/day, for a total of 39 levels)</p>",
+    "source": "MoH",
+    "page": 126,
+    "indexKey": "the-eternally-changing-lyre",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "hMasQQlsC3Gjo9wy",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Unaging Wood",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "hMasQQlsC3Gjo9wy",
+          "system": {
+            "description": "<p>Makes the lyre hard and flexible like good sheet metal. This gives a small penalty of –1 to music rolls.</p><p>(Effect: Base 4, +2 Sun; +3 levels environmental trigger, +1 level 2/day, for a total of 14 levels)</p>",
+            "source": "MoH",
+            "page": 126,
+            "indexKey": "unaging-wood",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": -5,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-the-eternally-changing-lyre",
+      "review": [
+        "Unaging Wood: Base note's magnitudes (2) ≠ the -3 the level needs",
+        "Invisible Musician: not automated, text only (spell part -4 (level 5 − item 9) unreachable from base 1)",
+        "Dance Horror: not automated, text only (spell part 31 (level 35 − item 4) unreachable from base 15)"
+      ],
+      "line": 10113
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!2P3iJCOFgGqPcKeC"
+}

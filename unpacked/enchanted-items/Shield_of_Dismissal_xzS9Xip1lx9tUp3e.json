@@ -1,0 +1,139 @@
+{
+  "_id": "xzS9Xip1lx9tUp3e",
+  "name": "Shield of Dismissal",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Just within the gateway a grog waits and watches approaching visitors. Those of obvious rank or wealth are always admitted, but known troublemakers or those who appear to be of no importance, French, or clearly allied with the crusade are turned away with a magic item created by Ahenobarbus to try to reduce the flow of unwanted visitors.</p>\n<p>A shield with the embossed shape of a set of panpipes, covered in gold leaf.</p>",
+    "source": "TtA",
+    "page": 62,
+    "indexKey": "shield-of-dismissal",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "1gpoULDAbvxR8pDt",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Subtle Shift of the Intended Destination",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "1gpoULDAbvxR8pDt",
+          "system": {
+            "description": "<p>When the user slaps the symbol of the panpipe and calls out to visible targets “Lost your way have you?”, they suddenly feel the urge to avoid the covenant, and instead seek out a place holding special significance for them. At the end of the duration the targets may remember intending to go to the covenant, but not why they did not.</p><p>(Effect: Base 5, +2 Voice, +2 Sun, +2 Group; Modifications +2 uses/day)</p>",
+            "source": "TtA",
+            "page": 62,
+            "indexKey": "subtle-shift-of-the-intended-destination",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "shield-of-dismissal",
+      "line": 4381
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!xzS9Xip1lx9tUp3e"
+}

@@ -1,0 +1,142 @@
+{
+  "_id": "mlq1XHPEWNnk1BeC",
+  "name": "The Flying Buttress",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>One distinctive feature of cathedrals across Mythic Europe is the set of external supports, or buttresses, that help strengthen and support the structure’s walls. These work by distributing the weight, load, and lateral forces placed on the structure by its own mass and, in particular, the roof.</p>\n<p>Buttresses in mundane buildings need to be anchored firmly into the ground to disperse the forces, but this is impossible with the Great Tower. In this case, the buttresses must support themselves through Rego magic.</p>\n<p>These devices take the form of small pillars external to the Great Tower. They are connected through stonework built out from the tower to the buttress, usually in a sweeping arch, but a straight bridge of stone may be used. Each buttress is enchanted such that the pillar floats in mid-air and resists all attempts to move it from its position. This provides a +1 modifier to stress checks against events that threaten to damage the tower. The Great Tower can benefit from a number of these devices equal to the master mason’s Craft: Mason score.</p>",
+    "source": "HP",
+    "page": 41,
+    "indexKey": "the-flying-buttress",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "Fc8JLLvEEP0LgVfn",
+          "sizeMultiplier": "small",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Flying Buttress",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "Fc8JLLvEEP0LgVfn",
+          "system": {
+            "description": "<p>One distinctive feature of cathedrals across Mythic Europe is the set of external supports, or buttresses, that help strengthen and support the structure’s walls. These work by distributing the weight, load, and lateral forces placed on the structure by its own mass and, in particular, the roof.</p>\n<p>Buttresses in mundane buildings need to be anchored firmly into the ground to disperse the forces, but this is impossible with the Great Tower. In this case, the buttresses must support themselves through Rego magic.</p>\n<p>These devices take the form of small pillars external to the Great Tower. They are connected through stonework built out from the tower to the buttress, usually in a sweeping arch, but a straight bridge of stone may be used. Each buttress is enchanted such that the pillar floats in mid-air and resists all attempts to move it from its position. This provides a +1 modifier to stress checks against events that threaten to damage the tower. The Great Tower can benefit from a number of these devices equal to the master mason’s Craft: Mason score.</p>\n<p>The buttress may be used for other purposes, such as a supporting a watchtower, though building any more than a simple room on top of the pillar detracts from its primary purpose and negates the +1 bonus.</p>\n<p>The additional magnitudes for size in the effect design ensure that the buttress resists the weight of the tower bearing down on it.</p><p>(Base 3, +2 Sun, +1 stone, 3 size; +1 for 2/day, +3 triggered at sunrise/set)</p>",
+            "source": "HP",
+            "page": 41,
+            "indexKey": "the-flying-buttress",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 4,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-flying-buttress",
+      "review": [
+        "The Flying Buttress: Base note's magnitudes (3) ≠ the 6 the level needs"
+      ],
+      "line": 1791
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!mlq1XHPEWNnk1BeC"
+}

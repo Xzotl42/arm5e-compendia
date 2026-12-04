@@ -1,0 +1,271 @@
+{
+  "_id": "qcSXb0WO0o4Z4BWh",
+  "name": "The Reliquary",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The object that is venerated as a reliquary is actually a powerful Hermetic device crafted to trap spirits, in particular demons.</p>\n<p>The reliquary has been enchanted into two parts — the main reliquary that traps the demon (Ensorcell the Luciferian Spirit) and a large gemstone embedded on its front (Pious Veil of Hermetic Might), and now broken off by Father Herbert, designed to suppress the demon’s powerful corruptive powers.</p>",
+    "source": "ToME",
+    "page": 150,
+    "indexKey": "the-reliquary",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "Vvf6cAY3Wo4riRzG",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Ensorcell the Luciferian Spirit",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "Vvf6cAY3Wo4riRzG",
+          "system": {
+            "description": "<p>This magical device traps any one Infernal spirit within the reliquary, making it unable to move beyond the boundaries of the box. The effect is activated when the door is closed, and ended if the door is reopened. This effect cannot draw a spirit into the reliquary; the item’s creator used a spell for that. The effect must Penetrate, and thus can, normally, affect a creature with an Infernal Might of 41 or lower. However, both Magic Resistance and Penetration are affected by the local aura (@ArsBook[arm5-core.ibGw0Wqq5V6p1kpt#magic-resistance-and-penetration p=184 alt=arm5-de.8s4DBJbFis717F0n#magic-resistance-and-penetration title=\"Ars Magica Fifth Edition\"]{ArM5 , page 183} / @ArsBook[arm5-de.8s4DBJbFis717F0n#magic-resistance-and-penetration p=411 alt=arm5-core.ibGw0Wqq5V6p1kpt#magic-resistance-and-penetration title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 411}); in a Divine or Magic aura, the affected Might is effectively increased by twice the aura, while in an Infernal aura it is decreased by twice the aura. The demon currently held is weak enough to be restrained in any Infernal aura, but the crafter was not sure of that.</p><p>(Base 4 (by analogy with ReCo), +2 Special (based on Touch), +2 Sun; +1 2/day, +3 environmental trigger, +21 Penetration)</p>",
+            "source": "ToME",
+            "page": 150,
+            "indexKey": "ensorcell-the-luciferian-spirit",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "special"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 42,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Pious Veil of Hermetic Might",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "Vvf6cAY3Wo4riRzG",
+          "system": {
+            "description": "<p>This enchanted gem suppresses the supernatural powers of a single infernal creature touching it, up to level 20 (or powers from creatures with a Might score of 20 or less; see @ArsBook[arm5-core.5ZSEbLcuZt0L95ec p=191 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 191}). The gem actually reaches the inside of the reliquary, through a tiny hole, thus touching the demon within.</p><p>(Base 30, +1 Touch, +2 Sun; +1 2/day, +3 environmental trigger, +11 Penetration)</p>",
+            "source": "ToME",
+            "page": 150,
+            "indexKey": "pious-veil-of-hermetic-might",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 30,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 22,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Seal Evil Within",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "Vvf6cAY3Wo4riRzG",
+          "system": {
+            "description": "<p>This effect moves the metal of the reliquary, as if worked by a metalsmith, to seal the door shut. A Perception + Finesse roll by the person using the reliquary determines how elegant the seal appears. Although the magic is momentary, the metal remains sealed after it ends. The seal must be broken by mundane means, but the magic can seal it again. It is activated by closing the reliquary’s door and closing the latch.</p><p>(Base 4)</p>",
+            "source": "ToME",
+            "page": 150,
+            "indexKey": "seal-evil-within",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "OfGNlVMD4JPJHdMV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "tales-of-mythic-europe",
+      "anchor": "the-reliquary",
+      "line": 5859
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!qcSXb0WO0o4Z4BWh"
+}

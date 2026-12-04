@@ -1,0 +1,139 @@
+{
+  "_id": "MtB4sI9vUDLrdrdi",
+  "name": "Pitch Brush",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted item is a brush that is used to paint a dark tar infused with volcanic ash onto the hull of a boat. The brush causes the tar to magically seal, and until the effect expires the boat can be rowed or sailed on lava without damage.</p>",
+    "source": "HP",
+    "page": 14,
+    "indexKey": "pitch-brush",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "YR3fjYAAChmigc0X",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Pitch Brush",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "YR3fjYAAChmigc0X",
+          "system": {
+            "description": "<p>This enchanted item is a brush that is used to paint a dark tar infused with volcanic ash onto the hull of a boat. The brush causes the tar to magically seal, and until the effect expires the boat can be rowed or sailed on lava without damage.</p>\n<p>Other items, such as oars or even a person, can also be painted in the pitch. Each charge is enough to paint the hull of a small boat or a single person. However, as the effect has a Part target, larger items can be fully protected by painting it with several charges’ worth of the pitch. If only the hull of the boat is painted, then other parts of the boat will not be protected if they come in contact with the lava. This might happen if the boat capsizes, for example.</p>\n<p>This spell is based on the Rego Aquam guideline to ward against a mundane liquid, and the Ignem requisite prevents the heat damage (with an additional two magnitudes due to the intensity of the heat).</p><p>(Base 5, +1 Touch, +3 Moon, +1 Part, +1 Ignem requisite, +2 intense heat; +3 six uses per day)</p>",
+            "source": "HP",
+            "page": 14,
+            "indexKey": "pitch-brush",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": true,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moon"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "pitch-brush",
+      "line": 539
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!MtB4sI9vUDLrdrdi"
+}

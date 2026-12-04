@@ -1,0 +1,143 @@
+{
+  "_id": "2jr42TUuILbORlpy",
+  "name": "Observe the Color of the (Sphere) Sphere",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Enchanted into a lens, this effect detects subtle variations in light emitted by the specified sphere, with each lens designed for a particular celestial sphere as denoted by the symbols engraved around its edge.</p>",
+    "source": "Dies",
+    "page": 41,
+    "indexKey": "observe-the-color-of-the-sphere-sphere",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "55bzrnZeo10Z0InH",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Observe the Color of the (Sphere) Sphere",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "55bzrnZeo10Z0InH",
+          "system": {
+            "description": "<p>Enchanted into a lens, this effect detects subtle variations in light emitted by the specified sphere, with each lens designed for a particular celestial sphere as denoted by the symbols engraved around its edge.</p>\n<p>The effect is designed to detect the active magical influence of the spheres, so the base level is relatively low. The effect must collect as much separate information as possible and so the additional magnitudes required increase the level of the effect.</p><p>(Base: 5, +1 Concentration, +4 vision, +1 for non-Hermetic, +2 Technique and Form; Modifications: +5 Device maintains concentration)</p>",
+            "source": "Dies",
+            "page": 41,
+            "indexKey": "observe-the-color-of-the-sphere-sphere",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "9bt5WnZC57uQbLuE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "dies-irae-a-book-of-wrathful-days",
+      "anchor": "observe-the-color-of-the-sphere-sphere",
+      "review": [
+        "Observe the Color of the (Sphere) Sphere: Base note's magnitudes (7) ≠ the 8 the level needs",
+        "Observe the Color of the (Sphere) Sphere: Base note's item modifiers (+6) ≠ fields (+5)"
+      ],
+      "line": 2138
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!2jr42TUuILbORlpy"
+}

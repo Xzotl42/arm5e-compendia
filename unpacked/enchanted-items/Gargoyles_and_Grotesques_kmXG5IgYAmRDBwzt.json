@@ -1,0 +1,271 @@
+{
+  "_id": "kmXG5IgYAmRDBwzt",
+  "name": "Gargoyles and Grotesques",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The following effects can be enchanted into a single stone grotesque, carved independently of the Great Tower, and they allow the statue to act as watchman, alerting the tower inhabitants to approaching danger. Each grotesque holds a small sliver of bronze taken from a mirror kept within the tower. These large mirrors are normally kept together in a viewing chamber, arrayed such that the observer can scan the skies surrounding the tower from the center of the room.</p>\n<p>The enchanted grotesques must first be opened with 12 pawns of vis (base 4 for hard stone, x3 for medium size). The effects listed nearby use nine pawns of vis, leaving another three for further effects.</p>",
+    "source": "HP",
+    "page": 44,
+    "indexKey": "gargoyles-and-grotesques",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "YAfKgGWyUFfjcaRa",
+          "sizeMultiplier": "medium",
+          "materialBase": "base4",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Stone Watchman",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "YAfKgGWyUFfjcaRa",
+          "system": {
+            "description": "<p>This effect gives an enchanted device the power of sight. The grotesque is carved such that it has discernible eyes and this effect gives it a field of vision similar to that possessed by a human. As this is magical vision, the effect does need to penetrate the Magic Resistance of anything within the item’s field of vision (@ArsBook[arm5-core.reHvqYSA7Lx0aqun#magical-items p=16 alt=arm5-de.aVd7frJ2ncutNddi#magical-items title=\"Ars Magica Fifth Edition\"]{ArM5 , page 114} / @ArsBook[arm5-de.aVd7frJ2ncutNddi#magical-items p=24 alt=arm5-core.reHvqYSA7Lx0aqun#magical-items title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 24}). Entities that resist this effect are not “seen” and do not trigger any effects linked to this. Giving the effect a higher Penetration increases the effect’s overall level.</p><p>(Base 1, +2 Sun, +4 Vision; +1 for 2/day, +3 triggered at sunrise and sunset, +21 Penetration of 42)</p>",
+            "source": "HP",
+            "page": 44,
+            "indexKey": "the-stone-watchman",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 42,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise and sunset",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Projecting the Watchman’s Gaze",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "YAfKgGWyUFfjcaRa",
+          "system": {
+            "description": "<p>The images detected through the power of sight granted by the previous effect are projected onto the mirror associated with the bronze shard held by the grotesque. The mirror shows exactly what the grotesque “sees” at that moment and the image fills the mirror’s surface. There is no restriction on the size of the mirror, and the larger it is, the more detail it displays.</p>\n<p>Given the weakness of the stone watchman’s vision, potential threats with strong magical resistance will not be relayed to the mirror. But the nature of the magical vision means that a silhouette within the image <em>will</em> be apparent, allowing an astute observer to make assumptions about what happens to be there.</p><p>(Base 1, +4 Arcane Connection, +2 Sun; +1 for 2/day, +3 triggered by sunrise/set)</p>",
+            "source": "HP",
+            "page": 44,
+            "indexKey": "projecting-the-watchmans-gaze",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Restless Watchman",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "YAfKgGWyUFfjcaRa",
+          "system": {
+            "description": "<p>Grotesques are designed to scare away evil spirits and often take the form of winged demonic beasts themselves. This enchantment increases the fearsome effect by giving the stone figure constant motion. The grotesque shifts on its perch, flexes its wings, peers around with its beady eyes, and snatches at imaginary insects with its stone claws.</p>\n<p>This has two side effects. The first is that it increases the grotesque’s field of vision, increasing the area of sky it observes. The second is that regardless of whether any evil spirits are fooled by the statue, mundane birds will rarely roost anywhere near the constantly moving stone beast.</p>\n<p>This effect could easily be enchanted into a separate stone grotesque as a Lesser Enchanted Item.</p><p>(Base 3, +2 Sun, +1 Muto requisite, +1 affect stone, +1 precise control; +1 for 2/day, +3 triggered by sunrise/set)</p>",
+            "source": "HP",
+            "page": 44,
+            "indexKey": "the-restless-watchman",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": true,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "gargoyles-and-grotesques",
+      "line": 1905
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!kmXG5IgYAmRDBwzt"
+}

@@ -1,0 +1,205 @@
+{
+  "_id": "brLsU3YzNCQxniwN",
+  "name": "Fides Sororis",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This Invested Item is physically the twin of Persephone’s talisman, made at the same time from the same batch of gold, and bearing seven strands of the maga’s hair as a fixed Arcane Connection. The ring was prepared for enchantment with 10 pawns of vis, and has been invested with 5 pawns’ worth of effects. Persephone gave this ring to her sister Kore.</p>",
+    "source": "MoH",
+    "page": 94,
+    "indexKey": "fides-sororis",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "oUBkG0oDSc5QuDTt",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base10",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Repulse the Unwanted Attention",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "oUBkG0oDSc5QuDTt",
+          "system": {
+            "description": "<p>This spell is identical to the effect in Persephone’s talisman, except that it was invented at Range Touch since this item is not a talisman.</p><p>(Base 15, +1 Touch, +1 Conc; +5 maintains concentration, +5 24/day)</p>",
+            "source": "MoH",
+            "page": 94,
+            "indexKey": "repulse-the-unwanted-attention",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Adopt the Sister’s Face",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "oUBkG0oDSc5QuDTt",
+          "system": {
+            "description": "<p>The target’s face is changed to be that of Persephone of Tytalus. The face is always that of Persephone’s current appearance due to the presence of the indefinite Arcane Connection wrapped around the ring. The Vim requisite in this effect taints the target with magic, so that she also appears to have The Gift by those who investigate her magically, although the wearer temporarily gains the @UUID[Compendium.arm5e-compendia.flaws.Item.pGWog6CECZTQGnoB]{Magical Air} Flaw. The effect is triggered by kissing the ring.</p><p>(Base 3, +1 Touch, +1 Conc, +1 Part, +1 requisite; +5 item maintains concentration, +5 24/day)</p>",
+            "source": "MoH",
+            "page": 95,
+            "indexKey": "adopt-the-sisters-face",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": true
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "fides-sororis",
+      "line": 7696
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!brLsU3YzNCQxniwN"
+}

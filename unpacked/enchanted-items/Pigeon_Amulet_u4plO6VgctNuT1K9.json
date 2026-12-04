@@ -1,0 +1,139 @@
+{
+  "_id": "u4plO6VgctNuT1K9",
+  "name": "Pigeon Amulet",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Named after the bird stamped on its surface, this brass coin-shaped amulet has a hole in the top allowing it to be threaded onto a necklace or leather thong. Each one is made as a pair from the same batch of metal, and are separated at the end of the enchantment process. One half is kept by the maga as an Arcane Connection to the other half; Persephone neatly labels these with the name of the owner of the other half, and hangs them on her wall. These Arcane Connections typically last for years. Persephone distributes these Charged Items to potential agents who she may wish to recruit at a later date, or to skilled operatives to whom she issues personal instructions.</p>",
+    "source": "MoH",
+    "page": 94,
+    "indexKey": "pigeon-amulet",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "hmbUTm3n3tKBbnhe",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Take Me Home",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "hmbUTm3n3tKBbnhe",
+          "system": {
+            "description": "<p>When activated, this amulet causes the person who it is touching to have a nagging desire to travel to a place that is designated when the item is made. The sensation persists throughout the effect’s duration, and a week of this is usually sufficient to prompt the target to manufacture a reason to make the journey. The trigger for this effect is typically the buzz of a bee, which can be caused remotely using Persephone’s <em>Triggering the Distant Power</em> spell.</p><p>(Base 5, +1 Touch, +3 Moon)</p>",
+            "source": "MoH",
+            "page": 94,
+            "indexKey": "take-me-home",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moon"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "pigeon-amulet",
+      "line": 7684
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!u4plO6VgctNuT1K9"
+}

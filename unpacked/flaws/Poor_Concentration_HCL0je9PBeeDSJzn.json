@@ -5,7 +5,7 @@
   "system": {
     "description": "<div class=\"el-p\"><p dir=\"auto\">While the character may have a mind that is quick to make decisions, he has a short attention span. The character has a –3 penalty to Concentration rolls.</p></div>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 141,
     "indexKey": "poor-concentration",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -16,7 +16,65 @@
     "hidden": false,
     "tainted": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Concentration -3",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.concentration.bonus",
+            "value": -3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "bonusGeneralAbility"
+          ],
+          "subtype": [
+            "concentration"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "BsGl6gzXJZrRurKC",
+      "origin": null,
+      "_key": "!items.effects!HCL0je9PBeeDSJzn.BsGl6gzXJZrRurKC"
+    }
+  ],
   "folder": "JfccfuGi1M1LXZSX",
   "flags": {},
   "_stats": {

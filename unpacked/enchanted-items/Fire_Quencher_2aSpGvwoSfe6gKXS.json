@@ -1,0 +1,142 @@
+{
+  "_id": "2aSpGvwoSfe6gKXS",
+  "name": "Fire Quencher",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This large fire pump uses hydraulic pressure and Heron’s techniques to extinguish even magical flames. Mechanicians built many of these devices. The vigiles of ancient Rome and Alexandria used them to protect the cities from fire.</p>",
+    "source": "AnM",
+    "page": 81,
+    "indexKey": "fire-quencher",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "cn09waQM8OsMB7Cg",
+          "sizeMultiplier": "large",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Quench the Flames",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "cn09waQM8OsMB7Cg",
+          "system": {
+            "description": "<p>The bulky cart makes this difficult to deploy, requiring two mules or cart horses to move.</p>\n<p>So long as the water tank is full, the pump can extinguish any flames its water jet is directed upon. It quenches an area five paces across with a Perdo Ignem Level 20 effect. Even magical flames are affected.</p><p>(Effect: Base 3, +2 Voice, +2 Group; Modifications: 12/day +4)</p>",
+            "source": "AnM",
+            "page": 81,
+            "indexKey": "quench-the-flames",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ZegE7XVcaghH9P6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "ancient-magic",
+      "anchor": "fire-quencher",
+      "review": [
+        "Quench the Flames: Base note's magnitudes (8) ≠ the 4 the level needs"
+      ],
+      "line": 2770
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!2aSpGvwoSfe6gKXS"
+}

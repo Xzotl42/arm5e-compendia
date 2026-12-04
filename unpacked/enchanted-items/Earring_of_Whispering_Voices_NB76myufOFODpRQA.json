@@ -1,0 +1,205 @@
+{
+  "_id": "NB76myufOFODpRQA",
+  "name": "Earring of Whispering Voices",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This decorative piece of jewelry consists of a short cylinder of silver with a slit that admits the ear lobe. It is closed by applying gentle pressure. It was invented as an Invested Item prepared for enchantment with six pawns of vis. Three pawns of enchantment space have been used.</p>",
+    "source": "TME",
+    "page": 94,
+    "indexKey": "earring-of-whispering-voices",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "UJRqBiL3WewaoKc8",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "A Signal of Intent",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "UJRqBiL3WewaoKc8",
+          "system": {
+            "description": "<p>This effect creates a brief sound at the location designated by the Arcane Connection. The exact form of the sound is between the inventor of the device and his sigil, but a bell’s note is usual. This effect does not need to Penetrate the Magic Resistance of the target; the sound may be heard by anyone in his vicinity.</p>\n<p>This effect is used to signify to the recipient that the device’s owner has used (or is about to use) <em>The Ear for a Distant Voice</em>. If made as a paired device to allow two-way conversation, it is usual for the recipient to trigger the same effect in his own device to indicate his own ability to hear the words of the listener; otherwise the first user cannot be sure his words are being received.</p><p>(Base 1, +4 Arc, +3 6/day)</p>",
+            "source": "TME",
+            "page": 94,
+            "indexKey": "a-signal-of-intent",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Ear for a Distant Voice",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "UJRqBiL3WewaoKc8",
+          "system": {
+            "description": "<p>The user of the device can hear the voice of the person to whom she has an Arcane Connection. She cannot hear anything else from the vicinity of the target other than his voice. The effect is triggered by touching the earring with the forefinger while holding an Arcane Connection to a person or place in the same hand.</p><p>(Base 1, +4 Arc, +1 Conc; +2 3/day)</p>",
+            "source": "TME",
+            "page": 95,
+            "indexKey": "the-ear-for-a-distant-voice",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-earring-of-whispering-voices",
+      "line": 3747
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NB76myufOFODpRQA"
+}

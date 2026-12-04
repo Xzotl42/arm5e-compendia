@@ -1,0 +1,139 @@
+{
+  "_id": "M6LQIegC6NatfxR7",
+  "name": "Hen Dust",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This dust, which seems to consist of ground up feathers and egg shell, is sprinkled over an egg. The chick immediately breaks out of the shell and over a period of one diameter grows into an adult.</p>\n<p>The dust works on any egg (bird, reptile, fish) as long as the adult creature is of Animal Form and no larger than Size +1.</p>",
+    "source": "ML",
+    "page": 109,
+    "indexKey": "hen-dust",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "cMIgrAQ90uY3qx9c",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Hen Dust",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "cMIgrAQ90uY3qx9c",
+          "system": {
+            "description": "<p>This dust, which seems to consist of ground up feathers and egg shell, is sprinkled over an egg. The chick immediately breaks out of the shell and over a period of one diameter grows into an adult.</p>\n<p>The dust works on any egg (bird, reptile, fish) as long as the adult creature is of Animal Form and no larger than Size +1.</p><p>(Effect: Base 30, +1 Touch, +1 Diameter) (2 pawns)</p>",
+            "source": "ML",
+            "page": 109,
+            "indexKey": "hen-dust",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 30,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "SIy6h0tnN6hNz429",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "mythic-locations",
+      "anchor": "hen-dust",
+      "line": 5062
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!M6LQIegC6NatfxR7"
+}

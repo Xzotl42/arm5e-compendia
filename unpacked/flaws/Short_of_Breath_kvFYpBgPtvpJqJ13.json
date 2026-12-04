@@ -5,7 +5,7 @@
   "system": {
     "description": "<div class=\"el-p\"><p dir=\"auto\">The character cannot last as long as others when exerting himself and quickly tires during extended physical activity. He receives a –3 penalty to all Stamina rolls to avoid fatigue, including rolls to maintain Concentration.</p></div>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 144,
     "indexKey": "short-of-breath",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -16,7 +16,65 @@
     "hidden": false,
     "tainted": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Fatigue rolls -3",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.rolls.fatigue",
+            "value": -3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "fatigue"
+          ],
+          "subtype": [
+            "fatigueRolls"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "TtlUOjTY3lsahWyQ",
+      "origin": null,
+      "_key": "!items.effects!kvFYpBgPtvpJqJ13.TtlUOjTY3lsahWyQ"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {

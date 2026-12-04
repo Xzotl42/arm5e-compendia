@@ -5,7 +5,7 @@
   "system": {
     "description": "<div class=\"el-p\"><p dir=\"auto\">This Flaw is associated with one of three classes of beings: mundane humans, demons, or divine beings. These last two include characters associated with the Divine or the Infernal realms, respectively, through Supernatural Virtues or Flaws, as well as beings with Divine or Infernal Might.</p></div><div class=\"el-p\"><p dir=\"auto\">These beings are extremely disturbed, frightened, and possibly enraged by the character’s presence. She suffers an additional –3 penalty on all social interactions with them, which adds to the –3 penalty normally associated with The Gift. Only characters with The Gift or Magical Air may take this Flaw, and it cannot be combined with the Blatant Gift.</p></div><div class=\"el-p\"><p dir=\"auto\">You may not take this Flaw more than once; characters who are Unbearable to more than one kind of being should take the Blatant Gift instead.</p></div>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 148,
     "indexKey": "unbearable-to-beings",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -16,7 +16,68 @@
     "hidden": false,
     "tainted": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Social rolls -3 vs chosen beings",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Note which class of beings (mundane humans, demons or divine beings) you are unbearable to; tick this penalty on social rolls with them."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "N2l5J0ljtT7pLaoT",
+      "origin": null,
+      "_key": "!items.effects!ceLokDlDqhwa8fqc.N2l5J0ljtT7pLaoT"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {

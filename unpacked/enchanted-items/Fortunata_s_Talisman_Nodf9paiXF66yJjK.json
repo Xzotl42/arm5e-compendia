@@ -1,0 +1,139 @@
+{
+  "_id": "Nodf9paiXF66yJjK",
+  "name": "Fortunata’s Talisman",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Applied to a spell which you have already cast and are concentrating to maintain, the device sustains the spell for a diameter while you perform other actions. You can still concentrate on the spell to alter its effects. The device affects spells up to level 40. This effect was invested in Fortunata’s Talisman, and takes advantage of a Talisman’s closer connection to the maga who created it. It cannot be used by any other magus, although laboratory investigation does reveal its existence and nature.</p>",
+    "source": "LH",
+    "page": 65,
+    "indexKey": "fortunatas-talisman",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "O0EzYgePltR98PNe",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Maintain the Caster’s Spell",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "O0EzYgePltR98PNe",
+          "system": {
+            "description": "<p>Applied to a spell which you have already cast and are concentrating to maintain, the device sustains the spell for a diameter while you perform other actions. You can still concentrate on the spell to alter its effects. The device affects spells up to level 40. This effect was invested in Fortunata’s Talisman, and takes advantage of a Talisman’s closer connection to the maga who created it. It cannot be used by any other magus, although laboratory investigation does reveal its existence and nature.</p><p>(Base 30, +1 Touch, +1 Diam, +5 levels 24/day)</p>",
+            "source": "LH",
+            "page": 65,
+            "indexKey": "maintain-the-casters-spell",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 30,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "iQKEIha30wHYO00R",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "legends-of-hermes",
+      "anchor": "maintain-the-casters-spell",
+      "line": 2767
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Nodf9paiXF66yJjK"
+}

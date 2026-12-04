@@ -1,0 +1,143 @@
+{
+  "_id": "PqGXuu87FLEImeAN",
+  "name": "Scribe of All That I Can See",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted quill helps a character to rapidly draw an accurate map of what he can see. The item grants the user special magical senses that allow him to precisely estimate the distance, shape, and relationships among geographical features, and figure out how best to represent this information on a page. This is information that anyone with sufficient skill could determine by merely looking. The quill does <em>not</em> draw the map by itself. The character draws the map. The quill only ensures that the subsequent map is accurate and that it can also be very speedily drawn, by providing the character with enhanced information about what he can see.</p>",
+    "source": "HP",
+    "page": 12,
+    "indexKey": "scribe-of-all-that-i-can-see",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "FCgNAfLSRlz5Zl2O",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Scribe of All That I Can See",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "FCgNAfLSRlz5Zl2O",
+          "system": {
+            "description": "<p>This enchanted quill helps a character to rapidly draw an accurate map of what he can see. The item grants the user special magical senses that allow him to precisely estimate the distance, shape, and relationships among geographical features, and figure out how best to represent this information on a page. This is information that anyone with sufficient skill could determine by merely looking. The quill does <em>not</em> draw the map by itself. The character draws the map. The quill only ensures that the subsequent map is accurate and that it can also be very speedily drawn, by providing the character with enhanced information about what he can see.</p>\n<p>It takes 1 Diameter to draw what can be seen from a tree-top or church tower, and it takes 3 Diameters to draw what can be seen from a mountaintop, or by a flying character. If what is being mapped includes something complicated (like the streets of a city) it takes an additional 3 Diameters to draw the map.</p>\n<p>The map produced with the aid of the quill can be used in conjunction with spells such as <em>@UUID[Compendium.arm5e-compendia.spells.Item.UXEz9dS0txWKx1wb]{Trail of Ember}</em> and <em>@UUID[Compendium.arm5e-compendia.spells.Item.7JOV1tjMXNC5kOLP]{The Inexorable Search}</em> (@ArsBook[arm5-core.Xj5nuvtgrBnZ8288#the-inexorable-search p=131 alt=arm5-de.yh9N0iS0wBb4Y907#the-inexorable-search title=\"Ars Magica Fifth Edition\"]{ArM5 , page 131} / @ArsBook[arm5-de.yh9N0iS0wBb4Y907#the-inexorable-search p=333 alt=arm5-core.Xj5nuvtgrBnZ8288#the-inexorable-search title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 333}). Having the map also gives a character a +3 bonus to Area Lore rolls made to navigate the terrain depicted.</p>\n<p>The character needs to provide parchment and ink (or similar materials), and he must be literate if he wishes to annotate the map. If the map is not annotated it can only be used by a character who successfully makes an (appropriate) Area Lore roll against an Ease Factor of 12. If the map is annotated, it can be used by any character literate in the language of annotation. The character who created the map can always use it, even if it is not annotated.</p>\n<p>The requisites are required so that rivers and forests can be mapped too.</p><p>(Base 2, +1 Touch, +1 Concentration, +4 Vision, free requisites; + 5 item maintains Concentration)</p>",
+            "source": "HP",
+            "page": 12,
+            "indexKey": "scribe-of-all-that-i-can-see",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": true,
+              "au": false,
+              "co": false,
+              "he": true,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "scribe-of-all-that-i-can-see",
+      "review": [
+        "Scribe of All That I Can See: Base note's magnitudes (5) ≠ the 6 the level needs",
+        "Scribe of All That I Can See: Base note's item modifiers (+6) ≠ fields (+5)"
+      ],
+      "line": 421
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!PqGXuu87FLEImeAN"
+}

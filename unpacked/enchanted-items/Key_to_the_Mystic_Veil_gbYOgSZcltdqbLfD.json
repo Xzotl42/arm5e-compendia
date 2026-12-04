@@ -1,0 +1,139 @@
+{
+  "_id": "gbYOgSZcltdqbLfD",
+  "name": "Key to the Mystic Veil",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A key to a grove is typically activated by touching the item (or, if it is embedded in a pillar, the pillar) and uttering a designated prayer. The cultist may then see the regio boundary while she concentrates, and so may step through into a hidden regio, and the grove proper.</p>",
+    "source": "TMRE",
+    "page": 116,
+    "indexKey": "key-to-the-mystic-veil",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "GrqMZICgdMmagUFI",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Key to the Mystic Veil",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "GrqMZICgdMmagUFI",
+          "system": {
+            "description": "<p>This enchantment instills an effect granting sight across a regio boundary.</p>\n<p>A key to a grove is typically activated by touching the item (or, if it is embedded in a pillar, the pillar) and uttering a designated prayer. The cultist may then see the regio boundary while she concentrates, and so may step through into a hidden regio, and the grove proper.</p><p>(Base 3, +1 Touch, +1 Conc, +4 Vision, +5 levels for 24 uses)</p>",
+            "source": "TMRE",
+            "page": 116,
+            "indexKey": "key-to-the-mystic-veil",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "GNbfAp21As1kiRcO",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "the-mysteries-revised",
+      "anchor": "key-to-the-mystic-veil",
+      "line": 4973
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!gbYOgSZcltdqbLfD"
+}

@@ -1,0 +1,209 @@
+{
+  "_id": "ttDshauaR5lPYGEv",
+  "name": "An Orb for the Spectral Sovereign",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A hand-sized gold globe is instilled with the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.ZVctX2X9wbQ7R1CZ]{Imprison a Ghost in a Vessel}</em> (see earlier), which captures a ghost inside it. The power activates when triggered by the linked spell, <em>Detect the Presence of the Spectral Sovereign</em>.</p>",
+    "source": "HP",
+    "page": 101,
+    "indexKey": "an-orb-for-the-spectral-sovereign",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "PQ4uLBrLf0hceUAn",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base10",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "An Orb for the Spectral Sovereign",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "PQ4uLBrLf0hceUAn",
+          "system": {
+            "description": "<p>A hand-sized gold globe is instilled with the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.ZVctX2X9wbQ7R1CZ]{Imprison a Ghost in a Vessel}</em> (see earlier), which captures a ghost inside it. The power activates when triggered by the linked spell, <em>Detect the Presence of the Spectral Sovereign</em>.</p><p>(Base 5, +1 Touch, +2 Sun, +2 Room; +1 frequency, +3 environmental trigger, +3 linked trigger, +15 penetration)</p>",
+            "source": "HP",
+            "page": 101,
+            "indexKey": "an-orb-for-the-spectral-sovereign",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 30,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Detect the Presence of the Spectral Sovereign",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "PQ4uLBrLf0hceUAn",
+          "system": {
+            "description": "<p>This effect detects the presence of a specific ghost, which is determined during the creation of the invested device. Every sunrise and sunset this power activates, constantly scanning the room the invested device is touching for a specific ghost. If the spell-like effect detects the ghost and penetrates its Magic Resistance, this effect activates the device’s primary power and binds the ghost within the gold globe.</p><p>(Base 5, +1 Touch, +2 Sun, +2 Room; +1 2 uses per day, +3 environmental trigger, +15 penetration)</p>",
+            "source": "HP",
+            "page": 101,
+            "indexKey": "detect-the-presence-of-the-spectral-sovereign",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 30,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "an-orb-for-the-spectral-sovereign",
+      "review": [
+        "An Orb for the Spectral Sovereign: Base note's magnitudes (6) ≠ the 5 the level needs",
+        "An Orb for the Spectral Sovereign: Base note's item modifiers (+21) ≠ fields (+22)"
+      ],
+      "line": 4553
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ttDshauaR5lPYGEv"
+}

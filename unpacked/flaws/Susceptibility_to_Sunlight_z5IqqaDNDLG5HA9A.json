@@ -5,7 +5,7 @@
   "system": {
     "description": "<div class=\"el-p\"><p dir=\"auto\">Direct, bright sunlight causes you noticeable pain and exhausts you. Attuned to darkness, your eyes are very sensitive, and you suffer from a –2 penalty to all rolls involving sight in bright environments such as a cloudless day. Due to your malediction, you lose one Fatigue level per Diameter if outdoors at noon on a hot summer day, and lose levels more slowly in less-intense light and warmth from the sun.</p></div>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 146,
     "indexKey": "susceptibility-to-sunlight",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -16,7 +16,65 @@
     "hidden": false,
     "tainted": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "-2 to sight rolls in bright light",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -2,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "ZeyC9J8luX63XqXA",
+      "origin": null,
+      "_key": "!items.effects!z5IqqaDNDLG5HA9A.ZeyC9J8luX63XqXA"
+    }
+  ],
   "folder": "FxRILmyYavwmreBA",
   "flags": {},
   "_stats": {

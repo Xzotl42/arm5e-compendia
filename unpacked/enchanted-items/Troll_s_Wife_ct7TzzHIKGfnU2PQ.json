@@ -1,0 +1,337 @@
+{
+  "_id": "ct7TzzHIKGfnU2PQ",
+  "name": "Troll’s Wife",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Hugh has enchanted a long-hafted bearded axe as his talisman. He calls this Troll’s Wife, in deference to a Northern tradition to name an axe after a fearsome monster. Only the haft has been enchanted, allowing the blade to be unimpeded by Magic Resistance. The weapon is beautifully made: the head is made of steel with an iron edge, and inlaid silver depicts mythological scenes of heroes slaying dragons and giants. The haft is made of holly wood, perfectly sized to Hugh’s height and reach, and bound in bands of brass. It is carved with horses, eagles, and wolves. Near the axe head are six inlaid discs, three of amber and three of bloodstone. This weapon was made personally for Hugh at great expense, and is of excellent quality (see @ArsBook[city-and-guild.vPubPGqekr2oMWLY#finished-goods-craft-levels p=69 title=\"City & Guild\"]{City & Guild , pages 69–70}), granting a +3 to Attack and Defense rolls when using it. The weapon otherwise has the statistics of a pole axe.</p>\n<p>Troll’s Wife was opened with 12 pawns of vis (the highest cost component is the tiny semi-precious gems near the axe-head), and currently has no room left for further effects as Hugh has not chosen to increase its space just yet.</p>",
+    "source": "MoH",
+    "page": 51,
+    "indexKey": "trolls-wife",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "hILDTXdQa7zDIpgB",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Wood that Neither Bends Nor Breaks",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "hILDTXdQa7zDIpgB",
+          "system": {
+            "description": "<p>The haft of the axe becomes as hard as iron, and is virtually unbreakable by mundane means.</p><p>(Effect: base 4, +2 Sun; Modifications +1 2/day, +3 environmental trigger)</p>",
+            "source": "MoH",
+            "page": 51,
+            "indexKey": "wood-that-neither-bends-nor-breaks",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": true,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Fell the Faerie",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "hILDTXdQa7zDIpgB",
+          "system": {
+            "description": "<p>This effect is triggered when the wielder of the axe says “ferrum et fraxinus” (“iron and ash”) when striking a creature with the haft; but it only affects entities with Faerie Might. If the effect penetrates, the creature loses 15 Might.</p><p>(Effect: Base 5, +1 Touch; Modifications +10 Penetration, +3 6/day)</p>",
+            "source": "MoH",
+            "page": 51,
+            "indexKey": "fell-the-faerie",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 20,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Hew the Hell-Beast",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "hILDTXdQa7zDIpgB",
+          "system": {
+            "description": "<p>This effect is triggered when the wielder of the axe says “os et orichalcum” (“bone and brass”) when striking a creature with the haft; but it only affects entities with Infernal Might. If the effect penetrates, the creature loses 15 Might.</p><p>(Effect: Base 5, +1 Touch; Modifications +10 Penetration, +3 6/day)</p>",
+            "source": "MoH",
+            "page": 51,
+            "indexKey": "hew-the-hell-beast",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 20,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Sharpening the Wizard’s Blade of Vim",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "hILDTXdQa7zDIpgB",
+          "system": {
+            "description": "<p>This effect is automatically triggered when the wielder says the word “acuere” (“be sharpened!”) before triggering another enchantment in the talisman that has a unmodified level (that is, excluding Uses per Day, Penetration, and so forth) of 10 or less. The Penetration total of the target effect is increased by 10, which is a total change of effect. This effect can only increase the Penetration of an effect in the item, or the Penetration of the item itself.</p>\n<p>Hugh invested this effect because when he first created many of the effects in his talisman he was unable to give them a particularly high Penetration total. This effect makes up for that deficiency, even though it adds an extra round to the activation of these effects. It is more economical in terms of enchantment costs than reinvesting the effects he has currently.</p><p>(Effect: Base 15, +1 Touch; Modifications: +5 24/day, +3 linked trigger)</p>",
+            "source": "MoH",
+            "page": 51,
+            "indexKey": "sharpening-the-wizards-blade-of-vim",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-trolls-wife",
+      "line": 4405
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ct7TzzHIKGfnU2PQ"
+}

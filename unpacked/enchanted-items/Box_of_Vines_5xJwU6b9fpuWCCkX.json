@@ -1,0 +1,139 @@
+{
+  "_id": "5xJwU6b9fpuWCCkX",
+  "name": "Box of Vines",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The Box of Vines is a carved wooden box the size of loaf of bread. It is a lesser enchanted device enchanted with the effect <em>Chamber of Thorns</em>.</p>",
+    "source": "LH",
+    "page": 112,
+    "indexKey": "box-of-vines",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "m2D9EUL7VzXlafeK",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Chamber of Thorns",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "m2D9EUL7VzXlafeK",
+          "system": {
+            "description": "<p>The room where this enchantment is triggered is filled with woody, thorny bushes that grow from the walls, floor, and ceiling to completely occupy all of the open space in the room within the flash of an eye. The vines grow around creatures and other objects that occupy the room, leaving only a fraction of an inch of free space between the thorns and any creatures and objects. These plants are unnaturally resilient, having +15 Soak. They can be cut by edged weapons only. Cutting through requires inflicting a Heavy wound for every pace of distance. Bodily forcing one’s way through the plants requires a Strength stress roll against an Ease Factor of 9 for every pace moved and does +15 damage (soaked normally) whether the attempt succeeds or fails. If the roll botches, an additional 5 points of damage are suffered.</p><p>(Effect: Base 1, +1 Touch, +2 Sun, +2 Group, +1 unnatural; Modifications, +1 level 2 activations per day)</p>",
+            "source": "LH",
+            "page": 112,
+            "indexKey": "chamber-of-thorns",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "iQKEIha30wHYO00R",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "legends-of-hermes",
+      "anchor": "box-of-vines",
+      "line": 4574
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!5xJwU6b9fpuWCCkX"
+}

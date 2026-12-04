@@ -1,0 +1,143 @@
+{
+  "_id": "m5u7S2P7aehumFGq",
+  "name": "Vulcan’s Glass",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted mirror allows the user to identify the volcanoes in a mountain range. The user turns his back to the mountains, and studies the reflected image of the mountain range in the mirror. The reflected images of the volcanoes glow with a red aura.</p>",
+    "source": "HP",
+    "page": 13,
+    "indexKey": "vulcans-glass",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "oyhqDOKy1yh9WgU2",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Vulcan’s Glass",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "oyhqDOKy1yh9WgU2",
+          "system": {
+            "description": "<p>This enchanted mirror allows the user to identify the volcanoes in a mountain range. The user turns his back to the mountains, and studies the reflected image of the mountain range in the mirror. The reflected images of the volcanoes glow with a red aura.</p>\n<p>This spell works because whether or not a particular mountain is a volcano is a visible property that can be distinguished by someone with appropriate skill. This spell compensates for the lack of appropriate skill in the observer.</p><p>(Base 2, +1 Touch, +1 Concentration, +4 Vision)</p>",
+            "source": "HP",
+            "page": 13,
+            "indexKey": "vulcans-glass",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "vulcans-glass",
+      "review": [
+        "Vulcan’s Glass: Base note's magnitudes (5) ≠ the 6 the level needs",
+        "Vulcan’s Glass: Base note's item modifiers (+1) ≠ fields (+0)"
+      ],
+      "line": 454
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!m5u7S2P7aehumFGq"
+}

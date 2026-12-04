@@ -1,0 +1,143 @@
+{
+  "_id": "cuCHvnYfLemvst2d",
+  "name": "Mot’s Hand",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This item is a skeletal marionette-type puppet about one foot tall, and by manipulating the puppet the puppeteer may direct the actions of the closest ghost. As this effect has a Range of Veil of Death there is always a ghost in range, although of course, unforeseen consequences may result if the manipulated ghost is not within the sight of the puppeteer. The effect can only penetrate a Might of 19, so ghosts that are more powerful are unaffected.</p>\n<p>Gross movements of the ghost (stop, move left, etc.) are controlled without a roll. A stress roll of Dexterity + Profession Puppeteer must be made against an Ease Factor of 9 to direct the movements of the ghost more carefully (to move through a doorway or up stairs, for example). To attempt very precise movements (to write or fight, for example) a stress roll of Dexterity + Profession Puppeteer against an Ease Factor of 12 must be made.</p>",
+    "source": "AnM",
+    "page": 33,
+    "indexKey": "mots-hand",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "IIcTLlYYZstUdSdj",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Mot’s Hand",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "IIcTLlYYZstUdSdj",
+          "system": {
+            "description": "<p>This item is a skeletal marionette-type puppet about one foot tall, and by manipulating the puppet the puppeteer may direct the actions of the closest ghost. As this effect has a Range of Veil of Death there is always a ghost in range, although of course, unforeseen consequences may result if the manipulated ghost is not within the sight of the puppeteer. The effect can only penetrate a Might of 19, so ghosts that are more powerful are unaffected.</p>\n<p>Gross movements of the ghost (stop, move left, etc.) are controlled without a roll. A stress roll of Dexterity + Profession Puppeteer must be made against an Ease Factor of 9 to direct the movements of the ghost more carefully (to move through a doorway or up stairs, for example). To attempt very precise movements (to write or fight, for example) a stress roll of Dexterity + Profession Puppeteer against an Ease Factor of 12 must be made.</p><p>(Effect: Base 5, + 3 Veil, +1 Diam; Modifications: +10 Pen, +2 3/day)</p>",
+            "source": "AnM",
+            "page": 33,
+            "indexKey": "mots-hand",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "veil"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 20,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ZegE7XVcaghH9P6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "ancient-magic",
+      "anchor": "mots-hand",
+      "review": [
+        "Mot’s Hand: Base note's magnitudes (14) ≠ the 4 the level needs",
+        "Mot’s Hand: Base note's item modifiers (+2) ≠ fields (+12)"
+      ],
+      "line": 1190
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!cuCHvnYfLemvst2d"
+}

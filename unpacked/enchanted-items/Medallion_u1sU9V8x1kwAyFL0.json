@@ -1,0 +1,340 @@
+{
+  "_id": "u1sU9V8x1kwAyFL0",
+  "name": "Medallion",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The medal is small and bronze, attached to a chain of the same metal. On one face, it shows a portrait of a man, and on the reverse, a stylized castle. It looks like a medal sold to pilgrims, although the iconography for Saint Thomas is wrong (Intelligence + Church Lore against an Ease factor of 3)—the saint’s halo is actually a spiral, and the portrait lacks any other iconic identifiers. Thomas is the Patron Saint of Architects, so the castle on the reverse side might be taken as an indication of his identity.</p>",
+    "source": "LH",
+    "page": 127,
+    "indexKey": "medallion",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "JDF7I5gJzqlNZEPZ",
+          "sizeMultiplier": "small",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Aerial Dancer",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "JDF7I5gJzqlNZEPZ",
+          "system": {
+            "description": "<p>This power is activated by the medallion’s wearer speaking the word “Thomae”.</p>\n<p>This effect allows the user to move at running pace through the air in any direction he wishes. It can be reactivated an unlimited number of times per day. Thomae’s bodyguards developed a strange, three-dimensional martial art based on the use of this power. The scent of frying onions—sigil of the Verditius who created the medallion— accompanies the character for the duration of the effect.</p><p>(Effect: Base 10, +1 Touch, +2 Sun; Modifications +10 unlimited uses per day.)</p>",
+            "source": "LH",
+            "page": 127,
+            "indexKey": "aerial-dancer",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Failure to Fall",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "JDF7I5gJzqlNZEPZ",
+          "system": {
+            "description": "<p>This power is activated by free fall.</p>\n<p>This power gently lowers a falling person toward the ground for two minutes. The character falls at a steady rate of about one foot per second, without accelerating. The effect lasts three minutes, so the character can fall safely for 120 feet. If, at the end of this distance the character begins to freefall again, the device reactivates. Each time the device activates, there is a momentary lull in the scent of frying onions, and some covenfolk, back when the castle was still inhabited, claimed they could determine their fall distance using this as a measure.</p><p>(Effect: Base 5, +1 Touch, +1 Diameter; Modifications +10 unlimited uses per day.)</p>",
+            "source": "LH",
+            "page": 128,
+            "indexKey": "failure-to-fall",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Veil of Invisibility",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "JDF7I5gJzqlNZEPZ",
+          "system": {
+            "description": "<p>This power is activated by the wearer saying the Latin word for “help”.</p>\n<p>As the Hermetic spell of the same name (@ArsBook[arm5-core.n3RocWdIx2scwZWd#hermetic p=36 alt=arm5-de.eHlmugQIbx8AEGXs#hermetic title=\"Ars Magica Fifth Edition\"]{ArM5 , page 146} / @ArsBook[arm5-de.eHlmugQIbx8AEGXs#hermetic p=64 alt=arm5-core.n3RocWdIx2scwZWd#hermetic title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 64}). This power makes the user invisible, despite motion. The scent of frying onions—sigil of the Verditius who created the medallion—accompanies the character for the duration of the effect.</p><p>(Effect: Base 4, +1 Touch, +2 Sun, +1 moving; Modifications +5 24 uses/day)</p>",
+            "source": "LH",
+            "page": 128,
+            "indexKey": "veil-of-invisibility",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Whispering Winds",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/au.png",
+          "receptacleId": "JDF7I5gJzqlNZEPZ",
+          "system": {
+            "description": "<p>This power is activated by the wearer blowing on the medallion.</p>\n<p>As the Hermetic spell of the same name (@ArsBook[arm5-core.n3RocWdIx2scwZWd#hermetic p=36 alt=arm5-de.eHlmugQIbx8AEGXs#hermetic title=\"Ars Magica Fifth Edition\"]{ArM5  page 127} / @ArsBook[arm5-de.eHlmugQIbx8AEGXs#hermetic p=64 alt=arm5-core.n3RocWdIx2scwZWd#hermetic title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 64}). This power allows the user to eavesdrop on the conversations of a group of people that are visible.</p>\n<p>(Effect: Unique)</p>",
+            "source": "LH",
+            "page": 128,
+            "indexKey": "whispering-winds",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "au"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "sight"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "iQKEIha30wHYO00R",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "legends-of-hermes",
+      "anchor": "the-thief-and-his-medallion",
+      "review": [
+        "Whispering Winds: no base level printed"
+      ],
+      "line": 5205
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!u1sU9V8x1kwAyFL0"
+}

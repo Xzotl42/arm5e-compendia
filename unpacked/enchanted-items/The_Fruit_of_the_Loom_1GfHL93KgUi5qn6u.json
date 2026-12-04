@@ -1,0 +1,139 @@
+{
+  "_id": "1GfHL93KgUi5qn6u",
+  "name": "The Fruit of the Loom",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This brooch is an unremarkable piece of jewelry consisting of twisted ropes of copper wire forming a simple warp and weft pattern beneath a cast copper apple. This tiny item of base metal was prepared with five pawns of Vim vis, and has currently been instilled with three pawns’ worth of effects.</p>",
+    "source": "MoH",
+    "page": 59,
+    "indexKey": "the-fruit-of-the-loom",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "oJ3fktesVb9Nt0As",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Everchanging Garments",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "oJ3fktesVb9Nt0As",
+          "system": {
+            "description": "<p>The clothes to which the brooch is pinned can be utterly changed in their style and components, although animal products must remain animal products and plant-based fabrics must remain plant-based. However, a woolen cyclas could be turned into a silk bliaut, and a cotton gown could become a linen scarf. Dyed materials retain their color, but possibly alter shade according to the natural color of the base material. The wielder of the item must briefly describe the clothing she desires, then make a Finesse roll to determine how exactly her instructions are carried out; an Ease Factor of 6 is needed to successfully emulate a simple change, but if the current clothes require dramatic improvement then the Ease Factor is higher. The clothes remain changed until the wielder desires to cancel the effect, but she must briefly concentrate to maintain it at sunrise or sunset.</p><p>(base 3, +1 Touch, +1 Conc, +2 Group, +1 requisite; +5 item maintains concentration, +3 6/day)</p>",
+            "source": "MoH",
+            "page": 59,
+            "indexKey": "the-everchanging-garments",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": true,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "the-fruit-of-the-loom",
+      "line": 5035
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!1GfHL93KgUi5qn6u"
+}

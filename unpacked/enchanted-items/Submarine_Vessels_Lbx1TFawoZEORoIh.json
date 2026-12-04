@@ -1,0 +1,279 @@
+{
+  "_id": "Lbx1TFawoZEORoIh",
+  "name": "Submarine Vessels",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "",
+    "source": "HP",
+    "page": 71,
+    "indexKey": "submarine-vessels",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "URPfONYtNM7gUacp",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Poseidon’s Chariot",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "URPfONYtNM7gUacp",
+          "system": {
+            "description": "<p>This effect allows the ship to be commanded to sink into the sea, overcoming its natural buoyancy. The enchanted ship maintains concentration on the effect and keeps the ship at the depth specified by the crew. The effect can be canceled and the ship commanded to rise back to the surface.</p><p>(Base 3, +1 Concentration, +3 size; +5 maintain concentration, +10 Unlimited Use)</p>",
+            "source": "HP",
+            "page": 72,
+            "indexKey": "poseidons-chariot",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 3,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Mermaid’s Kiss",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "URPfONYtNM7gUacp",
+          "system": {
+            "description": "<p>Triggered by the Poseidon’s Chariot effect, this effect wards the ship against the inrushing ocean. The effect protects all below-decks areas and any enclosed parts of the vessel’s structure above deck, such as a castle. All doors and hatches are warded, as are any damaged sites that would normally let in water. The open deck, and in particular the mast and the rigging, is not protected by the ward, as this is considered to be on the outside of the structure.</p>\n<p>Crew members needing to go up on deck must protect themselves from the ocean and its currents, and submarine ships should be designed and outfitted with this in mind.</p>\n<p>The effect is named after the story that a drowning sailor, kissed by a mermaid, gains the ability to breathe water as though it were air.</p><p>(Base 5, +1 Touch, +1 Concentration, +3 Structure; +10 Unlimited Use, +5 maintain concentration, +3 triggered by Poseidon’s Chariot)</p>",
+            "source": "HP",
+            "page": 72,
+            "indexKey": "the-mermaids-kiss",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "struct"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "triggered by Poseidon’s Chariot",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Catching the Tidal Winds",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "URPfONYtNM7gUacp",
+          "system": {
+            "description": "<p>This effect propels the ship through the water, riding the undersea currents as though the sails had caught a wind. The movement of the ship is controlled by both the rudder and the sails, allowing the crew to sail the ship under water just as they would on it.</p>\n<p>As with the previous effect, this effect is activated when the vessel plunges into the sea under the power of Poseidon’s Chariot.</p><p>(Base 3, +1 Concentration, +3 size; +10 unlimited use, +5 maintain concentration, +3 triggered by Poseidon’s Chariot)</p>",
+            "source": "HP",
+            "page": 72,
+            "indexKey": "catching-the-tidal-winds",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 3,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "triggered by Poseidon’s Chariot",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "submarine-vessels",
+      "review": [
+        "Poseidon’s Chariot: Base note's magnitudes (3) ≠ the 4 the level needs",
+        "Poseidon’s Chariot: Base note's item modifiers (+16) ≠ fields (+15)",
+        "The Mermaid’s Kiss: Base note's magnitudes (4) ≠ the 5 the level needs",
+        "The Mermaid’s Kiss: Base note's item modifiers (+19) ≠ fields (+18)",
+        "Catching the Tidal Winds: Base note's magnitudes (3) ≠ the 4 the level needs",
+        "Catching the Tidal Winds: Base note's item modifiers (+19) ≠ fields (+18)"
+      ],
+      "line": 3144
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Lbx1TFawoZEORoIh"
+}

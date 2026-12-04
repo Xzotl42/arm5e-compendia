@@ -1,0 +1,280 @@
+{
+  "_id": "1wFskvUU10jRrFzY",
+  "name": "The Necromancer’s Grimoire",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Another example of an invested device combines all the necessary enchantments into a single item. At first glance, a Necromancer’s Grimoire looks like any other large tome in a Hermetic library, big and heavy and filled with pages of parchment. Closer inspection reveals a more gruesome construction. The front cover is fashioned from a human skull and decorated with an amber gem and a turquoise stone, two reputedly sinister gemstones popular with necromancers.</p>\n<h4>Rousing the Receiving Fleshy Host</h4>\n<p>ReCo(Me) 42<br>\nPen: 10, Constant effect<br>\nR: Touch, D: Sun, T: Ind<br>\nThis instilled effect casts <em>@UUID[Compendium.arm5e-compendia.spells.Item.S1TPGjIdFSL6Qc0F]{Animate the Slumbering Corpse}</em>. The book must be touching the corpse. The effect needs Penetration because the target is not a regular corpse, but a revenant with a Magic Might of 9 (see “A Necromantic Miscellany,” later). Although the revenant is already animated, moving under the control of its own animating spirit, this effect will override the revenant’s animating spirit and place the bound ghost in charge. The effect’s default command is, “Stand up.”</p>\n<p>(Base 10, +1 Touch, +2 Sun, +1 Mentem requisite; +1 frequency, +3 environmental trigger, +3 linking trigger, +5 penetration)</p>\n<p>Required Lab Total: 1 season (84), 2 seasons (63), 3 seasons (56), 4 seasons (53)<br></p>\n<p>This effect costs 5 pawns of vis.</p>\n<h4>Grant Control to the Ghost</h4>\n<p>MuVi 59<br>\nPen: +30, 1/day<br>\nR: Touch, D: Mom, T: Ind<br>\nThe spell-like effect, <em>@UUID[Compendium.arm5e-compendia.spells.Item.hb5LsRVMXw2KyJRo]{Passing the Reins of Corpus}</em>, is instilled to allow the ghost to control the <em>Rousing the Receiving Fleshy Host</em> spell-like effect.</p>\n<p>(Base effect 25 (to affect a level 30 Corpus effect), +1 Touch; +3 linked trigger, +26 Penetration 52)</p>\n<p>Required Lab Total: 1 season (118), 2 seasons (89), 3 seasons (79), 4 seasons (74)<br></p>\n<p>This effect costs 6 pawns of vis.</p>",
+    "source": "HP",
+    "page": 102,
+    "indexKey": "the-necromancers-grimoire",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "aViFzmmrOR0K6j3z",
+          "sizeMultiplier": "large",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Turquoise Stone-Soul",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "aViFzmmrOR0K6j3z",
+          "system": {
+            "description": "<p>The book is instilled with <em>@UUID[Compendium.arm5e-compendia.spells.Item.ZVctX2X9wbQ7R1CZ]{Imprison a Ghost in a Vessel}</em>, which captures the ghost inside the turquoise gem that adorns its cover. The book must be placed face down, so that the turquoise gem can touch the floor.</p><p>(Base 5, +1 Touch, +2 Sun, +2 Room; +1 frequency, +3 environmental trigger, +3 linked trigger, +26 penetration)</p>",
+            "source": "HP",
+            "page": 102,
+            "indexKey": "the-turquoise-stone-soul",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 52,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Detect the Presence of the Specter",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "aViFzmmrOR0K6j3z",
+          "system": {
+            "description": "<p>This is the same linked trigger used previously. A specific ghost must be selected as the target of this effect.</p><p>(Base 5, +1 Touch, +2 Sun, +2 Room; +3 environmental trigger, +26 penetration)</p>",
+            "source": "HP",
+            "page": 102,
+            "indexKey": "detect-the-presence-of-the-specter",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 52,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Perceive the Presence of Magic",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "aViFzmmrOR0K6j3z",
+          "system": {
+            "description": "<p>This is the same linked trigger described previously. The power <em>The Turquoise Stone-Soul</em> will activate this effect, which will in turn activate both <em>Rousing the Receiving Fleshy Host</em> and <em>Grant Control to the Ghost</em>.</p><p>(Base 3, +1 Touch, +2 Sun, +2 Room; +1 frequency, +3 environmental trigger)</p>",
+            "source": "HP",
+            "page": 103,
+            "indexKey": "perceive-the-presence-of-magic",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "invested-device-the-necromancers-grimoire",
+      "review": [
+        "The Turquoise Stone-Soul: Base note's magnitudes (6) ≠ the 5 the level needs",
+        "The Turquoise Stone-Soul: Base note's item modifiers (+32) ≠ fields (+33)",
+        "Detect the Presence of the Specter: Base note's item modifiers (+29) ≠ fields (+30)",
+        "Perceive the Presence of Magic: Base note's magnitudes (6) ≠ the 5 the level needs",
+        "Perceive the Presence of Magic: Base note's item modifiers (+3) ≠ fields (+4)",
+        "Rousing the Receiving Fleshy Host: not automated, text only (spell part 33 (level 42 − item 9) unreachable from base 10)",
+        "Grant Control to the Ghost: not automated, text only (spell part 41 (level 59 − item 18) unreachable from base 1)"
+      ],
+      "line": 4620
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!1wFskvUU10jRrFzY"
+}

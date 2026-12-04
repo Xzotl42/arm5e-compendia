@@ -1,0 +1,139 @@
+{
+  "_id": "4tCtojfNoOOvJXrJ",
+  "name": "Wall Crawler",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This device is modeled after a spider of huge proportions, clinging to the outside wall of the Great Tower. Its body is fitted with mechanical, articulated legs and it pulls a carriage slung below it. The crawlers are used to take passengers up, down, and around the tower, coming to rest at special balconies dotted about the walls.</p>\n<p>Note, the actual design of the carriage and its spider-like means of locomotion is essentially cosmetic, and the device is not truly mechanical. Once animated through the Rego enchantment, it takes on the appearance of an automaton, but no such mysteries are at work.</p>\n<p>The size of the device means that it would be costly to prepare for enchantment. So instead, the magic is enchanted into a small copper spider embedded into the larger mechanical. An alternative is to enchant the mechanical spider itself as a lesser enchanted device, though this still requires a large laboratory.</p>",
+    "source": "HP",
+    "page": 42,
+    "indexKey": "wall-crawler",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "wApchowCsp6B1sMq",
+          "sizeMultiplier": "small",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Spider’s Gift",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "wApchowCsp6B1sMq",
+          "system": {
+            "description": "<p>This is the effect that allows the Wall Crawler both to cling to the wall with no danger of falling, and to move itself under direction from the occupants of the carriage trailing behind the great iron spider.</p><p>(Base 3, +1 Touch, +2 Sun, +2 Metal, +2 Size; +1 for 2/day, +3 triggered at sunrise and sunset)</p>",
+            "source": "HP",
+            "page": 43,
+            "indexKey": "the-spiders-gift",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 2,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise and sunset",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "wall-crawler",
+      "line": 1835
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!4tCtojfNoOOvJXrJ"
+}

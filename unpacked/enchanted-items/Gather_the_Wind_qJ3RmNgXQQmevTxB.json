@@ -1,0 +1,139 @@
+{
+  "_id": "qJ3RmNgXQQmevTxB",
+  "name": "Gather the Wind",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted sail amplifies the force of any wind that touches it, collecting more of the wind than would normally pass across the sail.</p>",
+    "source": "HP",
+    "page": 70,
+    "indexKey": "gather-the-wind",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "Pm48is8quDcVE4CK",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Gather the Wind",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/au.png",
+          "receptacleId": "Pm48is8quDcVE4CK",
+          "system": {
+            "description": "<p>This enchanted sail amplifies the force of any wind that touches it, collecting more of the wind than would normally pass across the sail.</p>\n<p>An unfamiliar sailor or captain suffers a –1 penalty to any ship handling rolls for the first season working with the device, but once familiarized, he gains a +2 bonus to any sailing rolls and totals for speed. Vessels normally rigged with multiple sails need to be fully rigged with these devices in order to gain the benefit. If they are not, the –1 handling penalty applies.</p>\n<p>If using <em>City &amp; Guild</em>, these enchanted sails need to be of at least Superior construction to withstand the greater forces to which they are subject. As this effect is third magnitude, it does provide a +3 bonus to all stress checks against storm damage.</p><p>(Base 3, +1 Touch, +2 Sun; +1 for 2/day, +3 triggered at sunrise/set)</p>",
+            "source": "HP",
+            "page": 70,
+            "indexKey": "gather-the-wind",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "au"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "gather-the-wind",
+      "line": 3078
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!qJ3RmNgXQQmevTxB"
+}

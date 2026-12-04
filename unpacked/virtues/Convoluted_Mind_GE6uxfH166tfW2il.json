@@ -2,7 +2,65 @@
   "name": "Convoluted Mind",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/generalVirtue.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Infernal Lore, predicting demons +3",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "5qq6XAK84kXm3cER",
+      "origin": null,
+      "_key": "!items.effects!GE6uxfH166tfW2il.5qq6XAK84kXm3cER"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -12,9 +70,9 @@
     }
   },
   "system": {
-    "description": "<p>The character has been exposed to the machinations of demons so often that he has developed a sense of how their minds work. The character gains a +3 bonus on all Infernal Lore rolls to determine what a demon will do, and has a feeling, similar to the Common Sense Virtue, that prevents him from doing stupid things when dealing with demons.</p>",
+    "description": "<p>The character has been exposed to the machinations of demons so often that he has developed a sense of how their minds work. The character gains a +3 bonus on all Infernal Lore rolls to determine what a demon will do, and has a feeling, similar to the @UUID[Compendium.arm5e-compendia.virtues.Item.OHfkw7cMjOOkKvNG]{Common Sense} Virtue, that prevents him from doing stupid things when dealing with demons.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 74,
     "type": "general",
     "impact": {
       "value": "minor"

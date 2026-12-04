@@ -1,0 +1,139 @@
+{
+  "_id": "rSD2RycCGjrIyBBz",
+  "name": "The Mark of Protection",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Marcus has a tattoo depicting the sun in its glory that covers his entire abdomen. He has enchanted this tattoo as an invested item, preparing it for enchantment with 6 pawns of vis (tattoos have a base material cost of 2 — see <em>Houses of Hermes: Mystery Cults</em>, @ArsBook[hoh-mystery-cults.uNaAfAEwMnyCxRvS#body-modification-rules p=51 title=\"Houses of Hermes: Mystery Cults\"]{page 51} — and its size gives it a multiplier of 3). The purple ink that was used to inscribe the tattoo was extracted from the murex shell, and the crushed shells were also included, granting a Shape and Material bonus of +2 to protective effects. The tattoo holds two effects, occupying all 6 pawns’ worth of space.</p>",
+    "source": "MoH",
+    "page": 86,
+    "indexKey": "the-mark-of-protection",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "DtER9RidJVmh77eb",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Resilience of Theseus",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "DtER9RidJVmh77eb",
+          "system": {
+            "description": "<p>Marcus has a +4 to all Soak rolls. However, due to the experimentation used to create the effect it has a minor flaw — the tattoo must be exposed to grant the bonus, rather than being covered by clothing.</p><p>(base 20, +1 Touch, +2 Sun; +1 2/day, +3 environmental trigger)</p>",
+            "source": "MoH",
+            "page": 86,
+            "indexKey": "resilience-of-theseus",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "the-mark-of-protection",
+      "line": 7028
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!rSD2RycCGjrIyBBz"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "7XJACZgiAO3zTNpS",
+  "name": "Rod of Mutilation",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Tolides enchanted this rod for a diabolist in exchange for services received, one of which was the beneficiary’s aid with a non-Hermetic variant of his longevity ritual, an endeavor the magus could not have undertaken on his own due to his deficiency in the Art of Creo. The item is a wand carved from human bone, shod in iron for better durability. It clearly bears the marks of its maker: the embedded destructive energy pulses in the form of vibrant darkness whenever the rod is used to hit a target.</p>\n<p>The Lab Total used to create this invested item includes a +4 material bonus for destroying the human body with an object made of human bone, and a multiplier of 5 due to effect expiration after seven years. A small item made of bone, the rod was opened with six pawns of vis, and invested with four pawns-worth of effects.</p>",
+    "source": "MoH",
+    "page": 135,
+    "indexKey": "rod-of-mutilation",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "XCIuRMh9A7x0EGWA",
+          "sizeMultiplier": "small",
+          "materialBase": "base3",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Crush the Adversary’s Limb",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "XCIuRMh9A7x0EGWA",
+          "system": {
+            "description": "<p>This item can be used six times per day, for seven years after the first use.</p>\n<p>After activating the item by bouncing it longitudinally and successfully hitting a human target, the rod cripples the touched limb of that target. The affected limb appears as if crushed by black patches of darkness that ripple along it, and that dissipate as soon as the body part is broken and rendered useless.</p>\n<p>The victim of a broken leg is considered to suffer from the @UUID[Compendium.arm5e-compendia.flaws.Item.WJJL14ddzuUgc1ds]{Lame} Flaw (@ArsBook[arm5-core.IkR3dw3kMFCDBTEN#flaws p=38 alt=arm5-de.ZdmKVo5aptlcdnq7 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 55} / @ArsBook[arm5-de.ZdmKVo5aptlcdnq7 p=119 alt=arm5-core.IkR3dw3kMFCDBTEN#flaws title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 119}), while two broken legs effectively Cripple (@ArsBook[arm5-core.IkR3dw3kMFCDBTEN#flaws p=38 alt=arm5-de.ZdmKVo5aptlcdnq7 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 52} / @ArsBook[arm5-de.ZdmKVo5aptlcdnq7 p=119 alt=arm5-core.IkR3dw3kMFCDBTEN#flaws title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 119}) a person. One or two broken hands are equivalent to Missing Hand (@ArsBook[arm5-core.692iXfUTOVE67j2k#missing-hand p=56 alt=arm5-de.ZdmKVo5aptlcdnq7#missing-hand title=\"Ars Magica Fifth Edition\"]{ArM5 , page 56} / @ArsBook[arm5-de.ZdmKVo5aptlcdnq7#missing-hand p=137 alt=arm5-core.692iXfUTOVE67j2k#missing-hand title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 137}), or No Hands (@ArsBook[arm5-core.692iXfUTOVE67j2k#missing-hand p=56 alt=arm5-de.ZdmKVo5aptlcdnq7#missing-hand title=\"Ars Magica Fifth Edition\"]{ArM5 , page 56} / @ArsBook[arm5-de.ZdmKVo5aptlcdnq7#missing-hand p=137 alt=arm5-core.692iXfUTOVE67j2k#missing-hand title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 137}), respectively. Limbs damaged by the rod heal as a Medium Wound.</p><p>(Effect: Base 15, +1 Touch, +1 Part, free cosmetic effect; +5 penetration, +3 6/day)</p>",
+            "source": "MoH",
+            "page": 135,
+            "indexKey": "crush-the-adversarys-limb",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 10,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "rod-of-mutilation",
+      "line": 10768
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!7XJACZgiAO3zTNpS"
+}

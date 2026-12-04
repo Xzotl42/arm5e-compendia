@@ -1,0 +1,277 @@
+{
+  "_id": "vOoZNceFd9ndVhKa",
+  "name": "Beatriz’s Talisman",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Beatriz’s talisman is in the form of a simple wooden necklace she wears at all times. The bead is of amber and contains the carefully carved image of a crown.</p>",
+    "source": "TtA",
+    "page": 47,
+    "indexKey": "beatrizs-talisman",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "QQn5owd1TCHL236l",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Ever Changing Guise",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "QQn5owd1TCHL236l",
+          "system": {
+            "description": "<p>As per the spell Disguise Of The New Visage @ArsBook[arm5-core.Xj5nuvtgrBnZ8288#disguise-of-the-new-visage p=131 alt=arm5-de.yh9N0iS0wBb4Y907#disguise-of-the-new-visage title=\"Ars Magica Fifth Edition\"]{ArM5 , page 146} / @ArsBook[arm5-de.yh9N0iS0wBb4Y907#disguise-of-the-new-visage p=334 alt=arm5-core.Xj5nuvtgrBnZ8288#disguise-of-the-new-visage title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 334}. Beatriz tends to change her physical appearance at whim, with often minor alterations in hairstyle or complexion throughout the day. Outside the covenant she never appears as Beatriz, always adopting a different appearance as a form of disguise. She almost never uses the effect at night, and does not use it when she is alone in her sanctum, so she is not constantly under the effect, and does not gain Warping from it. She does her best to use the effect whenever she is with other people, however.</p><p>(Effect: Base 4, +2 Sun, 4 Levels 12 Uses a day)</p>",
+            "source": "TtA",
+            "page": 47,
+            "indexKey": "the-ever-changing-guise",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Invisible Eye Revealed",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "QQn5owd1TCHL236l",
+          "system": {
+            "description": "<p>As per the spell of the same name in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 157} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}. Beatriz often feels others are hostile to her, and this effect reveals scrying magic up to level 50. She uses it infrequently, but sometimes when out and about the covenant, so if Jardin were being spied upon magically Beatriz would probably be the first to realize and notify the other magi.</p><p>(Effect: Base 20, +1 Concentration)</p>",
+            "source": "TtA",
+            "page": 47,
+            "indexKey": "the-invisible-eye-revealed",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "touch"
+            },
+            "targetSize": 0,
+            "complexity": -1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Whispers Through The Black Gate",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "QQn5owd1TCHL236l",
+          "system": {
+            "description": "<p>As per the spell of the same name in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 130} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}.</p><p>(Effect: Base 5, +1 Concentration, +1 Touch,)</p>",
+            "source": "TtA",
+            "page": 47,
+            "indexKey": "whispers-through-the-black-gate",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": true,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "beatrizs-talisman",
+      "review": [
+        "The Invisible Eye Revealed: Base note's magnitudes (0) ≠ the 1 the level needs",
+        "The Invisible Eye Revealed: Base note's item modifiers (+1) ≠ fields (+0)",
+        "Whispers Through The Black Gate: Base note's magnitudes (1) ≠ the 2 the level needs",
+        "Whispers Through The Black Gate: Base note's item modifiers (+1) ≠ fields (+0)"
+      ],
+      "line": 3510
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!vOoZNceFd9ndVhKa"
+}

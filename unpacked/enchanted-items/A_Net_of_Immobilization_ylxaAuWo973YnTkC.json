@@ -1,0 +1,143 @@
+{
+  "_id": "ylxaAuWo973YnTkC",
+  "name": "A Net of Immobilization",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This simple device is a net (+5 Shape and Material Bonus to Lab Total) that paralyzes any animal caught in it. The target is immobilized until the following sunrise or sunset after the net is removed, which may aid transportation depending on its Size. It is ideal for capturing smaller animals.</p>",
+    "source": "HP",
+    "page": 128,
+    "indexKey": "a-net-of-immobilization",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "xLxfLk0FA6KjskJp",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "A Net of Immobilization",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "xLxfLk0FA6KjskJp",
+          "system": {
+            "description": "<p>This simple device is a net (+5 Shape and Material Bonus to Lab Total) that paralyzes any animal caught in it. The target is immobilized until the following sunrise or sunset after the net is removed, which may aid transportation depending on its Size. It is ideal for capturing smaller animals.</p><p>(Base 5, + 1 Touch, +2 Sun; +1 frequency, +3 environmental trigger, +15 Penetration)</p>",
+            "source": "HP",
+            "page": 128,
+            "indexKey": "a-net-of-immobilization",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 30,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "a-net-of-immobilization",
+      "review": [
+        "A Net of Immobilization: Base note's magnitudes (4) ≠ the 3 the level needs",
+        "A Net of Immobilization: Base note's item modifiers (+18) ≠ fields (+19)"
+      ],
+      "line": 5625
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ylxaAuWo973YnTkC"
+}

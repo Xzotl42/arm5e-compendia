@@ -1,0 +1,406 @@
+{
+  "_id": "S0hOVG8twYOXj5Bt",
+  "name": "Gwidion’s Riding Tree",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>In his old age, Gwidion found it more and more difficult to go outside the covenant and harvest vis, so he created his Talisman. Gwidion’s Talisman is a (now) fully grown oak, but due to its various enchantments it has become severely Warped over the years, so that its branches resemble hands, its roots feet, and upon its trunk is a great gnarled face whose expression seems to change with the seasons and the moods of its creator. In his advanced years, Gwidion uses the tree to move around his forest and visit the covenant’s farms and bee hives to make sure all is going well. Gwidion has even thought about expanding his tree’s size and then simply building his lab right atop it, but as yet he has not gone that far with the great oak.</p>\n<h4>Ward Against Heat and Flames</h4>\n<p>Invested 3 Ignem vis, took 6 seasons to enchant<br>\nReIg: 54<br>\nPen +0, constant effect<br>\nR: Touch, D: Sun, T: Group<br>\nKeeps heat and fire at bay, unable to approach within one pace of the tree or those riding atop it, rendering them all immune to damage from flames or heat of intensity less than that of molten iron. The target gets a +15 Soak against all fire-related damage. Any fire doing less than +15 damage per round doesn’t penetrate the ward. Such fires simply dim as the tree lumbers past and flare back up after it is gone.</p>\n<p>(Base 4, +2 for up to +15 damage, +1 Touch, +2 Sun, +2 Group, +1 lvl for 2 uses a day, +3 lvls for environmental trigger (sunrise/sunset), +3 Size)</p>",
+    "source": "MoH",
+    "page": 44,
+    "indexKey": "gwidions-riding-tree",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "6D77snQavXXyLOvA",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Evergreen",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "6D77snQavXXyLOvA",
+          "system": {
+            "description": "<p>This effect keeps the tree in perfect health all year round.</p><p>(Base 1, +2 Sun; +3 Size, +3 lvls environmental trigger (sunrise/sunset), +1 lvl 2/day)</p>",
+            "source": "MoH",
+            "page": 44,
+            "indexKey": "evergreen",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger (sunrise/sunset)",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Plants of Iron",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "6D77snQavXXyLOvA",
+          "system": {
+            "description": "<p>This effect makes the tree’s trunk and branches as strong as iron.</p><p>(Base 4, +2 Sun, +3 Size, +1 Terram Requisite; +1 lvl for 2 uses a day, +3 lvls for environmental Trigger (sunrise/sunset)</p>",
+            "source": "MoH",
+            "page": 44,
+            "indexKey": "plants-of-iron",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": true,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 3,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental Trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Controlled Growth",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "6D77snQavXXyLOvA",
+          "system": {
+            "description": "<p>This effect keeps the tree from growing beyond its original design and thereby invalidating the enchantments already put upon it.</p><p>(Effect: Base 4, +2 Sun; +1 lvl for 2 uses a day, +3 lvls for environmental trigger (sunrise/sunset), +3 Size)</p>",
+            "source": "MoH",
+            "page": 44,
+            "indexKey": "controlled-growth",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 3,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger (sunrise/sunset)",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Movements of a Man",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "6D77snQavXXyLOvA",
+          "system": {
+            "description": "<p>This spell is a more complicated version of the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.Nrj2YctXZJCdiFdc]{Lord of the Trees}</em> (@ArsBook[arm5-core.AcVTMlpraWuS7gS7#lord-of-the-trees p=139 alt=arm5-de.bSPhlususzK5mBCu#lord-of-the-trees title=\"Ars Magica Fifth Edition\"]{ArM5 , page 139} / @ArsBook[arm5-de.bSPhlususzK5mBCu#lord-of-the-trees p=343 alt=arm5-core.AcVTMlpraWuS7gS7#lord-of-the-trees title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 343}); it in effect allows Gwidion to move his tree’s trunk, branches, and leaves as if it were an extension of his own body.</p><p>(Base 10, +2 Sun, +10 lvls unlimited uses, +3 lvls for linked trigger, +3 Size)</p>",
+            "source": "MoH",
+            "page": 44,
+            "indexKey": "the-movements-of-a-man",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 3,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Read Surface Thoughts",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "6D77snQavXXyLOvA",
+          "system": {
+            "description": "<p>This effect reads the surface thoughts of all those touching the tree.</p><p>(Base 15, +1 Touch, +2 Sun; +1 lvl 2/ day, +3 lvls environmental trigger (sunrise/ sunset))</p>",
+            "source": "MoH",
+            "page": 44,
+            "indexKey": "read-surface-thoughts",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger (sunrise/ sunset)",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-gwidions-riding-tree",
+      "review": [
+        "Ward Against Heat and Flames: not automated, text only (not parsed)"
+      ],
+      "line": 3783
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!S0hOVG8twYOXj5Bt"
+}

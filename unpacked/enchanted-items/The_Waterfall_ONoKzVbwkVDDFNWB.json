@@ -1,0 +1,139 @@
+{
+  "_id": "ONoKzVbwkVDDFNWB",
+  "name": "The Waterfall",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Deep underground, amid the foundations of the tower, several great cisterns collect and store the water that runs in from a nearby stream. This device, in the form of constantly turning waterwheel, magically draws water through a channel up into the tower and over the wheel, where it then cascades back down again.</p>",
+    "source": "HP",
+    "page": 45,
+    "indexKey": "the-waterfall",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "b4GmPzKOJhdcTMek",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Waterfall",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "b4GmPzKOJhdcTMek",
+          "system": {
+            "description": "<p>Deep underground, amid the foundations of the tower, several great cisterns collect and store the water that runs in from a nearby stream. This device, in the form of constantly turning waterwheel, magically draws water through a channel up into the tower and over the wheel, where it then cascades back down again.</p>\n<p>Water can be collected and channeled from both the ascending stream and the waterfall. The constant flow of water helps to freshen the environment, and chambers can be built within the tower to collect the water, allowing small ponds and streams to form.</p>\n<p>The wheel’s rotation can be stopped, which suspends the effect. This is done so that the wheel can be raised to a new higher position within the tower. This is likely to become an event of some significance, representing as it does not just the passing of time, but also the growth of the tower.</p><p>(Base 10, +4 Arcane Connection, +2 Sun, +1 Part, +2 size; +1 for 2/day, +3 triggered by sunrise/set)</p>",
+            "source": "HP",
+            "page": 45,
+            "indexKey": "the-waterfall",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 2,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-waterfall",
+      "line": 1971
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ONoKzVbwkVDDFNWB"
+}

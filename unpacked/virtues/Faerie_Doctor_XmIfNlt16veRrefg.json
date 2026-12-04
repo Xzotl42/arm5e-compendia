@@ -2,7 +2,65 @@
   "name": "Faerie Doctor",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/upgraded-magic.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Dowsing XP bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.dowsing.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusSupernaturalAbility"
+          ],
+          "subtype": [
+            "dowsing"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "NzKQ7whRFM9ejuaL",
+      "origin": null,
+      "_key": "!items.effects!XmIfNlt16veRrefg.NzKQ7whRFM9ejuaL"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -12,9 +70,9 @@
     }
   },
   "system": {
-    "description": "<p>This Virtue makes you a Faerie Doctor and a <span style=\"font-family: Times, 'Times_EmbeddedFont', 'Times_MSFontService', Times New Roman, serif\">Mythic Companion </span>(page @@). You get the Dowsing Virtue for free.</p><p> </p>",
+    "description": "<p>This Virtue makes you a Faerie Doctor and a <span style=\"font-family: Times, 'Times_EmbeddedFont', 'Times_MSFontService', Times New Roman, serif\">Mythic Companion </span>(@ArsBook[arm5-de.n1uTwtaVHe33GUYj#mythic-companions-2 p=63 title=\"Ars Magica Definitive Edition\"]{page 63}). You get the @UUID[Compendium.arm5e-compendia.virtues.Item.RHaiLnvcarbwKsPh]{Dowsing} Virtue for free.</p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 79,
     "type": "other",
     "impact": {
       "value": "free"

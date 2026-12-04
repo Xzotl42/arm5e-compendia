@@ -1,0 +1,209 @@
+{
+  "_id": "VDhoEUbPGyWEpB6p",
+  "name": "The Distant Slipway",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This slipway, formed of two long wooden runners secured into the ground and spanned by sleepers angled to take and support a hull, is first prepared by soaking the wooden structure in water from a target distant waterway and processing it with a pawn of vis in order to fix the arcane connection. This takes a dedicated season, after which the device can be opened for enchantment. The large wooden structure provides a capacity of (2x5) 10 pawns. This is sufficient for the version represented here but other parts of the device, such iron fastenings or runners, provide additional capacity.</p>\n<p>The arcane connection is fixed into this device for simplicity, as it is designed to send ships to a single remote location, though this detail of the device can, of course, be changed.</p>",
+    "source": "HP",
+    "page": 58,
+    "indexKey": "the-distant-slipway",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "8deOg65OG9a9Yhfm",
+          "sizeMultiplier": "large",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Sight of the Distant Slipway",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "8deOg65OG9a9Yhfm",
+          "system": {
+            "description": "<p>This effect collects sight and sound from the target arcane connection and projects these senses around the lower end of the slipway, making it appear that the slipway extends out into the remote location. Once activated, the illusion is maintained by the device until canceled.</p>\n<p>This effect is similar to the commonly known spell Summoning the Distant Image, with an additional Creo requisite to create the appropriate species around the device.</p>\n<p>This device effect is required to survey the site before launching the ship to the remote location. This helps to avoid the catastrophic accidents that could occur when blindly pushing several tons of ship into the remote sea.</p><p>(Base 2, +4 Arcane Connection, +1 Concentration, +2 Special based on Room, +1 Creo requisite; +5 device maintains concentration)</p>",
+            "source": "HP",
+            "page": 58,
+            "indexKey": "sight-of-the-distant-slipway",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": true,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "special"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Launch the Distant Vessel",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "8deOg65OG9a9Yhfm",
+          "system": {
+            "description": "<p>This effect transports the target vessel, launched down the slipway, to the distant waterway associated with the arcane connection bound into this device.</p>\n<p>Although the intent of the effect is to transport the ship, the effect design is based on the Rego Corpus guideline to transport an individual to a location identified through an Arcane Connection. This base effect is used by analogy to affect the target ship, represented by the Structure target.</p>\n<p>Any crew present on board are simply taken with the ship when it is transported thanks to the free requisites. This particular device effect does not have Penetration built in, though others might to allow ships containing bound spirits or other resident supernatural entities to be transported. Vessels larger than a medium-sized cog will also need a different launch with an additional +1 magnitude to account for the ship’s size.</p><p>(Base 35, +1 Touch, +3 Structure)</p>",
+            "source": "HP",
+            "page": 58,
+            "indexKey": "launch-the-distant-vessel",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": true,
+              "aq": true,
+              "au": false,
+              "co": true,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": true,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "struct"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 35,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-distant-slipway",
+      "review": [
+        "Sight of the Distant Slipway: Base note's magnitudes (7) ≠ the 8 the level needs",
+        "Sight of the Distant Slipway: Base note's item modifiers (+6) ≠ fields (+5)"
+      ],
+      "line": 2457
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!VDhoEUbPGyWEpB6p"
+}

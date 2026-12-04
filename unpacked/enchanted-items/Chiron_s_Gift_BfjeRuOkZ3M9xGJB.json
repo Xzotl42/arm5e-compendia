@@ -1,0 +1,205 @@
+{
+  "_id": "BfjeRuOkZ3M9xGJB",
+  "name": "Chiron’s Gift",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Avedutus’ sword is named in reference to the blade given to Peleus by the centaur Chiron, the magical powers of which won Peleus many victories in battle. This sword is an Item of Quality, providing a +4 bonus to harm human and animal bodies, which translates as a +4 attack bonus (already factored into Avedutus’ stats). It has been opened with 15 pawns of vis and contains the following enchantments.</p>",
+    "source": "ToP",
+    "page": 116,
+    "indexKey": "chirons-gift",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "o35jbEh9HtbnPZy1",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "They Fall Away Beneath My Stride",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "o35jbEh9HtbnPZy1",
+          "system": {
+            "description": "<p>This enchantment is triggered by Avedutus crying “Chiron” when striking a human target. That target, and up to nine other human targets composing a Group, each suffer a Heavy Wound as a resounding wave of thunder tears through them. This is in addition to any natural damage that the initial target takes as a result of the strike.</p><p>(Base 15, +1 Touch, +2 Group; +10 unlimited use)</p>",
+            "source": "ToP",
+            "page": 116,
+            "indexKey": "they-fall-away-beneath-my-stride",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "A Sure and Deadly Blow",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "o35jbEh9HtbnPZy1",
+          "system": {
+            "description": "<p>Noting that knights might be protected by relics, hedge wizards by charms, and grogs by the Parma Magica, Avedutus invested his sword with a Penetrating effect. This enchantment has a Penetration of +26 and, if the effect beats the target’s Magic Resistance, inflicts a Heavy Wound on the target. This is in addition to any damage arising from Avedutus’ own attack.</p><p>(Base 15, +1 Touch; +13 for 26 penetration, +3 for 6 uses per day)</p>",
+            "source": "ToP",
+            "page": 116,
+            "indexKey": "a-sure-and-deadly-blow",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 26,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "MXquxbHfF9WEVAOM",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "tales-of-power",
+      "anchor": "chirons-gift",
+      "line": 5123
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!BfjeRuOkZ3M9xGJB"
+}

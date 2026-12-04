@@ -1,0 +1,274 @@
+{
+  "_id": "abgYY9azkgTVcKCF",
+  "name": "William’s Crusade Armor",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>William’s Talisman is an iron-wrought eagle welded to a steel breastplate. Only the iron eagle (small/metal) is actually enchanted, but as it is a part of armor, it benefits from the shape bonuses of armor (see @ArsBook[arm5-core.UwWn8JDA92rvUGrZ#armor p=176 alt=arm5-de.J02jEFpesiDM7Edp#armor title=\"Ars Magica Fifth Edition\"]{ArM5 , page 97} / @ArsBook[arm5-de.J02jEFpesiDM7Edp#armor p=399 alt=arm5-core.UwWn8JDA92rvUGrZ#armor title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 399}). The talisman has been opened with 15 pawns of vis (8 slots used).</p>",
+    "source": "TtA",
+    "page": 80,
+    "indexKey": "williams-crusade-armor",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "J5VamgCJF6cKmJQY",
+          "sizeMultiplier": "small",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Light Pours Out of Me",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "J5VamgCJF6cKmJQY",
+          "system": {
+            "description": "<p>Brilliant, incandescent light streams out of the armor. The light only illuminates; it does not cause damage.</p><p>(Base 5, +1 Diameter; +5 24 uses)</p>",
+            "source": "TtA",
+            "page": 82,
+            "indexKey": "the-light-pours-out-of-me",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Iron Ward",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "J5VamgCJF6cKmJQY",
+          "system": {
+            "description": "<p>Wards against faerie creatures of Might 15 or less.</p><p>(Base effect, +1 Diameter; +10 unlimited uses, +8 Penetration)</p>",
+            "source": "TtA",
+            "page": 82,
+            "indexKey": "iron-ward",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 16,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Endurance of the Berserkers",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "J5VamgCJF6cKmJQY",
+          "system": {
+            "description": "<p>As the Hermetic spell (@ArsBook[arm5-core.n3RocWdIx2scwZWd#hermetic p=36 alt=arm5-de.eHlmugQIbx8AEGXs#hermetic title=\"Ars Magica Fifth Edition\"]{ArM5 , page 134} / @ArsBook[arm5-de.eHlmugQIbx8AEGXs#hermetic p=64 alt=arm5-core.n3RocWdIx2scwZWd#hermetic title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 64}), except with Diameter duration.</p><p>(Base 10, +1 Touch, +1 Diameter; +5 24 uses)</p>",
+            "source": "TtA",
+            "page": 82,
+            "indexKey": "endurance-of-the-berserkers",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "williams-crusade-armor",
+      "review": [
+        "Iron Ward: no base level printed"
+      ],
+      "line": 6015
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!abgYY9azkgTVcKCF"
+}

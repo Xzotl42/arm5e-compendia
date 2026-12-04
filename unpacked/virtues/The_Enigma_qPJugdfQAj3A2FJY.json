@@ -2,7 +2,65 @@
   "name": "The Enigma",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/hermetic.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "XP bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.enigma.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusMysteryAbility"
+          ],
+          "subtype": [
+            "enigma"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "OuyvSwEJf4hTuwS0",
+      "origin": null,
+      "_key": "!items.effects!qPJugdfQAj3A2FJY.OuyvSwEJf4hTuwS0"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -12,9 +70,9 @@
     }
   },
   "system": {
-    "description": "<p>You have been initiated into the Outer Mystery of The Enigma (see page @@), and thus are a member of House Criamon. You have a score of 1 in Enigmatic Wisdom. Note that all Criamon magi get this Virtue free at character creation.</p><p> </p>",
+    "description": "<p>You have been initiated into the Outer Mystery of The Enigma (see @ArsBook[arm5-de.Lv3hLeTmJnEPmsoe#ringing-the-changes p=235 title=\"Ars Magica Definitive Edition\"]{page 235}), and thus are a member of House Criamon. You have a score of 1 in Enigmatic Wisdom. Note that all Criamon magi get this Virtue free at character creation.</p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 78,
     "type": "hermetic",
     "impact": {
       "value": "minor"

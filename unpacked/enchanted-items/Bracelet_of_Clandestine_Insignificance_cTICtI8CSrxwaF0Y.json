@@ -1,0 +1,139 @@
+{
+  "_id": "cTICtI8CSrxwaF0Y",
+  "name": "Bracelet of Clandestine Insignificance",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This simple silver bangle is a Lesser Enchantment created by Persephone to avoid unwanted attention. It cost her two pawns of vis to make.</p>",
+    "source": "MoH",
+    "page": 93,
+    "indexKey": "bracelet-of-clandestine-insignificance",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "c3RUa4V7Kt3CokGM",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Hiding in Plain Sight",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "c3RUa4V7Kt3CokGM",
+          "system": {
+            "description": "<p>The visual and auditory species shed by the target acquire an anamorphic nature, tricking the viewer’s mind into misinterpreting what he is seeing. As long as the wearer of the bracelet acts in a non-threatening manner and draws no attention to herself, no-one will pay her the slightest notice. Their attention simply glides off her as being mundane and insignificant. For example, she can walk through a crowded room and no-one will notice her passing. But should she stop to talk to anyone, the illusion is lost for that individual. For the illusion to work, the victim must fail a Perception roll with a –3 penalty (since the illusion involves two senses). The Ease Factor for this roll is equal to the sum of a die roll, the victim’s Inattentive (or similar) Personality Trait, the wielder’s Perception, and the wielder’s Finesse score. The victim’s total must exceed the Ease Factor by 3 or more to reveal the illusion as false. See <em>Houses of Hermes: Societates</em>, @ArsBook[hoh-societates.sHECKBUVrQkdidRa#synaesthesia-examples p=65 title=\"Houses of Hermes: Societates\"]{pages 65–66} for more details of anamorphic illusions.</p>\n<p>Persephone is careful not to wear the bracelet wherever she may be in the company of magi, since she could be accused of scrying if they perceive the illusion.</p><p>(base 2, +1 Touch, +1 Conc; +5 item maintains concentration, +5 24/day)</p>",
+            "source": "MoH",
+            "page": 93,
+            "indexKey": "hiding-in-plain-sight",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "bracelet-of-clandestine-insignificance",
+      "line": 7612
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!cTICtI8CSrxwaF0Y"
+}

@@ -1,0 +1,337 @@
+{
+  "_id": "bQDwr14U22biqBvM",
+  "name": "The Observance Bell",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>There was a time when the covenfolk did not have to wake at all hours and ring the great bell for their masters’ convenience. Once upon a time, magic did that task for them, but the magic in the bell died nearly forty years ago. Nobody is quite sure why and as long as there are covenfolk to ring the bell by hand the magi have expressed no interest in finding out.</p>\n<p>This bronze bell is not large, counting only as a medium-sized device for enchantment purposes, and had been opened with 15 pawns of vis. A cursory examination shows the bell to have a crack in its side, a crack that seems to have been sufficient to break the magic. Closer inspection shows a shallow dent at the top of the crack, suggesting a strike with some kind of hammer.</p>",
+    "source": "TtA",
+    "page": 122,
+    "indexKey": "the-observance-bell",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "sPmlXBI4dX2DNY7h",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Divine the Heavens’ Aspect",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "sPmlXBI4dX2DNY7h",
+          "system": {
+            "description": "<p>As per the effect detailed in The Mysteries: Revised Edition, @ArsBook[through-the-aegis-developed-covenants.XdSMkMcriUAOarFL#the-wolves-in-the-woods p=51 title=\"Through the Aegis: Developed Covenants\"]{page 51}, the bell has the ability to “watch the heavens” and take constant measurements as to the movement of the sun and the moon through the day and night, the phase of the moon, the seasons, and the year.</p>\n<p>This provides enough information to trigger the other effects invested within the bell.</p><p>(Effect: Base 10, +1 Touch, +2 Sun; Modifications: +1 for 2/day, +3 triggered at sunrise/set)</p>",
+            "source": "TtA",
+            "page": 123,
+            "indexKey": "divine-the-heavens-aspect",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Toll the Offices",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "sPmlXBI4dX2DNY7h",
+          "system": {
+            "description": "<p>Designed into this effect are the hours and offices of Longmist. At the time for each, the bell tolls, sounding through the covenant, calling the magi to assemble.</p><p>(Effect: Base 2, +2 metal, +1 Diameter; Modifications: +4 for 12/day, +3 triggered by Divine the Heavens’ Aspect)</p>",
+            "source": "TtA",
+            "page": 123,
+            "indexKey": "toll-the-offices",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by Divine the Heavens’ Aspect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Toll the Phases of the Moon",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "sPmlXBI4dX2DNY7h",
+          "system": {
+            "description": "<p>This effect tolls the bell at each significant phase of the moon, such as new, quarter, and full moons.</p><p>(Effect: Base 2, +2 metal, +1 Diameter; Modifications: +3 triggered by Divine the Heavens’ Aspect)</p>",
+            "source": "TtA",
+            "page": 123,
+            "indexKey": "toll-the-phases-of-the-moon",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by Divine the Heavens’ Aspect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Toll the Equinoxes and the Solstices",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "sPmlXBI4dX2DNY7h",
+          "system": {
+            "description": "<p>This effect tolls the bell at each equinox and solstice through the year.</p><p>(Effect: Base 2, +2 metal, +1 Diameter; Modifications: +3 triggered by Divine the Heavens’ Aspect)</p>",
+            "source": "TtA",
+            "page": 123,
+            "indexKey": "toll-the-equinoxes-and-the-solstices",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by Divine the Heavens’ Aspect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "the-observance-bell",
+      "line": 9359
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!bQDwr14U22biqBvM"
+}

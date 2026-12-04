@@ -1,0 +1,279 @@
+{
+  "_id": "Tp8zoywbS5oLmqbX",
+  "name": "Cearnach’s Distant Twin",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The laboratory texts describe a device of wood and bronze in the shape of a man, articulated at the joints such that it can mimic normal human motion. However, it is actually a much smaller copy of this figure, carved from the same wood, that is enchanted and each enchantment acts at Arcane Connection range upon the larger figure. It was designed and built by Cearnach of Verditius and while the completed control device was burned and damaged beyond repair shortly after its completion, the laboratory texts describing the enchantments remain.</p>\n<p>It is said that Cearnach suffered from the Blatant Gift and this device was designed to allow him to interact with individuals in person without the problem of his Gift coming between them.</p>\n<p>This greater enchantment has several effects to allow the device user to act over a distance. The first animates the wooden form, the second allows the device user to see and hear through it, and the third clothes the device in the user’s own image. There are references in the texts to a fourth experimental device effect that could allow the user to cast magic through the device, but if it was ever completed the laboratory text for it no longer exists.</p>",
+    "source": "TtA",
+    "page": 128,
+    "indexKey": "cearnachs-distant-twin",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "JzkGZycfnsaFY49N",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Animate this Form",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "JzkGZycfnsaFY49N",
+          "system": {
+            "description": "<p>This effect animates the wooden man under the control of the device user. Even relatively fine movements are no problem under calm conditions, although a Finesse roll is required under stress.</p>\n<p>The wooden man has physical statistics of 0 for each of Strength, Stamina, Dexterity, and Quickness and these are used in place of the magus’ own.</p><p>(Effect: Base 10, +4 Arcane Connection, +1 Concentration; +5 device maintains concentration, +10 unlimited use)</p>",
+            "source": "TtA",
+            "page": 128,
+            "indexKey": "animate-this-form",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "His Sight Is Mine",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "JzkGZycfnsaFY49N",
+          "system": {
+            "description": "<p>Allows the magus to operate all senses at a distance through the target wooden figure.</p><p>(Effect: Base 5, +4 Arcane Connection, +1 Concentration, +3 for special Target; Modifications: +5 device maintains concentration, +10 unlimited use)</p>",
+            "source": "TtA",
+            "page": 128,
+            "indexKey": "his-sight-is-mine",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "special"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Clothe this Form",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "JzkGZycfnsaFY49N",
+          "system": {
+            "description": "<p>This effect changes all species emitted by the target figure into those normally emitted by the device’s user. A Finesse roll is required, as described in @ArsBook[arm5-core.gZxhghVeU6Wd1RbK#finesse p=65 alt=arm5-de.zQiHYSCpcqEtnc89#finesse title=\"Ars Magica Fifth Edition\"]{ArM5 , page 143} / @ArsBook[arm5-de.zQiHYSCpcqEtnc89#finesse p=165 alt=arm5-core.gZxhghVeU6Wd1RbK#finesse title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 165} but the device creator gains a +3 to this roll.</p>\n<p>Cearnach’s original version of this effect included one experimental side-effect; the image is mirrored such that a scar on the left hand appears on the right. The movement of the image is unaffected, however.</p><p>(Effect: Base 5, +4 Arcane Connection, +1 Concentration; Modifications: +5 device maintains concentration, +10 unlimited use)</p>",
+            "source": "TtA",
+            "page": 128,
+            "indexKey": "clothe-this-form",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "cearnachs-distant-twin",
+      "review": [
+        "Animate this Form: Base note's magnitudes (4) ≠ the 5 the level needs",
+        "Animate this Form: Base note's item modifiers (+16) ≠ fields (+15)",
+        "His Sight Is Mine: Base note's magnitudes (7) ≠ the 8 the level needs",
+        "His Sight Is Mine: Base note's item modifiers (+16) ≠ fields (+15)",
+        "Clothe this Form: Base note's magnitudes (4) ≠ the 5 the level needs",
+        "Clothe this Form: Base note's item modifiers (+16) ≠ fields (+15)"
+      ],
+      "line": 9758
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Tp8zoywbS5oLmqbX"
+}

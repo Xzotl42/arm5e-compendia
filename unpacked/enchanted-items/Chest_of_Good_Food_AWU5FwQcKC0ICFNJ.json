@@ -1,0 +1,139 @@
+{
+  "_id": "AWU5FwQcKC0ICFNJ",
+  "name": "Chest of Good Food",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted item is a large chest carved with scenes of feasting. Food made from animal or plant products, when placed in the chest, is preserved while it remains in the chest. The food will not putrefy, rot, or decay in any way. When it is full, the chest contains one man-month worth of food.</p>",
+    "source": "AtD",
+    "page": 98,
+    "indexKey": "chest-of-good-food",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "w4DAiMwS4bsbPmSl",
+          "sizeMultiplier": "large",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Chest of Good Food",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "w4DAiMwS4bsbPmSl",
+          "system": {
+            "description": "<p>This enchanted item is a large chest carved with scenes of feasting. Food made from animal or plant products, when placed in the chest, is preserved while it remains in the chest. The food will not putrefy, rot, or decay in any way. When it is full, the chest contains one man-month worth of food.</p>\n<p>It is expected that characters who eat from the zenodochium’s supplies will restock the chest before leaving.</p><p>(Base 2, +1 Touch, +2 Sun, +2 Group, +1 Herbam Requisite; +4 Constant Effect)</p>",
+            "source": "AtD",
+            "page": 98,
+            "indexKey": "chest-of-good-food",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": true,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "Constant Effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gdo9HEDBeBUKhGy0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "against-the-dark-the-transylvanian-tribunal",
+      "anchor": "chest-of-good-food",
+      "line": 3911
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!AWU5FwQcKC0ICFNJ"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "dM98PNNR09wsjPr0",
+  "name": "Cloak of the Túatha Dé Danann",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>When wrapped around him, the cloak allows Conchobor to pass through faerie regiones as easily as the Túatha Dé Danann themselves do. The effect is triggered by proximity to the boundary, and the wearer can decide whether to step through or not. The effect must penetrate the Magic Resistance of its wearer in order to reveal the way through the boundary. As a result, Conchobor has to suspend his Parma Magica to use this device.</p>",
+    "source": "TtA",
+    "page": 104,
+    "indexKey": "cloak-of-the-tuatha-de-danann",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "kt0gEc2uLcCR9YHL",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Cloak of the Túatha Dé Danann",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "kt0gEc2uLcCR9YHL",
+          "system": {
+            "description": "<p>When wrapped around him, the cloak allows Conchobor to pass through faerie regiones as easily as the Túatha Dé Danann themselves do. The effect is triggered by proximity to the boundary, and the wearer can decide whether to step through or not. The effect must penetrate the Magic Resistance of its wearer in order to reveal the way through the boundary. As a result, Conchobor has to suspend his Parma Magica to use this device.</p><p>(Effect: Base 3, +1 Touch, +4 Vision Target; Modifications: +3 triggered by proximity to the regio boundary, +10 unlimited use, +7 for +14 Penetrations)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "cloak-of-the-tuatha-de-danann",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 14,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by proximity to the regio boundary",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "cloak-of-the-túatha-dé-danann",
+      "line": 8014
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!dM98PNNR09wsjPr0"
+}

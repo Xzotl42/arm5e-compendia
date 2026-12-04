@@ -1,0 +1,209 @@
+{
+  "_id": "92UVItM6xoC6odNV",
+  "name": "Granary Chest",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This is a large oaken chest with brass hardware of simple design. The chest measures two and a half feet wide, a foot and a half deep, and foot and a half tall. The Granary Chest is an invested device opened with eight pawns of vis (opening only the wood, as the highest capacity component). The chest is invested with three powers.</p>\n<h4>Convenient Warehouse</h4>\n<p>MuHe 34<br>\nPen +0, constant effect<br>\nR: Touch, D: Day (constant), T: Room<br>\nAny item consisting entirely of plant material that is placed completely within the chest is shrunken to the size of a grain of wheat until it is removed from the chest. Linen bags filled with grain, vegetables, or fruit are the items most commonly stored within the chest by Lambert’s family. Shrunken materials that are kept within the chest for long periods of time can Warp, often becoming unnaturally shaped. Lambert’s family has found it often difficult to find a particular grain-sized item within the chest. They have taken to only placing items stored in colored linen bags into the chest, assigning certain bag colors to particular contents. This has helped to reduce difficulties, but has not completely eliminated them.</p>\n<p>(Effect: Base 3, +2 Day, +2 Room, +2 excessive size change; Modifications +1 activation twice per day, +3 environmental trigger)</p>",
+    "source": "MoH",
+    "page": 69,
+    "indexKey": "granary-chest",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "MMPbRlhijNKq6a3W",
+          "sizeMultiplier": "large",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Carpentry of Brass",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "MMPbRlhijNKq6a3W",
+          "system": {
+            "description": "<p>This power transforms the wood of the chest into brass matching the fittings on it. It is triggered by rapping on the chest seven times in rapid succession.</p><p>(Effect: Base 4, +2 Sun)</p>",
+            "source": "MoH",
+            "page": 69,
+            "indexKey": "carpentry-of-brass",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": true,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Charm Versus Dampness",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "MMPbRlhijNKq6a3W",
+          "system": {
+            "description": "<p>This power slowly moves any liquids out of the chest over a period of minutes and prevents any liquids from slowly seeping or dripping into the chest (although the power is not strong enough to prevent liquids from being poured into the chest).</p><p>(Effect: Base 1, +2 Sun, +2 Room; Modifications +1 level 2 activations per day, +3 levels environmental trigger)</p>",
+            "source": "MoH",
+            "page": 69,
+            "indexKey": "charm-versus-dampness",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "granary-chest",
+      "review": [
+        "Charm Versus Dampness: Base note's magnitudes (4) ≠ the 5 the level needs",
+        "Convenient Warehouse: not automated, text only (R/D/T or Arts not recognised)"
+      ],
+      "line": 5666
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!92UVItM6xoC6odNV"
+}

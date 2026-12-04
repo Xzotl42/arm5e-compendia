@@ -1,0 +1,139 @@
+{
+  "_id": "vDXE5XEpaHIAGuQd",
+  "name": "The Effigy of the Errant Image",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A small wooden statue of a human, small enough to easily fit into the palm of one hand. Its features are ill-defined and androgynous, and it has its hands held out palm up, as if asking for a gift. The Effigy has been prepared for enchantment with four pawns of vis (a small wooden object) and has no space remaining for further enchantments.</p>",
+    "source": "TME",
+    "page": 95,
+    "indexKey": "the-effigy-of-the-errant-image",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "tuG42gXFienvmHjO",
+          "sizeMultiplier": "small",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Wandering Eidolon",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "tuG42gXFienvmHjO",
+          "system": {
+            "description": "<p>This effect causes the user’s image to disappear from its current location and appear in a location designated by an Arcane Connection placed in the hands of the statue when triggering the effect.</p>\n<p>The wielder can speak at the designated location and hear any responses, and he can also see everything he could if he were actually there. He cannot move his image from the immediate vicinity of the Arcane Connection, although he has some limited movement — he can pace up and down, for example. While his image is dislocated, he is invisible and inaudible at his true location. The displaced image is his image; if he sits then the image sits, if he is wounded then the image appears to bleed.</p>\n<p>Note that the image cannot enter an area protected by an <em>@UUID[Compendium.arm5e-compendia.spells.Item.4w2zrWwtwJGYsdfk]{Aegis of the Hearth}</em> unless the device was made within that covenant or made by a caster who was included in the ritual’s effects. If designed with sufficient Penetration, this effect could potentially overcome this limit.</p><p>(Base 15, +1 Touch, +1 Conc, +1 additional sense, +1 requisite; +5 item maintains concentration)</p>",
+            "source": "TME",
+            "page": 96,
+            "indexKey": "the-wandering-eidolon",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": true,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-the-effigy-of-the-errant-image",
+      "line": 3811
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!vDXE5XEpaHIAGuQd"
+}

@@ -1,0 +1,205 @@
+{
+  "_id": "8nhX3hV7tDNeHFwJ",
+  "name": "The Blade that Slew the Wolf",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This great sparra, a traditional Irish ax, is the weapon that slew Ualgrimm, giving Longmist its Cathach. Its laboratory texts are now lost. The sparra stands five feet tall, and has a long gently curved haft of rowan wood, and a narrow protruding iron head, which is etched with Irish knotwork and Hermetic symbols inlaid with silver. It has seen the ministrations of a skilled Verditius, which has improved its combat statistics.</p>\n<p>Hannewalt of Tytalus created the sparra and his sigil expresses in these effects through an arc of mist that trails the head when it is swung.</p>\n<p>Bran is currently the only man able to wield the sparra to good effect, but he is not routinely armed with it.</p>",
+    "source": "TtA",
+    "page": 124,
+    "indexKey": "the-blade-that-slew-the-wolf",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "6QgOZM5lgsj3juDH",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Death with Each Blow",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "6QgOZM5lgsj3juDH",
+          "system": {
+            "description": "<p>If the effect penetrates a beast’s Magic Resistance, it is instantly struck with a Medium wound in addition to any wound that the ax blow itself causes.</p><p>(Base 10, +1 Touch; +3 6/day, +20 for +40 Penetration)</p>",
+            "source": "TtA",
+            "page": 124,
+            "indexKey": "death-with-each-blow",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 40,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Dull the Stamina of the Wolf",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "6QgOZM5lgsj3juDH",
+          "system": {
+            "description": "<p>Triggered when the linked <em>Death with Each Blow</em> effect penetrates, this effect fatigues the target animal, causing the beast to lose a Fatigue Level.</p><p>(Base 4, +1 Touch; +3 triggered by Death with Each Blow, +3 for 6/day, +20 for +40 Penetration)</p>",
+            "source": "TtA",
+            "page": 124,
+            "indexKey": "dull-the-stamina-of-the-wolf",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 40,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by Death with Each Blow",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "the-blade-that-slew-the-wolf",
+      "line": 9477
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!8nhX3hV7tDNeHFwJ"
+}

@@ -1,0 +1,142 @@
+{
+  "_id": "BcA5RdY0RazOKL1f",
+  "name": "Rings of Basketed Transport",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>There are four rings in the forest used to transport people and supplies. The enchantments actually affect larger-than-life baskets, big enough and strong enough to hold up to thirty people comfortably. When the rings move a basket, they take the people, animals, and whatever else is inside the basket along.</p>\n<p>The first one is right at the base of the covenant and it transports people and things up to one of the balconies. The second is on an adjacent balcony and it is used to transport people and things back down to the ground. This (outside of climbing) is the only way in or out of the covenant.</p>\n<p>The second set of rings is located at two different places, one near the covenant tree (but not right next to it) and the other located outside the large Iron Blackberry bush. Both of these rings are elevated atop a large circular stone pedestal that is conveniently higher then the blackberry bush. The pedestals both have ramps built into them to allow for carts to be pulled upward to the baskets for loading and unloading of supplies, and staircases are installed on the opposite side for foot traffic. One ring is designed to transport people out of the covenant’s private forest, and the other transports people back in. These two rings require two separate mental commands, while the rings at the covenant tree only require that person to think “up” or “down.” The baskets were woven by Gwidion himself using magic.</p>",
+    "source": "MoH",
+    "page": 43,
+    "indexKey": "rings-of-basketed-transport",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 4,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "Wqwe9ccqpvymoTqb",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Move Gigantic Wicker Basket",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "Wqwe9ccqpvymoTqb",
+          "system": {
+            "description": "<p>When the right mental command is made, the enchanted ring of stones moves the gigantic wicker basket carriage 50 paces in some direction. The destination is set when the enchantment is put down.</p><p>(Base 15, +1 Touch, +3 Size, +10 lvls Unlimited uses +3 lvls Linked Trigger)</p>",
+            "source": "MoH",
+            "page": 43,
+            "indexKey": "move-gigantic-wicker-basket",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "circle"
+            },
+            "targetSize": 3,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "Linked Trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "rings-of-basketed-transport",
+      "review": [
+        "Move Gigantic Wicker Basket: Base note's item modifiers (+10) ≠ fields (+13)"
+      ],
+      "line": 3758
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!BcA5RdY0RazOKL1f"
+}

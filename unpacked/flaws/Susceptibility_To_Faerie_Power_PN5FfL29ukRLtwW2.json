@@ -2,7 +2,65 @@
   "name": "Susceptibility To Faerie Power",
   "type": "flaw",
   "img": "systems/arm5e/assets/icons/VF/hermetic.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Faerie susceptibility",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.realms.faeric.susceptible",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "realmSusceptibility"
+          ],
+          "subtype": [
+            "faeric"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "bhCcU0zMRcl255Ln",
+      "origin": null,
+      "_key": "!items.effects!PN5FfL29ukRLtwW2.bhCcU0zMRcl255Ln"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +72,7 @@
   "system": {
     "description": "<p>You are especially susceptible to the fay and their magic. Whenever you enter a Faerie aura, you must make a Stamina roll equal to or greater than its aura rating to avoid becoming disoriented. In addition, your Magic Resistance score, including Parma Magica, against faerie effects is halved. If someone else uses their Parma Magica to protect you, their resistance is not affected and you benefit normally.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 146,
     "type": "hermetic",
     "impact": {
       "value": "minor"

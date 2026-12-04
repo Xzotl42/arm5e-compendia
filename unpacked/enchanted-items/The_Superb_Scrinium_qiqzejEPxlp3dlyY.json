@@ -1,0 +1,403 @@
+{
+  "_id": "qiqzejEPxlp3dlyY",
+  "name": "The Superb Scrinium",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The Superb Scrinium consists of a large writing desk (a scrinium) designed to be put on top of a table. The desk is ornately carved from walnut wood. The lid of the desk can be propped up to make a slanted desk or lectern, but when in operation the lid is kept closed. Inset into the flat surface of the desk are three rectangular slabs of alabaster. In front of the middle slab are four horn inkwells, each one designed to take a different color of ink.</p>",
+    "source": "TME",
+    "page": 101,
+    "indexKey": "the-superb-scrinium",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "zVA0KmtPNoYVN1rW",
+          "sizeMultiplier": "large",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The First Furrow Guides the Second",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "zVA0KmtPNoYVN1rW",
+          "system": {
+            "description": "<p>This enchantment has the same operation as the spell of the same name, described earlier, except with respect to Range and Duration. Each casting is sufficient for an entire text, since the created illusion affects a moving image. It is triggered when an open book is placed on the left-hand marble slab; an additional command word could be included if desired. To use the item correctly, the back cover of the book should be opened (else the book will be copied and bound in reverse).</p><p>(Base 1, +1 Touch, +1 Conc, +2 Group, +1 changes as pages turn, +1 requisite; +5 item maintains concentration; +2 3/day)</p>",
+            "source": "TME",
+            "page": 102,
+            "indexKey": "the-first-furrow-guides-the-second",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": true,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Lector’s Deft Hand",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "zVA0KmtPNoYVN1rW",
+          "system": {
+            "description": "<p>This enchantment turns a page of any book placed on the left-hand marble slab. It can turn pages of paper, papyrus, and other plant-based materials as well as parchment and vellum. It is triggered when a sheet of parchment is placed on the right-hand slab (that is, after the <em>Stack the Decorated Page</em> effect has acted).</p><p>(Base 3, +1 Touch, +1 requisite; +10 unlimited uses per day)</p>",
+            "source": "TME",
+            "page": 102,
+            "indexKey": "the-lectors-deft-hand",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": true,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Copyist’s Puissant Quill",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "zVA0KmtPNoYVN1rW",
+          "system": {
+            "description": "<p>This enchantment has the same operation as the spell of the same name, described earlier, and acts on the topmost sheet of the middle stack of blank pages. It is triggered when a page of the book on the left-hand marble slab is turned (that is, after the <em>Lector’s Deft Hand</em> effect has acted).</p><p>(Base 1, +2 Voice, +2 Group; +10 unlimited uses per day)</p>",
+            "source": "TME",
+            "page": 102,
+            "indexKey": "the-copyists-puissant-quill",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Stack the Decorated Page",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "zVA0KmtPNoYVN1rW",
+          "system": {
+            "description": "<p>This enchantment moves a sheet of parchment, paper, or other animal or plant-derived writing medium from the stack on the middle marble slab and places it on the right-hand slab. Note that the pages produced by the Scrinium are totally dry; there is no wet ink. It is triggered when the topmost sheet on the middle stack has been written on (that is, after the <em>Copyist’s Puissant Quill</em> effect has acted).</p><p>(Base 3, +2 Voice, +1 requisite; +10 unlimited uses per day)</p>",
+            "source": "TME",
+            "page": 102,
+            "indexKey": "stack-the-decorated-page",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": true,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Binding the Mundane Codex",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "zVA0KmtPNoYVN1rW",
+          "system": {
+            "description": "<p>This enchantment binds up to 800 individual sheets into a book. The enchantment fails if any of the materials necessary pieces of a codex are missing. It is triggered by tapping three times the stack of finished sheets to be bound. The operator of the device must have an Intelligence + Finesse of at least 6 to successfully bind the book. If you are using the extended rules for book creation (@ArsBook[covenants.X3FIZG8vbc2jZr70#books p=69 title=\"Covenants\"]{Covenants , page 88}), then readers of a book bound with this enchantment can claim the +1 quality bonus for sound binding.</p><p>(Base 1, +1 Touch, +2 Group, +1 requisite; +2 3/day)</p>",
+            "source": "TME",
+            "page": 103,
+            "indexKey": "binding-the-mundane-codex",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": true,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-the-superb-scrinium",
+      "line": 3990
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!qiqzejEPxlp3dlyY"
+}

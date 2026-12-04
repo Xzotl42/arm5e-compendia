@@ -1,0 +1,337 @@
+{
+  "_id": "jvoXZOYjBiMXqJM1",
+  "name": "Stone Harvester",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This invested item is a beetle-shaped machine that crawls along the rim of the volcanic crater. It collects and sorts the volcanic debris for valuable and exotic materials, which can be used to reduce the Upkeep of Hermetic Laboratories (see @ArsBook[covenants.4WcpmgBLtVKzQCpS#laboratories p=5 title=\"Covenants\"]{Covenants , page 110}). Each <em>Stone Harvester</em> can provide the Free Outfittings Virtue <em>Volcanic Minerals</em> (see Insert) for up to 5 Hermetic Laboratories. Note that the laboratories do not have to be located in the volcano — the minerals can be transported to a remote laboratory.</p>\n<p>The <em>Stone Harvester</em> is a huge stone device. It requires 20 pawns to open for enchantment (taking one season and a Magic Theory Score of 10). The effects later require 13 pawns of vis to invest into the <em>Stone Harvester</em>.</p>\n<p>As the <em>Stone Harvester</em> is made of stone and only traverses the volcanic crater rim, it does not need any particular protection from either heat or fumes. A version of the <em>Stone Harvester</em> that actually enters the lava would obviously require some protection.</p>",
+    "source": "HP",
+    "page": 19,
+    "indexKey": "stone-harvester",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "ExzzGDReXa9wmwvn",
+          "sizeMultiplier": "huge",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Harvest Stone",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "ExzzGDReXa9wmwvn",
+          "system": {
+            "description": "<p>The <em>Stone Harvester</em> uses this effect to collect stone/mineral/metal material of a particular sort that it encounters — the stone is identifying material using the <em>Stone Wealth</em> effect. The collected stone is placed in a large stone basket on the back of the <em>Stone Harvester</em> which must be periodically emptied by a grog (precisely how frequently depends on the rarity of the collected stone). If the grog fails to empty the basket, the <em>Stone Harvester</em> will continue to harvest, but excess stone will fall out of the basket.</p><p>(Base 3, +3 Sight, +1 Diameter, +1 Part, +2 effect metal; +10 unlimited uses, +3 linked trigger (<em>Stone Wealth</em>))</p>",
+            "source": "HP",
+            "page": 19,
+            "indexKey": "harvest-stone",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "sight"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger (Stone Wealth)",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Stone Wealth",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "ExzzGDReXa9wmwvn",
+          "system": {
+            "description": "<p>This effect grants the <em>Stone Harvester</em> the sense to smell whether a particular sort of stone, metal, or mineral is nearby (within about 5 paces). The <em>Stone Harvester</em> contains a small compartment and it targets materials that match the material in the compartment. If there is no material in the compartment the <em>Stone Harvester</em> continues to move about the crater rim, but will obviously not find any matching material. The <em>Stone Harvester</em> only identifies Terram based objects, but of course additional effects could be invented to allow the <em>Stone Harvester</em> to identify and manipulate Animal, Aquam, Corpus, or Herbam objects.</p>\n<p>This sense allows the harvester to smell things buried to a depth of about 1 pace.</p><p>(Base 2, +2 Sun, +2 Smell, +1 smell through intervening material; +4 constant effect)</p>",
+            "source": "HP",
+            "page": 20,
+            "indexKey": "stone-wealth",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "smell"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "constant effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Stone Crawler Effect",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "ExzzGDReXa9wmwvn",
+          "system": {
+            "description": "<p>This effect manipulates the legs of the <em>Stone Harvester,</em> enabling it to move around the crater rim. The <em>Stone Harvester</em> moves constantly, at the pace of a walking man, in a clockwise direction around the crater rim.</p><p>(Base 3, +2 Sun, +1 affect stone; +4 constant effect)</p>",
+            "source": "HP",
+            "page": 21,
+            "indexKey": "stone-crawler-effect",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "constant effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Stone Hammer Effect",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "ExzzGDReXa9wmwvn",
+          "system": {
+            "description": "<p>This effect is activated when the <em>Stone Harvester</em> detects that its target material is beneath the surface of the earth. The <em>Stone Hammer</em> effect loosens up to one cubic pace of intervening stone or dirt. This allows the target material to be lifted out of the ground.</p><p>(Base 3, +3 Sight, +1 Part, +1 affect stone; +10 unlimited uses, +3 linked trigger (<em>Stone Wealth</em>))</p>",
+            "source": "HP",
+            "page": 22,
+            "indexKey": "stone-hammer-effect",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "sight"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger (Stone Wealth)",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "stone-harvester",
+      "line": 810
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!jvoXZOYjBiMXqJM1"
+}

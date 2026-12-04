@@ -1,0 +1,209 @@
+{
+  "_id": "zysJhmua9jPWK0Iv",
+  "name": "Distaff of Petalichus",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Petalichus took a greatstaff in the shape of a distaff as his talisman, to represent his heritage. But the staff is full of mathematical resonances, from being carved and shaped with four sides rather than rounded smooth, to the complex ratios between the positioning of symbols and inscriptions up its shaft. These symbols are picked out in white against the deep black polish of the staff.</p>",
+    "source": "MoH",
+    "page": 105,
+    "indexKey": "distaff-of-petalichus",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "nhjhdPqZIIzJd7p4",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Invisible Eye Revealed (Variant)",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "nhjhdPqZIIzJd7p4",
+          "system": {
+            "description": "<p>This effect operates as per the spell of the same name (@ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 157} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}) with the exception that it has a constant effect, detecting scrying spells of up to level 30 (the base level of this effect is 15). Note that all scrying attempts are detected, whether they breach Petalichus’ Parma Magica or not.</p>\n<p>As Petalichus enchanted this effect into his talisman, he feels the effect of the spell each time he takes up or carries his staff.</p><p>(base 15, +2 Sun; +4 constant effect)</p>",
+            "source": "MoH",
+            "page": 105,
+            "indexKey": "the-invisible-eye-revealed-variant",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "touch"
+            },
+            "targetSize": 0,
+            "complexity": -1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "constant effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Gaze of Others",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "nhjhdPqZIIzJd7p4",
+          "system": {
+            "description": "<p>Triggered by <em>@UUID[Compendium.arm5e-compendia.spells.Item.MY6SOaYx8Um3gRu6]{The Invisible Eye Revealed}</em> also installed in the talisman.</p>\n<p>When <em>The Invisible Eye Revealed</em> effect detects a scrying attempt, several of the white inscriptions on the staff glow with a soft light. The effect is subtle and barely noticeable in daylight, but Petalichus is a suspicious man and always keeps a watchful eye on his talisman when he doesn’t have it in his hand.</p><p>(base 2, +1 Concentration; +6 levels 50/day, +5 item maintains concentration, +3 triggered effect)</p>",
+            "source": "MoH",
+            "page": 105,
+            "indexKey": "the-gaze-of-others",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "6",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "triggered effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-distaff-of-petalichus",
+      "review": [
+        "The Gaze of Others: Base note's magnitudes (0) ≠ the 1 the level needs",
+        "The Gaze of Others: Base note's item modifiers (+15) ≠ fields (+14)"
+      ],
+      "line": 8468
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!zysJhmua9jPWK0Iv"
+}

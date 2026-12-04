@@ -1,0 +1,143 @@
+{
+  "_id": "bLFYI4s1xgzrHy9E",
+  "name": "The Greave of Reveille",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This iron leg armor is instilled with the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.S1TPGjIdFSL6Qc0F]{Animate the Slumbering Corpse}</em>, which will animate the non-magical corpse wearing it. The command, “Stand at attention,” is issued as soon as the magic activates.</p>",
+    "source": "HP",
+    "page": 100,
+    "indexKey": "the-greave-of-reveille",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "2eMaQTIGNvWrkQUU",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Greave of Reveille",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "2eMaQTIGNvWrkQUU",
+          "system": {
+            "description": "<p>This iron leg armor is instilled with the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.S1TPGjIdFSL6Qc0F]{Animate the Slumbering Corpse}</em>, which will animate the non-magical corpse wearing it. The command, “Stand at attention,” is issued as soon as the magic activates.</p><p>(Base 10, +1 Touch, +2 Sun, +1 Mentem requisite; +1 frequency, +3 environmental trigger)</p>",
+            "source": "HP",
+            "page": 100,
+            "indexKey": "the-greave-of-reveille",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": true,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-greave-of-reveille",
+      "review": [
+        "The Greave of Reveille: Base note's magnitudes (5) ≠ the 4 the level needs",
+        "The Greave of Reveille: Base note's item modifiers (+3) ≠ fields (+4)"
+      ],
+      "line": 4507
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!bLFYI4s1xgzrHy9E"
+}

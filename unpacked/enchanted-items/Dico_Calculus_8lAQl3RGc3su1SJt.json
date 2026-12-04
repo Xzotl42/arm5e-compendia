@@ -1,0 +1,142 @@
+{
+  "_id": "8lAQl3RGc3su1SJt",
+  "name": "Dico Calculus",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This small stone was created for a blind Criamon who needed an aid in reading. When drawn over a page, the stone “sees” the words on the page and transmits the images into the user’s mind.</p>\n<h4>Impart the Words</h4>\n<p>CrMe 26<br>\nR: Touch, D: Conc, T: Ind<br>\nPen +0, Unlimited/Day<br>\nTransmits the images sensed by the object to the user’s mind.</p>\n<p>(Base 3, +1 Touch, +1 Conc, +5 item maintains concentration, +10 unlimited uses, +3 linked trigger)</p>",
+    "source": "MoH",
+    "page": 31,
+    "indexKey": "dico-calculus",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "wj9OlJRZRspNoYEL",
+          "sizeMultiplier": "small",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Read the Words",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "wj9OlJRZRspNoYEL",
+          "system": {
+            "description": "<p>When activated, the object senses the iconic species of whatever it’s touching.</p><p>(Base 1, +1 Touch, +1 Conc, +5 item maintains concentration, +10 unlimited uses)</p>",
+            "source": "MoH",
+            "page": 32,
+            "indexKey": "read-the-words",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "dico-calculus",
+      "review": [
+        "Impart the Words: not automated, text only (spell part 8 (level 26 − item 18) unreachable from base 3)"
+      ],
+      "line": 2555
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!8lAQl3RGc3su1SJt"
+}

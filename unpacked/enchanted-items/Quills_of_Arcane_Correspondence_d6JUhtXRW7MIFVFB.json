@@ -1,0 +1,139 @@
+{
+  "_id": "d6JUhtXRW7MIFVFB",
+  "name": "Quills of Arcane Correspondence",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Two perfectly matched goose quills from the left wing; each is a snowy white feather. The quills are equipped with silver nibs for greater endurance, as a quill otherwise has a limited lifespan. Each quill is a Lesser Enchantment, each using two pawns of vis.</p>",
+    "source": "TME",
+    "page": 93,
+    "indexKey": "quills-of-arcane-correspondence",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 2,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "am4RfZzyHvJTYCKz",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Twinning the Quill",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "am4RfZzyHvJTYCKz",
+          "system": {
+            "description": "<p>When the effect is triggered, any movements of the enchanted quill are exactly mirrored by the other, which is usually left atop a sheet of parchment with an open inkwell in a precisely defined position. Errors must be crossed out rather than scraped from the parchment in the usual fashion. A concentration roll is required every few sentences. Arrangements are usually made to change the parchment and refill the inkwell.</p><p>(Base 1, +4 Arc, +1 Conc, +1 precise control; +4 12/day)</p>",
+            "source": "TME",
+            "page": 94,
+            "indexKey": "twinning-the-quill",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-quills-of-arcane-correspondence",
+      "line": 3699
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!d6JUhtXRW7MIFVFB"
+}

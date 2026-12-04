@@ -1,0 +1,205 @@
+{
+  "_id": "EqsSAzO30YvGUcj2",
+  "name": "Tapestry of Confident Possession",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The Tapestry of Confident Possession is a sentinel item. It is a large tapestry bedecked with small silver ornaments that covers approximately one third of the laboratory’s circular walls. The tapestry is hung in such a manner that anyone passing through the door into the room, or accessing many of the cabinets and books in the room will have to move it in order to do so. This item has been enchanted as an invested device, and opened with 16 pawns of vis. It has two effects invested in it: <em>Assurance of Ownership</em> and <em>Herald of Imperative</em>. These two effects fill 10 of the Tapestry’s 16 pawns of capacity.</p>",
+    "source": "LH",
+    "page": 116,
+    "indexKey": "tapestry-of-confident-possession",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "mmjv6TAYqIlIFIzr",
+          "sizeMultiplier": "large",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Herald of Imperative",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "mmjv6TAYqIlIFIzr",
+          "system": {
+            "description": "<p>This effect simulates a single specific triggering action on all objects in the target room. Because this effect is designed to be triggered by a thoughtless enchanted device rather than a person, the specific triggering action must be selected at the time of enchantment. All of the justiciar-enchanted devices in Coeris use the same triggering action (described later).</p><p>(Effect: Base 5, +1 Touch, +2 Room; Modifications +6 levels 50 uses per day, +3 levels linked trigger)</p>",
+            "source": "LH",
+            "page": 106,
+            "indexKey": "herald-of-imperative",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "6",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Assurance of Ownership",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "mmjv6TAYqIlIFIzr",
+          "system": {
+            "description": "<p><em>Assurance of Ownership</em> is triggered whenever the tapestry is moved. The effect determines if there are any minds in the room that do not contain the belief that the laboratory belongs to them. If there are any such minds, the <em>Herald of Imperative</em> enchantment is triggered. This item was specifically enchanted so as not to warp Hermanus.</p><p>(Effect: Base 15, +1 Touch, +2 Room; Modifications, +10 levels unlimited uses per day, +25 levels Penetration 50)</p>",
+            "source": "LH",
+            "page": 116,
+            "indexKey": "assurance-of-ownership",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 50,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "iQKEIha30wHYO00R",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "legends-of-hermes",
+      "anchor": "tapestry-of-confident-possession",
+      "line": 4765
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!EqsSAzO30YvGUcj2"
+}
