@@ -1,8 +1,10 @@
 import { customizeConfig, customizeOnInit } from "./customize.js";
 import { CompendiaUtils } from "../../arm5e-compendia/scripts/compendia.js";
 import { indexAspects } from "./parse.js";
+import { ArsBook } from "./ArsBook.js";
 Hooks.once("init", async function () {
-  game["arm5eCompendia"] = { CompendiaUtils };
+  game["arm5eCompendia"] = { CompendiaUtils, ArsBook };
+  ArsBook.register();
 
   await customizeOnInit();
 });
