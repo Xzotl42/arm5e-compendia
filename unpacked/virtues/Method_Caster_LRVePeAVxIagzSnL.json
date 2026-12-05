@@ -2,7 +2,65 @@
   "name": "Method Caster",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/hermetic.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "+3 Formulaic/Ritual casting",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "formulaicMagic",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "formulaicMagic"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "sOcdeSNm6PVsSgh9",
+      "origin": null,
+      "_key": "!items.effects!LRVePeAVxIagzSnL.sOcdeSNm6PVsSgh9"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +72,7 @@
   "system": {
     "description": "<p>You are excellent at formulaic spells, as you have perfected a consistent and precise method for casting them. You gain a +3 bonus to the Casting Total of any Formulaic or Ritual spell you cast. However, if you vary at all from your precise method (by altering your gestures or voicing), you do not get this bonus.</p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 98,
     "type": "hermetic",
     "impact": {
       "value": "minor"

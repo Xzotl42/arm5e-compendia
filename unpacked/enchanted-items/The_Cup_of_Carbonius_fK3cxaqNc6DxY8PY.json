@@ -1,0 +1,143 @@
+{
+  "_id": "fK3cxaqNc6DxY8PY",
+  "name": "The Cup of Carbonius",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>The Cup of Carbonius is a gold chalice that creates a mystical link from the activator to the target, using the Hermetic spell Opening the Intangible Tunnel. The owner places an Arcane Connection inside the cup and triggers it with a command word, at which point the cup activates the spell. The created link stays open as long as the owner desires, with the cup itself maintaining the concentration needed to keep the link active.</p>",
+    "source": "ToP",
+    "page": 13,
+    "indexKey": "the-cup-of-carbonius",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "Odbmg3k0exYUjlaS",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base10",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Cup of Carbonius",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "Odbmg3k0exYUjlaS",
+          "system": {
+            "description": "<p>The Cup of Carbonius is a gold chalice that creates a mystical link from the activator to the target, using the Hermetic spell Opening the Intangible Tunnel. The owner places an Arcane Connection inside the cup and triggers it with a command word, at which point the cup activates the spell. The created link stays open as long as the owner desires, with the cup itself maintaining the concentration needed to keep the link active.</p>\n<p>The owner, or anyone else who can peer into the cup and see the Arcane Connection, can cast spells through the link. Only spells of level 30 or lower can be cast through the cup at the target. The cup’s power must Penetrate the target’s Magic Resistance to establish the link, and every successive spell must also Penetrate. The cup’s Penetration was determined in its creation; any spell cast through the cup’s mystical link must determine its Penetration in the usual way. Remember that the Arcane Connection used also adds a modifier to a spell’s Penetration multiplier (@ArsBook[arm5-core.k5HqkinLbFE4I1aa#arcane-connections p=84 alt=arm5-de.vfmal2zuZelT3yvb title=\"Ars Magica Fifth Edition\"]{ArM5 , page 84} / @ArsBook[arm5-de.vfmal2zuZelT3yvb p=219 alt=arm5-core.k5HqkinLbFE4I1aa#arcane-connections title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 219}). Only Hermetic spells can be cast through the mystical link, and just as with the spell Opening the Intangible Tunnel, spells can be cast back through the cup, from the target to the bearer.</p>\n<p>This is a powerful effect and causes Warping to the target. Because this effect is so strong, of much greater magnitude than any spell that can be cast through it, Carbonius’ sigil is the strongest lingering identifier.</p><p>(Effect: Base 25, +4 Arc, +1 Conc; +2 frequency, +5 maintain concentration, +26 Penetration)</p>",
+            "source": "ToP",
+            "page": 13,
+            "indexKey": "the-cup-of-carbonius",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 25,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 52,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "MXquxbHfF9WEVAOM",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "tales-of-power",
+      "anchor": "the-cup-of-carbonius",
+      "review": [
+        "The Cup of Carbonius: Base note's magnitudes (7) ≠ the 5 the level needs",
+        "The Cup of Carbonius: Base note's item modifiers (+31) ≠ fields (+33)"
+      ],
+      "line": 465
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!fK3cxaqNc6DxY8PY"
+}

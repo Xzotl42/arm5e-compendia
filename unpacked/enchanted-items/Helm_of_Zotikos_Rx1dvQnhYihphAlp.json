@@ -1,0 +1,209 @@
+{
+  "_id": "Rx1dvQnhYihphAlp",
+  "name": "Helm of Zotikos",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This bronze helm is an invested item made by the magus Nicodemus for his goblin servant Zotikos (Philip’s grandfather), and inherited by Philip. It was opened for enchantment with 15 pawns of vis (4 slots used), and has two effects:</p>",
+    "source": "TtA",
+    "page": 81,
+    "indexKey": "helm-of-zotikos",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "xZzQVTMfE5OO4PnO",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Death Speaker",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "xZzQVTMfE5OO4PnO",
+          "system": {
+            "description": "<p>By looking into the eyes of a corpse the wearer can speak to the deceased’s spirit (similar to Whispers Through the Black Gate; @ArsBook[arm5-core.Xj5nuvtgrBnZ8288#the-shadow-of-life-renewed p=130 alt=arm5-de.yh9N0iS0wBb4Y907#the-shadow-of-life-renewed title=\"Ars Magica Fifth Edition\"]{ArM5 , page 130} / @ArsBook[arm5-de.yh9N0iS0wBb4Y907#intellego-corpus-guidelines p=333 alt=arm5-core.Xj5nuvtgrBnZ8288#intellego-corpus-guidelines title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 333}).</p><p>(Base 5, +1 Eye, +1 Concentration, free requisite; + 5 24 uses)</p>",
+            "source": "TtA",
+            "page": 81,
+            "indexKey": "death-speaker",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": true,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "eye"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Shriek of the Impending Shafts",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "xZzQVTMfE5OO4PnO",
+          "system": {
+            "description": "<p>As the Hermetic spell (@ArsBook[arm5-core.n3RocWdIx2scwZWd#hermetic p=36 alt=arm5-de.eHlmugQIbx8AEGXs#hermetic title=\"Ars Magica Fifth Edition\"]{ArM5 , page 136} / @ArsBook[arm5-de.eHlmugQIbx8AEGXs#hermetic p=64 alt=arm5-core.n3RocWdIx2scwZWd#hermetic title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 64}).</p><p>(Base 2, +1 Touch, +1 Diameter, +3 Hearing; +5 24 uses)</p>",
+            "source": "TtA",
+            "page": 81,
+            "indexKey": "shriek-of-the-impending-shafts",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "hearing"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "helm-of-zotikos",
+      "review": [
+        "Death Speaker: Base note's magnitudes (1) ≠ the 2 the level needs",
+        "Death Speaker: Base note's item modifiers (+6) ≠ fields (+5)"
+      ],
+      "line": 6220
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Rx1dvQnhYihphAlp"
+}

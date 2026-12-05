@@ -2,7 +2,65 @@
   "name": "Natural Leader",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/generalVirtue.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "+3 social rolls when taking the lead",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "hz8Y4dCa2D2Fp389",
+      "origin": null,
+      "_key": "!items.effects!zwJA4dHpmECo3pdz.hz8Y4dCa2D2Fp389"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +72,7 @@
   "system": {
     "description": "<p>The character is a dominant person with a demeanor that encourages others to do what he says. His self-assured manner gives him a +3 bonus to rolls in social situations in which he takes the lead; people are more likely to follow his orders or do as he suggests. If he is Gifted, this bonus can temporarily help to overcome the social penalty of The Gift, due to the strength of his domineering personality.</p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 99,
     "type": "general",
     "impact": {
       "value": "minor"

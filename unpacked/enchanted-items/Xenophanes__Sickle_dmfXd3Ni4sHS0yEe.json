@@ -1,0 +1,271 @@
+{
+  "_id": "dmfXd3Ni4sHS0yEe",
+  "name": "Xenophanes’ Sickle",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Xenophanes’ talisman is in the form of a small bronze sickle.</p>",
+    "source": "TtA",
+    "page": 45,
+    "indexKey": "xenophanes-sickle",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "WOupThiIeklQx9nP",
+          "sizeMultiplier": "small",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Well Without Light",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "WOupThiIeklQx9nP",
+          "system": {
+            "description": "<p>As per the spell of the same name in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 142} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}.</p><p>(Base 3, Touch +1, Sun +2, Structure +3)</p>",
+            "source": "TtA",
+            "page": 45,
+            "indexKey": "well-without-light",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "struct"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Break the Hard Soil",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "WOupThiIeklQx9nP",
+          "system": {
+            "description": "<p>Breaks the soil in a circle 15 paces across, making it ready for sowing or digging.</p><p>(Base 2, +1 Touch, +1 Part, +3 levels for 6 times a day)</p>",
+            "source": "TtA",
+            "page": 45,
+            "indexKey": "break-the-hard-soil",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Beckoning in the Unwelcome Twilight",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "WOupThiIeklQx9nP",
+          "system": {
+            "description": "<p>Immediately grants two Warping Points to the person touched by the sickle, requiring a roll for Twilight in Hermetic magi.</p><p>(Base 10, +1 Touch, +10 levels Penetration)</p>",
+            "source": "TtA",
+            "page": 45,
+            "indexKey": "beckoning-in-the-unwelcome-twilight",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 20,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "xenophanes-sickle",
+      "line": 3311
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!dmfXd3Ni4sHS0yEe"
+}

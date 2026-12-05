@@ -1,0 +1,205 @@
+{
+  "_id": "gC3q5wtKsYpzdI1S",
+  "name": "Circlet of the Governor",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Amadeus of Bonisagus made this enchanted gold circlet for his much-appreciated amica Briana to help her in her daily business of monitoring and running the covenant from the Seat of the Governor. It was prepared with 20 pawns of vis, and filled with 4 pawns worth of effects. It is fitted with a fixed Arcane Connection to the fireplace in the council chamber, but can work with any other connection to a suitable medium. Its cost is 22 Build Points.</p>",
+    "source": "TtA",
+    "page": 152,
+    "indexKey": "circlet-of-the-governor",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "RC7KY3EjbGK6LZhB",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base10",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Summoning the Distant Image",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "RC7KY3EjbGK6LZhB",
+          "system": {
+            "description": "<p>As the spell of the same name found in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 145} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}. It is activated by touching the circlet with both hands while crossing the arms. Amadeus noted that the use of this effect without the following one could constitute scrying if a magus is present.</p><p>(Effect: Base 2, +4 Arc, +1 Conc, +2 Room; Modifications +5 uses/day)</p>",
+            "source": "TtA",
+            "page": 152,
+            "indexKey": "summoning-the-distant-image",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Phantasm of the Talking Head",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "RC7KY3EjbGK6LZhB",
+          "system": {
+            "description": "<p>As the spell of the same name found in @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 145} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}. It is activated by touching the circlet with one hand at the forehead and one at the back.</p><p>(Effect: Base 2, +4 Arc, +1 Diam, +1 intelligible speech; Modifications +5 uses/day)</p>",
+            "source": "TtA",
+            "page": 152,
+            "indexKey": "phantasm-of-the-talking-head",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "circlet-of-the-governor",
+      "line": 11314
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!gC3q5wtKsYpzdI1S"
+}

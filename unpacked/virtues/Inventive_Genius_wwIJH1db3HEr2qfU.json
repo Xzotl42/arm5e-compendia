@@ -2,7 +2,83 @@
   "name": "Inventive Genius",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/hermetic.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "+3 Lab Total without a Lab Text",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.labActivities.inventSpell",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.bonuses.labActivities.enchanting",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.bonuses.labActivities.longevityRitual",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "labActivity",
+            "labActivity",
+            "labActivity"
+          ],
+          "subtype": [
+            "inventSpell",
+            "enchanting",
+            "longevityRitual"
+          ],
+          "option": [
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "mCe4dMD8RytESf8f",
+      "origin": null,
+      "_key": "!items.effects!wwIJH1db3HEr2qfU.mCe4dMD8RytESf8f"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +90,7 @@
   "system": {
     "description": "<p>Invention comes naturally to you. </p><p>You get +3 to your Lab Total if you are not using a Laboratory Text or being taught. If you experiment, you get +6.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 87,
     "type": "hermetic",
     "impact": {
       "value": "minor"

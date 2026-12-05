@@ -2,7 +2,65 @@
   "name": "Induction",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "XP bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.supernatural_induction.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusSupernaturalAbility"
+          ],
+          "subtype": [
+            "supernatural"
+          ],
+          "option": [
+            "induction"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "fkShAD7GmO12f7pN",
+      "origin": null,
+      "_key": "!items.effects!IAiiKAh3uP1GqUaD.fkShAD7GmO12f7pN"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -12,9 +70,9 @@
     }
   },
   "system": {
-    "description": "<p>The character has the supernatural power to make people experience things that are not there. She gains the Supernatural Ability Induction (page @@) with a score of 1.</p><p>&nbsp;</p>",
+    "description": "<p>The character has the supernatural power to make people experience things that are not there. She gains the Supernatural Ability Induction (@ArsBook[arm5-de.zQiHYSCpcqEtnc89#induction-1 p=166 title=\"Ars Magica Definitive Edition\"]{page 166}) with a score of 1.</p><p>&nbsp;</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 86,
     "type": "supernatural",
     "impact": {
       "value": "major"

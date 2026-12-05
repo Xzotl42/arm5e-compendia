@@ -1,0 +1,103 @@
+{
+  "_id": "6OTf2K7BX9CkU8xv",
+  "name": "Geomancy",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>The character is skilled in the semi-literate divinatory art of geomancy and can discover the answer to questions by scratching marks in the earth and interpreting the patterns through calculation. Choosing this Virtue confers the Supernatural Ability Geomancy 1 (see above).</p>",
+    "source": "custom",
+    "page": 111,
+    "type": "supernatural",
+    "impact": {
+      "value": "major"
+    },
+    "indexKey": "geomancy",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "XP bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.supernatural_Geomancy.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusSupernaturalAbility"
+          ],
+          "subtype": [
+            "supernatural"
+          ],
+          "option": [
+            "Geomancy"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "ocEoZVl1YEEi5ikC",
+      "origin": null,
+      "_key": "!items.effects!6OTf2K7BX9CkU8xv.ocEoZVl1YEEi5ikC"
+    }
+  ],
+  "folder": "BU05U6ek0JmaDqXc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "between-sand-and-sea-mythic-africa",
+      "anchor": "geomancy"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!6OTf2K7BX9CkU8xv"
+}

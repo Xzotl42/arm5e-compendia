@@ -1,0 +1,139 @@
+{
+  "_id": "Pyjf1dbtylIUfv56",
+  "name": "Gardens and Orchards",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A number of large halls within the tower serve as gardens, fields, and orchards. This effect, enchanted using the Traveling Laboratory described earlier, ensures that the plants grow well throughout the year. The plants still need soil, sunlight, and rain, and this spell has little effect if the plants do not have at least these essentials. But gargoyles can collect rain as it falls and route it to these indoor gardens, and simple magic or large open arcades can provide all the sunlight that the growing plants need.</p>",
+    "source": "HP",
+    "page": 46,
+    "indexKey": "gardens-and-orchards",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "0aMOpcS2lIE2Hlk7",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Gardens and Orchards",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "0aMOpcS2lIE2Hlk7",
+          "system": {
+            "description": "<p>A number of large halls within the tower serve as gardens, fields, and orchards. This effect, enchanted using the Traveling Laboratory described earlier, ensures that the plants grow well throughout the year. The plants still need soil, sunlight, and rain, and this spell has little effect if the plants do not have at least these essentials. But gargoyles can collect rain as it falls and route it to these indoor gardens, and simple magic or large open arcades can provide all the sunlight that the growing plants need.</p>\n<p>As the gardens and orchards are subject to constant magical effects, warping will accumulate at the rate of one Warping Point per year. This means that trees and other plants that remain within the orchards will eventually show signs of warping. This may manifest either as flawed crops, reduced yield, or even a slowly-growing sentience.</p><p>(Base 1, +1 Touch, +2 Sun, +2 Room, +1 size; +1 for 2/day, +3 triggered at sunrise/set)</p>",
+            "source": "HP",
+            "page": 46,
+            "indexKey": "gardens-and-orchards",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 1,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "gardens-and-orchards",
+      "line": 2007
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Pyjf1dbtylIUfv56"
+}

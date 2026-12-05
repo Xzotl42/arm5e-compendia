@@ -1,0 +1,145 @@
+{
+  "_id": "VYX0h4iJtdrD5lp8",
+  "name": "Talisman",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>a silver anklet-ring decorated with a checkered pattern of watery crystal and amber. Attunements: +5 water-related effects, +3 Corpus</p>\n<h4>Perceive the Change</h4>\n<p>InCo 15<br>\nR: Touch, D: Sun, T: Ind<br>\n(Base 4, +1 Touch, +2 Sun): Detects whether Falke has changed form, and if she has, triggers the next effect. With 2 uses per day (+1 level) and an environmental trigger (+3 levels), this is a constant effect. Falke can choose not to resist this effect, and she always does. <em>Final level: 19</em></p>\n<h4>Perceive Motives</h4>\n<p>InMe 10<br>\nR: Eye, D: Mom, T: Ind<br>\n(Base 5, +1 Eye): As <em>@UUID[Compendium.arm5e-compendia.spells.Item.x7csqruQUQQaWwpE]{Sight of the Transparent Motive}</em>, this effect has a Penetration of 0 to ensure it does not work on Hermetic Magi, and 3 uses per day (+2 levels). <em>Final level 12</em></p>\n<p>Appearance: Falke is a small, lithe woman with an incredible natural presence. While she is not physically attractive, she has a palpable aura of self-control about her. She appears to be in her mid-forties, although her hair, always pale, is a uniform silky gray. She dresses simply; like many Bjornaer she puts little stock in clothing. She never wears footwear, which clearly displays her talisman, worn around her ankle. Her heart beast is a silver-gray falcon with white-banded wings.</p>\n<p>Falke is the current Prima of House Bjornaer. She had the leadership of House Bjornaer thrust upon her; she had never considered a political career before the fateful Grand Tribunal that raised her profile in the House. While not firmly declared as a Harmonist, Falke has sympathies for that position. She currently strives for a strategy of isolation and patience, and she is trying to regain the trust of the Quaesitores and others in the Order. Until taking the Seat of the Wolf, she had been immersed in her magic; since then she has struggled to acquire the qualities of leadership, and to achieve master status, as befits the Prima of House Bjornaer. Having succeeded in the latter, she has wasted no time in beginning the training of her first apprentice.</p>\n<p>As a powerful and influential person in the Tribunal, Falke is not suitable as a player character in most sagas.</p>",
+    "source": "GotF",
+    "page": 96,
+    "indexKey": "talisman",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "vBRY6GdRtINDmITW",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Change Size",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "vBRY6GdRtINDmITW",
+          "system": {
+            "description": "<p>(Base 4, +2 Sun): Triggered by the previous effect, her talisman becomes a leg-band. With 2 uses per day (+1 level) and an environmental trigger (+3 levels), this is a constant effect once triggered. It also has a linked trigger, to the preceding effect (+3 levels). <em>Final level: 17</em></p>",
+            "source": "GotF",
+            "page": 96,
+            "indexKey": "change-size",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": -3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "Sun",
+            "restrictedUse": "",
+            "linkedTrigger": "this is a constant effect once triggered. It also has a linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "fqXBAtyAYkjctWfh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "guardians-of-the-forests-the-rhine-tribunal",
+      "anchor": "in-christs-footsteps",
+      "review": [
+        "Change Size: Base note's magnitudes (0) ≠ the -1 the level needs",
+        "Change Size: Base note's item modifiers (+2) ≠ fields (+7)",
+        "Perceive the Change: not automated, text only (spell part 11 (level 15 − item 4) unreachable from base 4)",
+        "Perceive Motives: not automated, text only (spell part 8 (level 10 − item 2) unreachable from base 5)"
+      ],
+      "line": 3797
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!VYX0h4iJtdrD5lp8"
+}

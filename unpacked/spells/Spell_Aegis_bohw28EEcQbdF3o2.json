@@ -1,0 +1,89 @@
+{
+  "_id": "bohw28EEcQbdF3o2",
+  "name": "Spell Aegis",
+  "type": "spell",
+  "img": "systems/arm5e/assets/magic/vi.png",
+  "system": {
+    "technique": {
+      "value": "cr"
+    },
+    "form": {
+      "value": "vi"
+    },
+    "baseLevel": 35,
+    "range": {
+      "value": "sight"
+    },
+    "duration": {
+      "value": "special"
+    },
+    "target": {
+      "value": "special"
+    },
+    "complexity": 0,
+    "ritual": true,
+    "technique-req": {
+      "cr": false,
+      "in": false,
+      "mu": false,
+      "pe": false,
+      "re": false
+    },
+    "form-req": {
+      "an": false,
+      "aq": false,
+      "au": false,
+      "co": false,
+      "he": false,
+      "ig": false,
+      "im": false,
+      "me": false,
+      "te": false,
+      "vi": false
+    },
+    "description": "<p>This powerful ritual was once used by a few groups of magi of the ancient world (notably some sects of Rome’s Cult of Mercury), but it has been lost for several centuries. The ritual actually creates magical energy which can be used to bolster the innate energies of another spell, so that the spell becomes more difficult to resist or cancel (the magus chooses which at the time of casting) with spells such as <em>@UUID[Compendium.arm5e-compendia.spells.Item.RBohoURyA5JV9zac]{Wind of Mundane Silence}</em>. Originally, the spell was designed only to strengthen a spell and protect it form cancellation (thus the spell’s name), but soon after the formation of the Order of Hermes and the advent of Parma Magica, magi within the Cult of Mercury developed the means to aid spell penetration.</p>\n<p>This ritual and the ritual of <em>@UUID[Compendium.arm5e-compendia.spells.Item.bq1Eol239p9yai6N]{Watching Ward}</em> may be coordinated into one ceremony so that <em>Spell Aegis</em> will be activated when the magus casts a certain spell. For example, a magus wishes his level 30 MuMe <em>@UUID[Compendium.arm5e-compendia.spells.Item.plWkdBB2IXjeVSBP]{Mind of the Beast}</em> to be very effective, so he uses raw vis to extend its duration and because he earlier performed <em>Watching Ward</em> and <em>Spell Aegis</em> to activate when he cast the MuMe spell. A <em>Spell Aegis</em> joins its power with <em>Mind of the Beast</em> to make it much more difficult to resist (if cast on another magus) or cancel (if cast on a companion, so a magus friend cannot easily dispel it). Note that the <em>Watching Ward</em> of one magus cannot put the <em>Spell Aegis</em> of another magus in suspension; one caster must perform <em>Watching Ward</em>, <em>Spell Aegis</em>, and cast the final spell (for example, <em>Mind of the Beast</em>). Also, note that <em>Watching Ward</em> must be of higher level than the final spell.</p>\n<p>The extra power of <em>Spell Aegis</em> is easy to compute: it is simply the CrVi score of the caster. Half of this total is added to the Penetration score if a magus uses Spell Aegis to reduce another’s chance of resisting the spell, but the full total is added to the effective level of the final spell if used for the designed purpose of shielding another spell from cancellation.</p>\n<p>If a member of the Order of Hermes skilled in Vim could put his hands on this spell, he could doubtlessly create several CrVi variant spells which use the same concepts of energy creation, though channeled in a different manner.</p>\n<p>(Non-Hermetic)<br>\n<strong>Source:</strong> <em>The Tempest</em>, page 58</p>",
+    "source": "custom",
+    "page": 63,
+    "indexKey": "spell-aegis",
+    "targetSize": 0,
+    "enhancingRequisite": 0,
+    "general": false,
+    "levelOffset": 0,
+    "baseEffectDescription": "",
+    "applyFocus": false,
+    "bonus": 0,
+    "bonusDesc": "",
+    "xp": 0,
+    "masteryAbilities": "",
+    "level": 50
+  },
+  "effects": [],
+  "folder": "2Ej5gUvhHaoucRa5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "forgotten-magic-of-hermes",
+      "anchor": "spell-aegis",
+      "review": [
+        "base level inferred",
+        "no (Base …) note"
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!bohw28EEcQbdF3o2"
+}

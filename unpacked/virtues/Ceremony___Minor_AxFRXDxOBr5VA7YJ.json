@@ -1,0 +1,104 @@
+{
+  "_id": "AxFRXDxOBr5VA7YJ",
+  "name": "Ceremony - Minor",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>This Virtue grants your character the Supernatural Ability @UUID[Compendium.arm5e-compendia.abilities.Item.PID0z5wYi3UIvgA9]{Ceremony}, with a score of 1. Ceremony allows your character to lead or participate with a group of people in a supernatural activity, thus allowing great effects.</p>\n<p>This Virtue first appeared in <em>Realms of Power: The Divine</em>, @ArsBook[rop-the-divine-revised.sRRA9wboBjzI3Fdz p=34 title=\"Realms of Power: The Divine\"]{page 34}.</p>",
+    "source": "AnM",
+    "page": 114,
+    "type": "supernatural",
+    "impact": {
+      "value": "minor"
+    },
+    "indexKey": "ceremony-minor",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "Xp bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.supernatural_ceremony.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusSupernaturalAbility"
+          ],
+          "subtype": [
+            "supernatural"
+          ],
+          "option": [
+            "ceremony"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "3A1egsQdBuKCaxya",
+      "origin": null,
+      "_key": "!items.effects!AxFRXDxOBr5VA7YJ.3A1egsQdBuKCaxya"
+    }
+  ],
+  "folder": "32wpUQ17E1DxjR0H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "ancient-magic",
+      "anchor": "virtue-ceremony",
+      "key": "ceremony"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!AxFRXDxOBr5VA7YJ"
+}

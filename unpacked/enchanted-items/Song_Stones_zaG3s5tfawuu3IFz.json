@@ -1,0 +1,139 @@
+{
+  "_id": "zaG3s5tfawuu3IFz",
+  "name": "Song Stones",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>These small stones are charged items that store a song or music within themselves, which can then be released later. Yestin usually paints his song-stones in bright colors, and tends to give them freely to friends as amusements.</p>\n<p>The spirit Taliesin once led Yestin to Phessalia of Voluntas, where he saw a Laboratory Text for enchanting stones or beads such that they could display an image when called upon. Though he could not obtain a copy of that text, he took the idea away with him. Phessalia herself enchanted beads with pictures that projected themselves onto a wall. She apparently made little use of them beyond ensuring she had sufficient ammunition to embarrass those close to her.</p>\n<p>It had always been Yestin’s dream to follow the ancient bardic lineage he felt himself part of, and enchant ephemeral things like his music. These stones, with their magical songs bound by an arcane symbol, seemed to him a first step on a longer journey. Shortly after he first invented these, his travels became more directed as he searched for the ancient druidic and bardic magic that would support his new research.</p>",
+    "source": "MoH",
+    "page": 143,
+    "indexKey": "song-stones",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "qGuQexMWgOvTZ2h6",
+          "sizeMultiplier": "small",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Store the Song in Stone",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "qGuQexMWgOvTZ2h6",
+          "system": {
+            "description": "<p>This spell captures a song or other music sung while a small stone is enchanted, and imprisons it within. The song is of a quality equal to the creator’s Communication + Music total, and is always of a tone and content chosen by the creator. The creator can freely change the “voice” that sings with each stone, but must make a Finesse roll as described in @ArsBook[arm5-core.gZxhghVeU6Wd1RbK#finesse p=65 alt=arm5-de.zQiHYSCpcqEtnc89#finesse title=\"Ars Magica Fifth Edition\"]{ArM5 , page 143} / @ArsBook[arm5-de.zQiHYSCpcqEtnc89#finesse p=165 alt=arm5-core.gZxhghVeU6Wd1RbK#finesse title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 165}, to determine how accurately he can mimic a known voice other than his own.</p>\n<p>When the stone is asked to sing or to speak its message, the song is freed and its music can be heard. Once the song is released, it becomes ephemeral and cannot be recaptured unless by some other magic. The stone becomes just another stone.</p><p>(Base 1, +1 Diameter, +1 intelligible speech)</p>",
+            "source": "MoH",
+            "page": 143,
+            "indexKey": "store-the-song-in-stone",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "diam"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "song-stones",
+      "line": 11394
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!zaG3s5tfawuu3IFz"
+}

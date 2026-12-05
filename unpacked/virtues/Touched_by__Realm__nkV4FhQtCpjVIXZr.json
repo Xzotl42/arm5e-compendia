@@ -1,0 +1,106 @@
+{
+  "_id": "nkV4FhQtCpjVIXZr",
+  "name": "Touched by (Realm)",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>Through membership of the inenden caste, the character has a small amount of magic in his blood. This allows the inenden to craft non-Hermetic magical items limited to only two Forms (Terram and usually Animal, although some have ability with Corpus, Herbam, or Mentem).</p>\n<p>This supernatural ability does not interfere with any type of social interaction. You must determine the source of this power: Divine, Faerie, Infernal, or Magic. He is considered to be affiliated with the realm you choose, and thus immune to Warping due to prolonged exposure to auras of that realm.</p>",
+    "source": "custom",
+    "page": 113,
+    "type": "supernatural",
+    "impact": {
+      "value": "major"
+    },
+    "indexKey": "touched-by-realm",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "Realm aligned",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.realms.magic.aligned",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "realm"
+          ],
+          "subtype": [
+            "magic"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Change the realm to the one you chose as the source of your power (Divine, Faerie, Infernal or Magic)."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "7UcnbvdYh3nWjy6U",
+      "origin": null,
+      "_key": "!items.effects!nkV4FhQtCpjVIXZr.7UcnbvdYh3nWjy6U"
+    }
+  ],
+  "folder": "BU05U6ek0JmaDqXc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "between-sand-and-sea-mythic-africa",
+      "anchor": "touched-by-realm"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!nkV4FhQtCpjVIXZr"
+}

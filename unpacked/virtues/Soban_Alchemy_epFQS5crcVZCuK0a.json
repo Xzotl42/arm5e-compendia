@@ -1,0 +1,103 @@
+{
+  "_id": "epFQS5crcVZCuK0a",
+  "name": "Soban Alchemy",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>Taking this Virtue grants the Supernatural Ability of Soban Alchemy at a score of 1. Soban Alchemy is usually aligned to the Magic realm.</p>",
+    "source": "LotN",
+    "page": 94,
+    "type": "supernatural",
+    "impact": {
+      "value": "major"
+    },
+    "indexKey": "soban-alchemy",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "XP bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.supernatural_SobanAlchemy.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusSupernaturalAbility"
+          ],
+          "subtype": [
+            "supernatural"
+          ],
+          "option": [
+            "SobanAlchemy"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "irj58QQ7y7lab9Hb",
+      "origin": null,
+      "_key": "!items.effects!epFQS5crcVZCuK0a.irj58QQ7y7lab9Hb"
+    }
+  ],
+  "folder": "7XjBeK3ci5vEwbWI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "lands-of-the-nile-egypt-ethiopia-and-nubia",
+      "anchor": "new-virtue-soban-alchemy"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!epFQS5crcVZCuK0a"
+}

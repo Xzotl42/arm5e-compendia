@@ -1,0 +1,209 @@
+{
+  "_id": "8mvJYuT0qTAoZSTA",
+  "name": "The Wizard’s Bridle",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A wicked-looking frame which sits over the head of the victim, forcing his mouth open and trapping his tongue with a spiked metal plate. Chains and rods attach to a set of shackles and manacles, thus preventing both words and gestures. It was created with the assistance of two of Philippus’ filii.</p>",
+    "source": "GotF",
+    "page": 59,
+    "indexKey": "the-wizards-bridle",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "VYp7fyWm7Qmlp230",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Bind The Gift",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "VYp7fyWm7Qmlp230",
+          "system": {
+            "description": "<p>This effect suppresses any spell of level 25 or lower cast by the wearer of the bridle. It has unlimited uses (+10), and the item maintains concentration (+5) until the spell expires normally.</p><p>(Base effect, +1 Touch, +1 Conc)</p>",
+            "source": "GotF",
+            "page": 59,
+            "indexKey": "bind-the-gift",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 25,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Hinder the Gift",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "VYp7fyWm7Qmlp230",
+          "system": {
+            "description": "<p>Reduces the Casting Total of any spells by 25 points. With 2 uses per day (+1 level), a Penetration of 20 (+10), and an environmental tripper (+3), this is a constant effect.</p><p>(Base effect, +1 Touch, +2 Sun)</p>",
+            "source": "GotF",
+            "page": 59,
+            "indexKey": "hinder-the-gift",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 40,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "fqXBAtyAYkjctWfh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "guardians-of-the-forests-the-rhine-tribunal",
+      "anchor": "the-wizards-bridle",
+      "review": [
+        "Bind The Gift: no base level printed",
+        "Hinder the Gift: no base level printed"
+      ],
+      "line": 2328
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!8mvJYuT0qTAoZSTA"
+}

@@ -1,0 +1,337 @@
+{
+  "_id": "ddHR9kNzq6laDelm",
+  "name": "The Armor of Aeneas",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Avedutus’ talisman is his shirt of mail, opened with 20 pawns of Vis and enhanced as an Item of Quality as per the Verditius mystery (<em>Houses of Hermes: Mystery Cults</em>, @ArsBook[hoh-mystery-cults.Tgqb54hpouaUdy6R#enchanting-casting-tools-example p=124 title=\"Houses of Hermes: Mystery Cults\"]{page 124}). The armor has enhanced strength, with a total +15 protection bonus, and a warding effect that protects Avedutus against mundane human attacks. As a talisman, it has been attuned to the +7 bonus to protect its wearer. This may come into play should Avedutus need to use any Fast Cast Defense spells, which he can do without recourse to his casting tools.</p>",
+    "source": "ToP",
+    "page": 116,
+    "indexKey": "the-armor-of-aeneas",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "ewCMaO25GzVFFeMp",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Ward Against Humans",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "ewCMaO25GzVFFeMp",
+          "system": {
+            "description": "<p>This ward, enchanted into the armor, prevents any mundane human unprotected by Magic Resistance from taking any harmful action against the wearer. On the battlefield this essentially means that Avedutus’ enemies cannot make attacks of any kind against him. He has specifically omitted a Penetration score from the design as he will test himself against those who carry some form of Magic Resistance. This effect is a means to simply drive his mundane opponents before him, ensuring he can cross the battlefield and pick his targets.</p><p>(Base 15, +2 Sun; +1 2/day, +3 trigger at sunrise/sunset)</p>",
+            "source": "ToP",
+            "page": 116,
+            "indexKey": "ward-against-humans",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "trigger at sunrise/sunset",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Gift of the Bear’s Fortitude",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "ewCMaO25GzVFFeMp",
+          "system": {
+            "description": "<p>Makes the wearer’s skin tough and resistant to damage, providing a +3 to Soak, as described in @ArsBook[arm5-core.lkuzYxfq6VF9SeS0#tough p=49 alt=arm5-de.e9SjR61mMcjuVanm#tough title=\"Ars Magica Fifth Edition\"]{ArM5 , page 131} / @ArsBook[arm5-de.e9SjR61mMcjuVanm#tough p=113 alt=arm5-core.lkuzYxfq6VF9SeS0#tough title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 113}.</p><p>(Base 15, +2 Sun)</p>",
+            "source": "ToP",
+            "page": 116,
+            "indexKey": "gift-of-the-bears-fortitude",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Bind Wound",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "ewCMaO25GzVFFeMp",
+          "system": {
+            "description": "<p>As per the spell effect described on @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 129} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}.</p><p>(Base 3, +2 Sun)</p>",
+            "source": "ToP",
+            "page": 116,
+            "indexKey": "bind-wound",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Ward Against Heat and Flames",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "ewCMaO25GzVFFeMp",
+          "system": {
+            "description": "<p>As per the spell effect described on @ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 143} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}, this spell keeps heat and flames away from the wearer, which provides a +15 Soak bonus against heat or flame damage.</p><p>(Base 4, +2 for up to +15 damage, +2 Sun)</p>",
+            "source": "ToP",
+            "page": 116,
+            "indexKey": "ward-against-heat-and-flames",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "MXquxbHfF9WEVAOM",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "tales-of-power",
+      "anchor": "the-armor-of-aeneas",
+      "line": 5083
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ddHR9kNzq6laDelm"
+}

@@ -1,0 +1,337 @@
+{
+  "_id": "OKeW4krHVjSArj1K",
+  "name": "Crwth of Yestin",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Yestin’s talisman is his crwth and bow, a form of welsh harp played either with a bow or by plucking the strings. It was inevitable that his treasured crwth would become his talisman. A gift from his mater, the crwth has been with him since before his Gauntlet and its music has been a constant companion.</p>\n<p>Its attunements are as per the lyre and rowan wood. These are all Yestin currently knows of, but he is keen to find out whether the crwth contains more magical sympathies that are currently hidden from him. He may one day seek out a specialist in the field so he can further attune his talisman.</p>",
+    "source": "MoH",
+    "page": 143,
+    "indexKey": "crwth-of-yestin",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "jJCgMTWb8JKzcMI0",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "A Song to Banish the Darkness",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "jJCgMTWb8JKzcMI0",
+          "system": {
+            "description": "<p>When so instructed, the crwth plays a warding melody that fills the room and prevents creatures of the Infernal from entering. The effective level of the ward is 20, and it uses a Penetration of 22. Creatures within the room when the melody plays are not expelled from the room, but nor can they willingly leave.</p>\n<p>The song is incidental to the effect, and Yestin is able to quiet the song by concentrating. This does not end the effect, and the music can be restarted again by concentrating. The crwth maintains concentration on the effect, and “sings the song” independently of any other music it produces.</p><p>(Base 20, –1 Conc, +2 Room; +5 item maintains concentration, +11 Penetration)</p>",
+            "source": "MoH",
+            "page": 143,
+            "indexKey": "a-song-to-banish-the-darkness",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": -3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 22,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "A Song to Banish the Impish",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "jJCgMTWb8JKzcMI0",
+          "system": {
+            "description": "<p>As <em>A Song to Banish the Darkness</em>, but works on creatures aligned to the Faerie Realm.</p><p>(Base 20, –1 Conc, +2 Room; +5 levels item maintains concentration, +11 Penetration)</p>",
+            "source": "MoH",
+            "page": 144,
+            "indexKey": "a-song-to-banish-the-impish",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": -3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 22,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "A Song to Banish the Mystical",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "jJCgMTWb8JKzcMI0",
+          "system": {
+            "description": "<p>As <em>A Song to Banish the Darkness</em>, but works on creatures aligned to the Magic Realm.</p><p>(Base 20, –1 Conc, +2 Room; +5 item maintains concentration, +11 penetration)</p>",
+            "source": "MoH",
+            "page": 144,
+            "indexKey": "a-song-to-banish-the-mystical",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": -3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 22,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Your Voice and Mine",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "jJCgMTWb8JKzcMI0",
+          "system": {
+            "description": "<p>This effect is restricted such that only Yestin is able to trigger it.</p>\n<p>This effect allows the crwth to join its voice with Yestin’s. The crwth sings in harmony with Yestin, as Yestin himself plays and sings. The effect is designed to produce intelligible words. These usually follow Yestin’s own words but on some occasions, and for reasons Yestin does not know, the crwth changes words and tone and emphasis. These changes are always in keeping with the song, and serve to enhance the performance rather than detract from it.</p>\n<p>The best explanation Yestin has heard for this phenomenon is that perhaps a Twilight experience also affected the crwth. Any magus able to explain why the crwth sings so independently would have Yestin’s thanks, and may perhaps gain a deeper insight into the nature of enchanted devices.</p>\n<p>Adelbert the Tyrolean, a Bonisagus of some standing at Yestin’s covenant, suggested that a supernatural agent may have been present in Yestin’s laboratory when the effect was instilled, and that perhaps this caused the Warped effect. Yestin is unsure how much the Tyrolean suspects about Taliesin, but is disinclined to have others disturb his laboratory in search of evidence of faerie involvement.</p><p>(Base 1, +1 Conc, +1 intelligible speech; +4 12/day, +5 item maintains concentration, +3 effect restricted to Yestin)</p>",
+            "source": "MoH",
+            "page": 144,
+            "indexKey": "your-voice-and-mine",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "effect restricted to Yestin",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-crwth-of-yestin",
+      "line": 11436
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!OKeW4krHVjSArj1K"
+}

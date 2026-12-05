@@ -1,0 +1,139 @@
+{
+  "_id": "w8HL7LrX7NNAFxWF",
+  "name": "Miraculous Beer Mug",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This mug miraculously refills with delicious, frothy beer. The effect is activated by emptying the mug.</p>\n<p>Note that this magic beer has no real nutritional value (the drinker is thirsty the next day), and although a character can get drunk on the beer, he does not get a hang-over.</p>",
+    "source": "ML",
+    "page": 109,
+    "indexKey": "miraculous-beer-mug",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "ue2MJyuGH8Luad0K",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Miraculous Beer Mug",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "ue2MJyuGH8Luad0K",
+          "system": {
+            "description": "<p>This mug miraculously refills with delicious, frothy beer. The effect is activated by emptying the mug.</p>\n<p>Note that this magic beer has no real nutritional value (the drinker is thirsty the next day), and although a character can get drunk on the beer, he does not get a hang-over.</p><p>(Effect: Base 2, +2 Processed Liquid, +1 Touch, +2 Sun; +10 unlimited) (4 pawns)</p>",
+            "source": "ML",
+            "page": 109,
+            "indexKey": "miraculous-beer-mug",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "SIy6h0tnN6hNz429",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "mythic-locations",
+      "anchor": "miraculous-beer-mug",
+      "line": 5102
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!w8HL7LrX7NNAFxWF"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "NNLP6Xxf6zlXDdrL",
+  "name": "True Falsework",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A character using this enchanted leather glove is able to build a discrete section of falsework, scaffolding, shoring, or centering in a moment by touching the glove to a pile of wood and rope. Wooden dowels are formed to pin the joints together, which are strengthened with the rope to provide a stable structure. The falsework can be of any design.</p>",
+    "source": "HP",
+    "page": 40,
+    "indexKey": "true-falsework",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "4d9vkWOADjZRpLsG",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "True Falsework",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "4d9vkWOADjZRpLsG",
+          "system": {
+            "description": "<p>A character using this enchanted leather glove is able to build a discrete section of falsework, scaffolding, shoring, or centering in a moment by touching the glove to a pile of wood and rope. Wooden dowels are formed to pin the joints together, which are strengthened with the rope to provide a stable structure. The falsework can be of any design.</p>\n<p>The standard Rego craft magic Perception + Finesse stress roll is required against a variable Ease Factor:</p>\n<table>\n<thead>\n<tr>\n<th>Falsework</th>\n<th>Ease Factor</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Scaffolding</td>\n<td>9</td>\n</tr>\n<tr>\n<td>Shoring</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Centering</td>\n<td>15</td>\n</tr>\n</tbody>\n</table>\n<p>Particularly elaborate falsework may have higher Ease Factors.</p>\n<p>Having one or more characters use the glove for a year adds +1 to the mason’s Craft: Mason score for the purposes of determining how much is achieved during that year.</p><p>(Base 5, +1 Touch, +2 Group, +1 flexibility; +5 24/day)</p>",
+            "source": "HP",
+            "page": 40,
+            "indexKey": "true-falsework",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "true-falsework",
+      "line": 1708
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NNLP6Xxf6zlXDdrL"
+}

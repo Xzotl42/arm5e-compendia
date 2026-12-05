@@ -1,0 +1,410 @@
+{
+  "_id": "ynBvCkSLNSlVEbmp",
+  "name": "Staff of Ranulf",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Ranulf enchanted a staff for his talisman. The staff is made of coiled lengths of ash, hazel, and oak, and it is bound with iron, inset with leaden and silver traceries, and has a tiny ruby mounted in a silver ring just above where it is held. It was originally opened with 15 pawns of vis to fill the ruby.</p>\n<p>At age 54, Ranulf has the first four effects given below instilled into the item, filling all fifteen pawns of the item’s opened capacity.</p>\n<h4>Flames of Stone</h4>\n<p>MuIg(Te) 38<br>\nPen +0, 3/day item maintains concentration<br>\nR: Voice, D: Conc, T: Ind (+1 size)<br>\nThis effect changes the flames of the target fire to be as hard and stable as stone. The flames still have no weight and the target fire still produces both heat and smoke. Ranulf often uses this effect in combination with the <em>Topiary of Flames</em> effect to create temporary structures. The target fire can be no larger than a small house or large hut (ten times the size of a standard Ignem individual).</p>\n<p>(Effect: Base 10 +2 voice, +1 concentration, +1 size; Modifications +5 levels item maintains concentration, +3 levels 6 uses per day)</p>",
+    "source": "MoH",
+    "page": 114,
+    "indexKey": "staff-of-ranulf",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "rqkX7MgmRsEpRILv",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Topiary of Flames",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "rqkX7MgmRsEpRILv",
+          "system": {
+            "description": "<p>This effect re-shapes a single fire into a shape desired by the wielder. The fire may stretch and extend in any direction but it can not be pulled completely away from its source of fuel, nor can the volume of the fire be increased by this effect. Ranulf typically uses this effect to change large fires into walls, bridges, and staircases, often making these features very thin and delicate to stretch the fire as far as possible. No part of the fire’s new shape can be further than the range of the caster’s voice. A Finesse roll should be used if exceptional precision or targeting is required. This effect can target fires of tremendous size (up to 100 times the size of a standard Ignem individual fire).</p>\n<p>(Effect: Base10, +2 Voice, +1 concentration, +2 size; Modifications +5 levels item maintains concentration, +4 levels 12x/day)</p>",
+            "source": "MoH",
+            "page": 115,
+            "indexKey": "topiary-of-flames",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Shadow of Spring Times Departed",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "rqkX7MgmRsEpRILv",
+          "system": {
+            "description": "<p>When <em>Shadow of Spring Times Departed</em> is active, the wooden sections of Ranulf’s talisman slowly repair themselves of damage by growing back to their original state. The talisman heals at the speed of well-watered grass growing, and only heals when exposed to sunlight and occasional water. Scratches in the wooden parts of the talisman disappear over the course of few days, while more-substantial damage to the staff could take months to heal. This instilled power naturally cannot be activated if the staff is completely broken. The Creo nature of this power makes the staff grow back to its ideal state rather than shooting forth roots, leaves, and limbs, while the Muto requisite allows dead wood to grow as if it were alive.</p><p>(Effect: Base 3, + 2 Sun)</p>",
+            "source": "MoH",
+            "page": 115,
+            "indexKey": "shadow-of-spring-times-departed",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": true,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Surfeit of Fuel",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "rqkX7MgmRsEpRILv",
+          "system": {
+            "description": "<p>This effect conjures a pile of dry wood containing the mass of several large trees. While Ranulf does occasionally use this effect to provide an abundance of firewood, he more frequently finds the creation of a large pile of wood to be valuable for other reasons.</p><p>(Effect: Base 4 +1 Touch +2 Sun, +2 size; Modifications +2 levels 3 uses per day)</p>",
+            "source": "MoH",
+            "page": 115,
+            "indexKey": "surfeit-of-fuel",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 2,
+            "complexity": -2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Shriek of the Impending Shafts",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "rqkX7MgmRsEpRILv",
+          "system": {
+            "description": "<p>With the above exceptions, this effect functions as the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.GtAXncZ9GUGpIigh]{Shriek of the Impending Shafts}</em> (@ArsBook[arm5-core.AcVTMlpraWuS7gS7#shriek-of-the-impending-shafts p=136 alt=arm5-de.bSPhlususzK5mBCu#shriek-of-the-impending-shafts title=\"Ars Magica Fifth Edition\"]{ArM5 , page 136} / @ArsBook[arm5-de.bSPhlususzK5mBCu#shriek-of-the-impending-shafts p=340 alt=arm5-core.AcVTMlpraWuS7gS7#shriek-of-the-impending-shafts title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 340}).</p><p>(Effect: Base 2, +1 Concentration, +3 Hearing; Modifications +5 levels item maintains concentration, +1 level 2 uses per day)</p>",
+            "source": "MoH",
+            "page": 115,
+            "indexKey": "shriek-of-the-impending-shafts",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "hearing"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Defense of the Roaring Furnace",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "rqkX7MgmRsEpRILv",
+          "system": {
+            "description": "<p>Defense of the Roaring Furnace burns any fast-moving wooden item that comes within a pace of the holder of Ranulf’s talisman with a blast of fire sufficiently intense to reduce arrows to ash and weaken pole arms to the point of snapping. Only wooden objects that are moving sufficiently fast to cause a person harm are targeted by this effect. The fires produced by this effect do +35 damage. The talisman will never target itself with this effect.</p><p>(Effect: Base 30, + 3 Voice equivalent non-standard; Modifications +10 levels unlimited uses, +3 levels linked trigger)</p>",
+            "source": "MoH",
+            "page": 115,
+            "indexKey": "defense-of-the-roaring-furnace",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "special"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 30,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-staff-of-ranulf",
+      "review": [
+        "Topiary of Flames: no base level printed",
+        "Surfeit of Fuel: Base note's magnitudes (2) ≠ the 5 the level needs",
+        "Shriek of the Impending Shafts: Base note's magnitudes (3) ≠ the 4 the level needs",
+        "Shriek of the Impending Shafts: Base note's item modifiers (+7) ≠ fields (+6)",
+        "Flames of Stone: not automated, text only (spell part 31 (level 38 − item 7) unreachable from base 10)"
+      ],
+      "line": 9127
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ynBvCkSLNSlVEbmp"
+}

@@ -1,0 +1,227 @@
+{
+  "_id": "p8dg82YvXxwvchjL",
+  "name": "Samovily Blood",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>Bulgarians use the term “Samovily” for several different types of mystical maiden. Most are faeries, but at least one is an infernal spirit. The blood that runs in characters is of the faerie kind, however.</p>\n<p>Some samovily are maidens of the woodland, who ride deer, are archers, and can milk the moon like a cow. They love music, and kidnap shepherds to force them to play their pipes. These maidens bathe at dusk and can be forced into servitude by those who steal their clothing. They make poor mothers and flee when they find their clothes.</p>\n<p>Other samovily are spirits of the waters, or winged spirits the air. Some are spirits of the waters in Spring and Summer, but spirits of the Air in Autumn and Winter. Spirits of the air are sometimes young women doing penance for frivolous lives. Others are ghosts of women who died on their wedding day. This last type is able to suck the breath out of young men (see Wili, above).</p>\n<p>Characters with samovily blood gain the usual bonuses for Faerie Blood, and one bonus from the list below:</p>\n<p>+1 on all archery rolls</p>\n<p>+2 on all riding rolls</p>\n<p>+1 on all rolls involving music, including dancing and carousing</p>\n<p>+1 on all Presence rolls for characters that find young, blonde women attractive.</p>\n<p>+2 on all activities undertaken underwater.</p>",
+    "source": "HoH:TL",
+    "page": 142,
+    "type": "supernatural",
+    "impact": {
+      "value": "minor"
+    },
+    "indexKey": "samovily-blood",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "Faerie aligned",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.realms.faeric.aligned",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "realm"
+          ],
+          "subtype": [
+            "faeric"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "The third effect is a stand-in (+1 archery). Change it to the bonus you chose: +1 archery, +2 riding, +1 music/dancing/carousing, +1 Presence (situational), or +2 underwater activities."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "E9dz0HtNzBCpkaBf",
+      "origin": null,
+      "_key": "!items.effects!p8dg82YvXxwvchjL.E9dz0HtNzBCpkaBf"
+    },
+    {
+      "name": "Aging bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.traits.aging",
+            "value": 1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "vitals"
+          ],
+          "subtype": [
+            "aging"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "The third effect is a stand-in (+1 archery). Change it to the bonus you chose: +1 archery, +2 riding, +1 music/dancing/carousing, +1 Presence (situational), or +2 underwater activities.",
+          "disabled": "aging-bonus-adds-warping"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "SVTA7BFjlPFscTj1",
+      "origin": null,
+      "_key": "!items.effects!p8dg82YvXxwvchjL.SVTA7BFjlPFscTj1"
+    },
+    {
+      "name": "Samovily bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.bows.bonus",
+            "value": 1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "bonusMartialAbility"
+          ],
+          "subtype": [
+            "bows"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "The third effect is a stand-in (+1 archery). Change it to the bonus you chose: +1 archery, +2 riding, +1 music/dancing/carousing, +1 Presence (situational), or +2 underwater activities."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "diocPWeiklEZFnfZ",
+      "origin": null,
+      "_key": "!items.effects!p8dg82YvXxwvchjL.diocPWeiklEZFnfZ"
+    }
+  ],
+  "folder": "JxjBIqjeqpqGwX43",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hoh-true-lineages",
+      "anchor": "samovily-blood"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!p8dg82YvXxwvchjL"
+}

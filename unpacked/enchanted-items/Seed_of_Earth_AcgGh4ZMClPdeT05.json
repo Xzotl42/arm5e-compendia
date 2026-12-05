@@ -1,0 +1,139 @@
+{
+  "_id": "AcgGh4ZMClPdeT05",
+  "name": "Seed of Earth",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>When this small piece of volcanic rock is thrown onto molten lava, it solidifies a portion of the lava, creating a roughly circular island about 80 feet across and 50 feet deep. The seed itself is buried 25 feet down, in the center of the island. As the effect has a constant duration, the island is stable and suitable for building structures upon. If the seed is removed, dispelled, or destroyed, then roll a stress die; this is the number of rounds that the island remains until it dissolves back into the lava. The Ignem requisite is for cooling the island.</p>",
+    "source": "HP",
+    "page": 18,
+    "indexKey": "seed-of-earth",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "z1VPPHuB93XOLw4s",
+          "sizeMultiplier": "small",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Seed of Earth",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "z1VPPHuB93XOLw4s",
+          "system": {
+            "description": "<p>When this small piece of volcanic rock is thrown onto molten lava, it solidifies a portion of the lava, creating a roughly circular island about 80 feet across and 50 feet deep. The seed itself is buried 25 feet down, in the center of the island. As the effect has a constant duration, the island is stable and suitable for building structures upon. If the seed is removed, dispelled, or destroyed, then roll a stress die; this is the number of rounds that the island remains until it dissolves back into the lava. The Ignem requisite is for cooling the island.</p><p>(Base 4, +1 Touch, +2 Sun, +1 Part, +6 Size, +1 Ignem requisite, free Terram requisite ; +4 constant effect)</p>",
+            "source": "HP",
+            "page": 18,
+            "indexKey": "seed-of-earth",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": true,
+              "im": false,
+              "me": false,
+              "te": true,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 6,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "constant effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "seed-of-earth",
+      "line": 745
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!AcgGh4ZMClPdeT05"
+}

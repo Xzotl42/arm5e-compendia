@@ -5,7 +5,7 @@
   "system": {
     "description": "<p>The character suffers from an old injury that won’t heal properly, resulting in a –1 penalty to all rolls involving physical activity. If he botches a physical action, he aggravates the injury and the penalty becomes –3 (recovery from aggravation is as for a Light Wound). This condition worsens with age, so multiply whatever the penalty is by 1 + (Decrepitude Score)</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 135,
     "indexKey": "lingering-injury",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -17,7 +17,65 @@
     "tainted": false,
     "ownership": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "-1 physical activity rolls",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "7ya5Pjm8ZxtDFX2A",
+      "origin": null,
+      "_key": "!items.effects!j6k9MDAPZvGPZKKQ.7ya5Pjm8ZxtDFX2A"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {

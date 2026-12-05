@@ -1,0 +1,169 @@
+{
+  "_id": "OOUmIxvNtzPqFlLe",
+  "name": "Chthonic Sorginak Magic",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>This grants a variant of the Supernatural Ability of Chthonic Magic beginning at a score of 1. Similar to the Hermetic Virtue, this magic, said to spring from instruction by Mari, grants the sorgina the ability to tap into sinister powers. The sorgina is attuned to both the Magic and Infernal realms. She gains botch dice from neither, and enjoys the benefits of both. She can use Infernal vis without penalty, and adds her Chthonic Magic to her Folk Witch Magic Theory when determining how many pawns of Infernal vis she can use in a season. Neither Faerie nor Magic-aligned detection can sense this tainted Infernal alignment, but Divine and Infernal powers can.</p>\n<p>Finally, if she incorporates a knowingly blasphemous action in her magic, the sorgina gains a +6 bonus to the roll or total in question, and she may optionally incorporate Casting Items to also add their Shape &amp; Material bonuses (up to her Folk Witch Magic Theory score). She does not gain the additional Ranges, Targets or Durations ordinarily associated with Chthonic Magic, such as Crossroads, Cursed, or Passion. See <em>Realms of Power: Infernal</em>, @ArsBook[rop-the-infernal.3avmhJBRsYl7NH5m#apotropaic-mastery p=123 title=\"Realms of Power: The Infernal\"]{page 123} for additional details.</p>",
+    "source": "F&F",
+    "page": 93,
+    "type": "supernatural",
+    "impact": {
+      "value": "major"
+    },
+    "indexKey": "chthonic-sorginak-magic",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "XP bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.arcaneAbility_chthonic-magic.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusArcaneAbility"
+          ],
+          "subtype": [
+            "arcaneAbility"
+          ],
+          "option": [
+            "chthonic-magic"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "Q25o5T4xMQpH2RLq",
+      "origin": null,
+      "_key": "!items.effects!OOUmIxvNtzPqFlLe.Q25o5T4xMQpH2RLq"
+    },
+    {
+      "name": "Magic and Infernal aligned",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.realms.magic.aligned",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          },
+          {
+            "key": "system.realms.infernal.aligned",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "realm",
+            "realm"
+          ],
+          "subtype": [
+            "magic",
+            "infernal"
+          ],
+          "option": [
+            null,
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "puAilgg2ER825cK8",
+      "origin": null,
+      "_key": "!items.effects!OOUmIxvNtzPqFlLe.puAilgg2ER825cK8"
+    }
+  ],
+  "folder": "TDa5tuugzhdOhOTs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "faith-and-flame-the-provencal-tribunal",
+      "anchor": "chthonic-sorginak-magic"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!OOUmIxvNtzPqFlLe"
+}

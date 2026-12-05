@@ -1,0 +1,276 @@
+{
+  "_id": "lcDUEWqBV9XCgDfO",
+  "name": "Wand of the Cailleach",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Cailleach’s talisman takes the form of a slender wand of gleaming steel. From afar, it appears to be a solid piece, but its construction is revealed close-up. It has a core of colored glass that runs its length and the wand was made in the manner of a rope twisted around this core. Here and there, the colored glass appears behind and through the steel, and it glows when magical power is used through it. The steel used in the wand was reforged from what was once a magical lamp created by one of her forebears at the covenant.</p>",
+    "source": "TtA",
+    "page": 104,
+    "indexKey": "wand-of-the-cailleach",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "LTSLAheO0Zb4cH6H",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Sense the Scale of Divine Power",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "LTSLAheO0Zb4cH6H",
+          "system": {
+            "description": "<p>The wand constantly collects information on the prevailing aura surrounding it. Both the supernatural realm and the intensity of the aura is detected through four effects, each dedicated to a particular realm. The information gathered is not relayed directly to the item’s wielder but is used instead to trigger a further effect, described below, which avoids the danger of a constant source of Warping.</p><p>(Effect: Base 2, +1 Touch Target, +2 Sun; Modifications: +1 for 2/day, +3 triggered at sunrise/set)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "sense-the-scale-of-divine-power",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "touch"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Know the Power",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "LTSLAheO0Zb4cH6H",
+          "system": {
+            "description": "<p>This effect is triggered by the four Sense the Scale effects described above. Its sole purpose is to gather the information made available by those effects and make it available to subsequent effects that may then be subsequently triggered by this effect.</p><p>(Effect: Base 3; Modifications: +12 linked triggers, +10 unlimited use)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "know-the-power",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 4,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Power’s Light",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "LTSLAheO0Zb4cH6H",
+          "system": {
+            "description": "<p>Triggered by the Know the Power effect described above, the glass within the wand glows with a pure white light when in the presence of the Dominion. The light increases in brightness with the magnitude of the aura such that the Cailleach, and those who understand the effect, are always aware of the aura and its strength.</p>\n<p>Information gained from the linked effects are as follows:</p>\n<ul>\n<li>The light glows white in the presence of a Dominion aura.</li>\n<li>The light glows red in the presence of an Infernal aura.</li>\n<li>The light glows blue in the presence of a Magical aura.</li>\n<li>The light glows green in the presence of a Faerie aura.</li>\n</ul><p>(Effect: Base 3, +1 Concentration; Modifications: +3 linked trigger, +5 device maintains concentration, +10 unlimited use)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "the-powers-light",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "wand-of-the-cailleach",
+      "review": [
+        "Know the Power: Base note's magnitudes (0) ≠ the 4 the level needs",
+        "The Power’s Light: Base note's magnitudes (0) ≠ the 1 the level needs",
+        "The Power’s Light: Base note's item modifiers (+19) ≠ fields (+18)"
+      ],
+      "line": 8109
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!lcDUEWqBV9XCgDfO"
+}

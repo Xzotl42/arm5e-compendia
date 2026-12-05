@@ -1,0 +1,106 @@
+{
+  "_id": "Bs4xhgadc00kgjgJ",
+  "name": "Hyperborean Hymnist",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>Your character knows the mystical songs that make up a Hyperborean hymn to Apollo. Your character starts with one recited hymn, which confers the Supernatural Ability of [Hymn] 1, and 15 levels of Powers (which have already been infused at the start of play). These may be increased during character creation as normal (although you must spend seasons in play to infuse additional Powers). You may choose this Virtue multiple times to have your character know other hymns.</p>",
+    "source": "AnM",
+    "page": 104,
+    "type": "supernatural",
+    "impact": {
+      "value": "minor"
+    },
+    "indexKey": "hyperborean-hymnist",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "XP bonus",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.supernatural_Hymn.xpMod",
+            "value": 5,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "xpBonusSupernaturalAbility"
+          ],
+          "subtype": [
+            "supernatural"
+          ],
+          "option": [
+            "Hymn"
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Change the option \"Hymn\" to the option of the hymn's Supernatural Ability."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "7nXrXJvMjkwCS7F1",
+      "origin": null,
+      "_key": "!items.effects!Bs4xhgadc00kgjgJ.7nXrXJvMjkwCS7F1"
+    }
+  ],
+  "folder": "32wpUQ17E1DxjR0H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "ancient-magic",
+      "anchor": "hyperborean-hymnist"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Bs4xhgadc00kgjgJ"
+}

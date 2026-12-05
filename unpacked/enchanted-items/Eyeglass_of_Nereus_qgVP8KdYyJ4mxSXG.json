@@ -1,0 +1,205 @@
+{
+  "_id": "qgVP8KdYyJ4mxSXG",
+  "name": "Eyeglass of Nereus",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This rusty eyepiece is essential to navigating the dreadful weather conditions of the northern seas, as well as getting the drop on a foe in a well-placed fog.</p>",
+    "source": "MoH",
+    "page": 76,
+    "indexKey": "eyeglass-of-nereus",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "zT69eqLbD5EnHtsk",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "True Sight of the Air",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/au.png",
+          "receptacleId": "zT69eqLbD5EnHtsk",
+          "system": {
+            "description": "<p>As <em>@UUID[Compendium.arm5e-compendia.spells.Item.EBhPiSTTxbqrIP5E]{True Sight of the Air}</em> (@ArsBook[arm5-core.Us7yscwSqaSGhydR#true-sight-of-the-air p=127 alt=arm5-de.iy5lLROrsGoCKx7g#true-sight-of-the-air title=\"Ars Magica Fifth Edition\"]{ArM5 , page 127} / @ArsBook[arm5-de.iy5lLROrsGoCKx7g#true-sight-of-the-air p=327 alt=arm5-core.Us7yscwSqaSGhydR#true-sight-of-the-air title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 327}).</p><p>(Effect: Base 1, +1 Touch, +1 Conc, +4 Vision; +5 24/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 76,
+            "indexKey": "true-sight-of-the-air",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "au"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Eyes of the Eagle",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "zT69eqLbD5EnHtsk",
+          "system": {
+            "description": "<p>As <em>@UUID[Compendium.arm5e-compendia.spells.Item.PdTtYKiWWnVWXNOk]{Eyes of the Eagle}</em> (@ArsBook[arm5-core.RKzNYIhcdbCQwmpu#eyes-of-the-eagle p=145 alt=arm5-de.TCUxpkV6cKxaZ81q#eyes-of-the-eagle title=\"Ars Magica Fifth Edition\"]{ArM5 , page 145} / @ArsBook[arm5-de.TCUxpkV6cKxaZ81q#eyes-of-the-eagle p=349 alt=arm5-core.RKzNYIhcdbCQwmpu#eyes-of-the-eagle title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 349}).</p><p>(Base 3, +1 Touch, +1 Conc, +4 Vision; +5 24/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 76,
+            "indexKey": "eyes-of-the-eagle",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "eyeglass-of-nereus",
+      "line": 6213
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!qgVP8KdYyJ4mxSXG"
+}

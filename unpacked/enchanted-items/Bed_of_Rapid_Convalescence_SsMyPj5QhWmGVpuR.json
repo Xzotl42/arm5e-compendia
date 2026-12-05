@@ -1,0 +1,139 @@
+{
+  "_id": "SsMyPj5QhWmGVpuR",
+  "name": "Bed of Rapid Convalescence",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A leather sick-bed engraved with Creo and Corpus runes, as well as symbols of Apollon, the Greek god of healing. Anyone resting in this bed receives a +18 bonus to his recovery rolls, as long as he remains in the bed for the whole of the recovery period. Aurulentus created this item as a lesser enchanted device.</p>",
+    "source": "MoH",
+    "page": 23,
+    "indexKey": "bed-of-rapid-convalescence",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "aq36ipYAMQiKl5Uk",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Bed of Rapid Convalescence",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "aq36ipYAMQiKl5Uk",
+          "system": {
+            "description": "<p>A leather sick-bed engraved with Creo and Corpus runes, as well as symbols of Apollon, the Greek god of healing. Anyone resting in this bed receives a +18 bonus to his recovery rolls, as long as he remains in the bed for the whole of the recovery period. Aurulentus created this item as a lesser enchanted device.</p><p>(Base 15, +1 Touch, +2 Sun, +1 level 2 uses/day, +3 levels environmental trigger)</p>",
+            "source": "MoH",
+            "page": 23,
+            "indexKey": "bed-of-rapid-convalescence",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "bed-of-rapid-convalescence",
+      "line": 1796
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!SsMyPj5QhWmGVpuR"
+}

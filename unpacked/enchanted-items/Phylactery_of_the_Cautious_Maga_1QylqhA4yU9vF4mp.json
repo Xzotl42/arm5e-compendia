@@ -1,0 +1,271 @@
+{
+  "_id": "1QylqhA4yU9vF4mp",
+  "name": "Phylactery of the Cautious Maga",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A hollow wooden box approximately three inches long, two inches wide, and an inch deep. The box has a lid of highly polished silver that slides aside to reveal two compartments within; one is usually empty, whereas the other contains an Arcane Connection to a safe place such as the magus’s sanctum. The Phylactery is usually suspended around the neck on a thong, but may be affixed to the forearm or thigh with a leather strap. This item has been prepared for enchantment with twelve pawns of vis (the highest vis requirement is for the small silver plate used as a lid), and has used ten of those in its effects.</p>",
+    "source": "TME",
+    "page": 110,
+    "indexKey": "phylactery-of-the-cautious-maga",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "ec8jez2YkzhZ9tr3",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Acquire the Connection",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "ec8jez2YkzhZ9tr3",
+          "system": {
+            "description": "<p>Upon uttering a command word, this effect transports a pinch of dirt, a cobblestone, or a chip of flagstone (as specified by the creator of the device) from the floor around the magus into the empty bottom compartment of the Phylactery.</p><p>(Base 4, +2 Voice, +1 Part)</p>",
+            "source": "TME",
+            "page": 111,
+            "indexKey": "acquire-the-connection",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Flee to Safe Refuge",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "ec8jez2YkzhZ9tr3",
+          "system": {
+            "description": "<p>This effect transports the wearer to the place designated by the Arcane Connection in the top compartment of the Phylactery. Note that unless this effect is designed with a Penetration bonus, the wearer must suppress her Parma Magica (@ArsBook[arm5-core.gZxhghVeU6Wd1RbK#parma-magica p=66 alt=arm5-de.zQiHYSCpcqEtnc89#parma-magica title=\"Ars Magica Fifth Edition\"]{ArM5 , page 85} / @ArsBook[arm5-de.zQiHYSCpcqEtnc89#parma-magica p=169 alt=arm5-core.gZxhghVeU6Wd1RbK#parma-magica title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 169}) for it to affect her; this requires a Stamina + Concentration roll, vs. an Ease Factor determined by the maga’s current situation (@ArsBook[arm5-core.ByrNjtqRgDBRcDg4#ease-factors p=7 alt=arm5-de.4T2KMfvSGd3t0jm1#ease-factors title=\"Ars Magica Fifth Edition\"]{ArM5 , page 82} / @ArsBook[arm5-de.4T2KMfvSGd3t0jm1#ease-factors p=539 alt=arm5-core.ByrNjtqRgDBRcDg4#ease-factors title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 539}).</p>\n<p>The effect is triggered by activating the Acquire the Connection effect; it can also be triggered separately by a command word. The reason for the linked trigger is to minimize the actions required by the fleeing maga: it takes just one command to activate both effects; and if a maga is sorely injured or in imminent danger, one action may be all she gets.</p><p>(Base 35, +1 Touch; +3 linked trigger, +1 2 uses per day)</p>",
+            "source": "TME",
+            "page": 111,
+            "indexKey": "flee-to-safe-refuge",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 35,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Summoning the Distant Image",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "ec8jez2YkzhZ9tr3",
+          "system": {
+            "description": "<p>As the spell of the same name (@ArsBook[arm5-core.R8nnaCwQrtC3tbOV p=94 alt=arm5-de.nh5WlpNTeVIQmB35 title=\"Ars Magica Fifth Edition\"]{ArM5 , page 145} / @ArsBook[arm5-de.nh5WlpNTeVIQmB35 p=251 alt=arm5-core.R8nnaCwQrtC3tbOV title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 251}); using the Arcane Connection residing in the bottom compartment of the Phylactery. The images appear in the mirrored lid of the box. Note that the effect will not work if the Arcane Connection is not to a well-defined room.</p><p>(Base 2, +4 Arc, +1 Conc, +2 Room)</p>",
+            "source": "TME",
+            "page": 111,
+            "indexKey": "summoning-the-distant-image",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-phylactery-of-the-cautious-maga",
+      "line": 4296
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!1QylqhA4yU9vF4mp"
+}

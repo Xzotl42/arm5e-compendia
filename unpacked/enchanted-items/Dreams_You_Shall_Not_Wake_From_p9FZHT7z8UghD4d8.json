@@ -1,0 +1,142 @@
+{
+  "_id": "p9FZHT7z8UghD4d8",
+  "name": "Dreams You Shall Not Wake From",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This charged device, each charge in the form of a single bedsheet, is triggered through a target laying upon it. It contains a powerful Creo Ignem effect that creates a raging magical fire that starts at the sheet and instantly spreads to take in everything in the room (the extent of the magical target). The fire may spread beyond the room as the heat and flames burn naturally once the magical impetus finishes.</p>\n<p>In the round the device is triggered, all targets within the room take +20 damage from the intense searing fire. This is a magical attack and can be resisted. Until the fire is put out or the target(s) leave the area, they continue to take +10 damage each round from natural fire. Storyguides may want to consider further effects on the target building after such an explosive blaze. The impact table in @ArsBook[arm5-core.AVbAMraMNN3i6H3R#impact-table p=181 alt=arm5-de.Rb6f6icKIJ1UgNf4#impact-table title=\"Ars Magica Fifth Edition\"]{ArM5 , page 181} / @ArsBook[arm5-de.Rb6f6icKIJ1UgNf4#impact-table p=407 alt=arm5-core.AVbAMraMNN3i6H3R#impact-table title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 407}, may help.</p>\n<p>Through subterfuge, Petalichus successfully deployed this device in his infamous defeat of Solar Magnus in Canterbury. He had learned of his enemy’s cyclic magic and knew when his magic resistance would be at its weakest.</p>",
+    "source": "MoH",
+    "page": 104,
+    "indexKey": "dreams-you-shall-not-wake-from",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "YOLQBYwGzKoK3N3W",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Dreams You Shall Not Wake From",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "YOLQBYwGzKoK3N3W",
+          "system": {
+            "description": "<p>This charged device, each charge in the form of a single bedsheet, is triggered through a target laying upon it. It contains a powerful Creo Ignem effect that creates a raging magical fire that starts at the sheet and instantly spreads to take in everything in the room (the extent of the magical target). The fire may spread beyond the room as the heat and flames burn naturally once the magical impetus finishes.</p>\n<p>In the round the device is triggered, all targets within the room take +20 damage from the intense searing fire. This is a magical attack and can be resisted. Until the fire is put out or the target(s) leave the area, they continue to take +10 damage each round from natural fire. Storyguides may want to consider further effects on the target building after such an explosive blaze. The impact table in @ArsBook[arm5-core.AVbAMraMNN3i6H3R#impact-table p=181 alt=arm5-de.Rb6f6icKIJ1UgNf4#impact-table title=\"Ars Magica Fifth Edition\"]{ArM5 , page 181} / @ArsBook[arm5-de.Rb6f6icKIJ1UgNf4#impact-table p=407 alt=arm5-core.AVbAMraMNN3i6H3R#impact-table title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 407}, may help.</p>\n<p>Through subterfuge, Petalichus successfully deployed this device in his infamous defeat of Solar Magnus in Canterbury. He had learned of his enemy’s cyclic magic and knew when his magic resistance would be at its weakest.</p><p>(base 15 +1 Touch, +2 Room; +15 penetration, +3 environmental trigger)</p>",
+            "source": "MoH",
+            "page": 104,
+            "indexKey": "dreams-you-shall-not-wake-from",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 30,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "dreams-you-shall-not-wake-from",
+      "review": [
+        "Dreams You Shall Not Wake From: Base note's magnitudes (2) ≠ the 3 the level needs"
+      ],
+      "line": 8398
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!p9FZHT7z8UghD4d8"
+}

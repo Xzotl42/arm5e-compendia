@@ -1,0 +1,106 @@
+{
+  "_id": "K2Fa3jjqMZEdbdHh",
+  "name": "Hyperborean Descent",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>Your character is a blood descendant of Apollo’s chosen people, the sun people of Hyperborea. Your character has an intuitive grasp of the motivations and desires of magical creatures, particularly spirits; likewise, magical beings are more likely to react favorably towards your character, and may even treat him as a creature of equal (or greater) standing.</p>\n<p>Your character is longer-lived than most people, gaining a –2 to all Aging rolls and a +1 bonus when resisting illness. Your character may also learn Magic Lore during character creation.</p>",
+    "source": "AnM",
+    "page": 104,
+    "type": "supernatural",
+    "impact": {
+      "value": "minor"
+    },
+    "indexKey": "hyperborean-descent",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "Aging rolls -2",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.traits.aging",
+            "value": 2,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "vitals"
+          ],
+          "subtype": [
+            "aging"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "disabled": "aging-bonus-adds-warping"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "x5ZU10iqbp0GOc3a",
+      "origin": null,
+      "_key": "!items.effects!K2Fa3jjqMZEdbdHh.x5ZU10iqbp0GOc3a"
+    }
+  ],
+  "folder": "32wpUQ17E1DxjR0H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "ancient-magic",
+      "anchor": "hyperborean-descent"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!K2Fa3jjqMZEdbdHh"
+}

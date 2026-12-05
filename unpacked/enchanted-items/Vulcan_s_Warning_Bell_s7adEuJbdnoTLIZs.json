@@ -1,0 +1,142 @@
+{
+  "_id": "s7adEuJbdnoTLIZs",
+  "name": "Vulcan’s Warning Bell",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted bell is suspended in the vapors escaping from a volcanic crater. It detects when the volcano is preparing to erupt. Normally, the bell gives a number of days warning equal to 1 stress die. If a 0 is rolled on the stress die, then the number on the botch die represents the number of hours warning. If the botch die is itself a 0 (i.e., a botch), then there is no warning. The variable warning is a feature of the eruption, not the bell; Hermetic magic cannot predict the future directly, so the item must rely on advance signs of the eruption, and they appear at varying times.</p>\n<p>Note that if the volcano unexpectedly erupts due to a supernatural effect, there may be considerably less warning.</p>\n<h4>The Vibration of Anticipation</h4>\n<p>InAu 19<br>\nPen: 0, Constant Duration Effect.<br>\nR: Personal, D: Constant, T: Touch<br>\nThis effect gives the bell the magical sense to detect the imminent eruption.</p>\n<p>(Base 4, +2 Sun, +1 Touch, requisite free; +4 levels Constant effect)</p>\n<p>Required Lab Total to invest effect: One Season (38), Two Seasons (29), Three Seasons (26), Four Seasons (24).<br></p>",
+    "source": "HP",
+    "page": 16,
+    "indexKey": "vulcans-warning-bell",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "VZLAH1s5GUUfzhrc",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Clarion Call",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "VZLAH1s5GUUfzhrc",
+          "system": {
+            "description": "<p>This effect rings the bell. The frequency of the ringing increases as the eruption time nears, and in the final hours the bell urgently rings every few seconds.</p><p>(Base 2, +2 effect metal; +10 unlimited uses, +3 linked trigger)</p>",
+            "source": "HP",
+            "page": 17,
+            "indexKey": "clarion-call",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "vulcans-warning-bell",
+      "review": [
+        "The Vibration of Anticipation: not automated, text only (R/D/T or Arts not recognised)"
+      ],
+      "line": 663
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!s7adEuJbdnoTLIZs"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "2cpttacugNNvINX9",
+  "name": "The Soak",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This wooden sewer grate about the size of a large shield is installed in the deepest point of the boat shed. It draws all uncontained water currently within the structure to it, where it falls through the grate and into the sewer to be flushed away. The effect is subtle, so as not to unnerve the craftsmen and laborers who work in the boathouse. The effect is also restricted to the inside of the boat shed so that rainfall is not unnaturally affected.</p>",
+    "source": "HP",
+    "page": 61,
+    "indexKey": "the-soak",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "ZczrpV6NvYnIRC6r",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Soak",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "ZczrpV6NvYnIRC6r",
+          "system": {
+            "description": "<p>This wooden sewer grate about the size of a large shield is installed in the deepest point of the boat shed. It draws all uncontained water currently within the structure to it, where it falls through the grate and into the sewer to be flushed away. The effect is subtle, so as not to unnerve the craftsmen and laborers who work in the boathouse. The effect is also restricted to the inside of the boat shed so that rainfall is not unnaturally affected.</p>\n<p>The device needs three pawns of Rego or Aquam vis and a laboratory total of 48 to complete in a single season as a lesser enchanted device, otherwise the device needs to be opened for enchantment with eight pawns of vis.</p><p>(Base 1, +1 Touch, +2 Sun, +3 Structure, +1 subtle effect; +1 for two uses, +3 triggered at sunrise/set)</p>",
+            "source": "HP",
+            "page": 61,
+            "indexKey": "the-soak",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "struct"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-soak",
+      "line": 2571
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!2cpttacugNNvINX9"
+}

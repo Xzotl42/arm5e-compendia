@@ -1,0 +1,208 @@
+{
+  "_id": "Ug882V0E5gqoCdR3",
+  "name": "Foul Weather’s Bane",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Living in the Baltic Sea is dreadful and dangerous. This cloak makes life a little more bearable. Keeping the wearer warm and dry, this cloak gives a +5 modifier to soak versus exposure. Also, the cloak will not freeze, nor will ice build up upon the cloak or the wearer.</p>",
+    "source": "MoH",
+    "page": 76,
+    "indexKey": "foul-weathers-bane",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "EfdrBaYhCgHQgC5M",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Cloak of the Duck’s Feathers",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "EfdrBaYhCgHQgC5M",
+          "system": {
+            "description": "<p>As <em>@UUID[Compendium.arm5e-compendia.spells.Item.wKe40gyj3gFhpOzY]{Cloak of the Duck’s Feathers}</em> (@ArsBook[arm5-core.Ptbr1PTX6m8MpCnj#cloak-of-the-ducks-feathers p=124 alt=arm5-de.lQWuL6M2Zgrm6Odn#cloak-of-the-ducks-feathers title=\"Ars Magica Fifth Edition\"]{ArM5 , page 124} / @ArsBook[arm5-de.lQWuL6M2Zgrm6Odn#cloak-of-the-ducks-feathers p=324 alt=arm5-core.Ptbr1PTX6m8MpCnj#cloak-of-the-ducks-feathers title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 324}).</p><p>(Base 2, +2 Sun, +1 Touch; +1 2/day, +3 environmental trigger: sunrise/set)</p>",
+            "source": "MoH",
+            "page": 76,
+            "indexKey": "cloak-of-the-ducks-feathers",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger: sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Comfort the Weary Traveler",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "EfdrBaYhCgHQgC5M",
+          "system": {
+            "description": "<p>Warms the wearer, shielding him from winter’s harshest weather.</p>\n<p>Base 2, +2 Sun, +1 Touch; +1 2/day, +3 environmental trigger: sunrise/set)</p>",
+            "source": "MoH",
+            "page": 76,
+            "indexKey": "comfort-the-weary-traveler",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "Constant Effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "foul-weathers-bane",
+      "review": [
+        "Comfort the Weary Traveler: no base level printed"
+      ],
+      "line": 6235
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Ug882V0E5gqoCdR3"
+}

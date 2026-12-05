@@ -2,7 +2,65 @@
   "name": "Susceptibility To Infernal Power",
   "type": "flaw",
   "img": "systems/arm5e/assets/icons/VF/hermetic.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Infernal susceptibility",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.realms.infernal.susceptible",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "realmSusceptibility"
+          ],
+          "subtype": [
+            "infernal"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "r55p1SIWXpdTEZwS",
+      "origin": null,
+      "_key": "!items.effects!MQtEd50b1X4R44l5.r55p1SIWXpdTEZwS"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +72,7 @@
   "system": {
     "description": "<div class=\"el-p\"><p dir=\"auto\">You are especially vulnerable to the dark powers. Whenever you enter an area of Infernal influence, you must make a Stamina roll equal to or greater than the aura rating or become ill (–1 on all rolls). You get only half your normal Magic Resistance score against infernal effects, though if someone else's Parma Magica is protecting you, it counts normally.</p></div>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 146,
     "type": "hermetic",
     "impact": {
       "value": "minor"

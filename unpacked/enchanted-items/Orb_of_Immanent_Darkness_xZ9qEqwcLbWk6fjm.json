@@ -1,0 +1,139 @@
+{
+  "_id": "xZ9qEqwcLbWk6fjm",
+  "name": "Orb of Immanent Darkness",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Tolides’ talisman is a black obsidian orb. He has treasured the dark stone for as long as he can remember, mostly for its cool touch and the soothing of pain it seems to provide him. Still, it took him time and effort to collect enough knowledge and resources to undertake its attunement to the aspect of darkness.</p>\n<p>The orb is Tolides’ desperate attempt to counter the painful effect of his Susceptibility to Sunlight. His spell does not completely offset the effect of sunlight, but it at least softens some of the penalties he would suffer without this means of protection. While in possession of the item, Tolides can walk cloaked and hooded below the open daytime sky without suffering from loss of Fatigue. The murk created by the enchanted item does not spread further than the rim of his hood and sleeves, and looking around over a sunny landscape bathed in sunlight still causes him pain. Attentive bystanders see a deep, preternatural shadow under his hood, and with his obsidian eyes bereft of any reflection, there are no recognizable contours left under the black linen cloth.</p>\n<p>The Lab Total used for the instilled effect benefits from the +5 material bonus for darkness provided by obsidian, as well as from +2 for knowing <em>Gloom of the Evening</em>, a similar spell. Finally, the Lab Total gets +5 for the enchanter’s close connection to the talisman. It cost Tolides two pawns of vis to instill the effect, in addition to the four pawns required to open the item for enchantment.</p>",
+    "source": "MoH",
+    "page": 135,
+    "indexKey": "orb-of-immanent-darkness",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "VSDUeageHw8GyiH7",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Soothing Shadows",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "VSDUeageHw8GyiH7",
+          "system": {
+            "description": "<p>This item provides a constant effect.</p>\n<p>The intensity of light close to the head and upper part of the body of the person who carries the enchanted item is greatly reduced. It appears as if deep shadows are cast upon the bearer. A closer look will reveal an unnatural lack of light.</p><p>(Effect: Base 2, +1 Touch, +2 Sun, +1 Part; +3 environmental trigger, +1 2/day)</p>",
+            "source": "MoH",
+            "page": 135,
+            "indexKey": "soothing-shadows",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-orb-of-immanent-darkness",
+      "line": 10786
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!xZ9qEqwcLbWk6fjm"
+}

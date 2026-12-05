@@ -1,0 +1,139 @@
+{
+  "_id": "VxL5ha5p178cYGik",
+  "name": "Apollo’s Lyre",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Apollo’s Lyre was originally made to appease Conscientia’s discontented grogs, who kept complaining about the insufferable living conditions in the forgotten depths of a subterranean lab. A small brass lyre, decorated with strips of engraved cinnamon wood, Apollo’s Lyre can play a number of different melodies, songs, or compositions at the caster’s whim. Each string on the lyre, when plucked, plays a different tune. This Lab Text quickly became a popular trade item in Conscientia’s stock.</p>",
+    "source": "MoH",
+    "page": 31,
+    "indexKey": "apollos-lyre",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "jo3ZLVZv5THlgvhc",
+          "sizeMultiplier": "small",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Phantasmal Minstrels",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "jo3ZLVZv5THlgvhc",
+          "system": {
+            "description": "<p><em>Phantasmal Minstrels</em> produces a specific song or melody when activated. The song plays until the magus plucks the same string again, or another string to start a new song. This effect is enchanted multiple times into the lyre, once for each song the magus wishes to hear. Each song is triggered by plucking a different string.</p>\n<p>Conscientia’s effect requires a single pawn of vis to invest, allowing a greater variety of songs in a single lyre (eight for a wooden lyre, which counts as a large wooden object.)</p><p>(Base 1, +1 Conc, +1 tune, +2 3/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 31,
+            "indexKey": "phantasmal-minstrels",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "apollos-lyre",
+      "line": 2514
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!VxL5ha5p178cYGik"
+}

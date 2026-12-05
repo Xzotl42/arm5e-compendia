@@ -5,7 +5,7 @@
   "system": {
     "description": "<div class=\"el-p\"><p dir=\"auto\">Your natural body rhythms try to keep you sleeping until noon. You are at –1 on all rolls made between dawn and midday. Conversely, you have little difficulty staying up at night. Though you enjoy no special benefits in the dark, your companions may decide to saddle you with night guard duty on a regular basis to use your attributes to best effect.</p></div>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 139,
     "indexKey": "nocturnal",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -16,7 +16,368 @@
     "hidden": false,
     "tainted": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Nocturnal: ability -1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Tick these penalties on rolls made between dawn and midday."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "UoiE2aFccJZBp4g2",
+      "origin": null,
+      "_key": "!items.effects!kgoHo1PQgiZDz2jw.UoiE2aFccJZBp4g2"
+    },
+    {
+      "name": "Nocturnal: attack -1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "attack",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "attack"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Tick these penalties on rolls made between dawn and midday."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "MzehPDlIVVlaFVPe",
+      "origin": null,
+      "_key": "!items.effects!kgoHo1PQgiZDz2jw.MzehPDlIVVlaFVPe"
+    },
+    {
+      "name": "Nocturnal: defense -1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "defense",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "defense"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Tick these penalties on rolls made between dawn and midday."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "npyg9L6OQz5GDTXN",
+      "origin": null,
+      "_key": "!items.effects!kgoHo1PQgiZDz2jw.npyg9L6OQz5GDTXN"
+    },
+    {
+      "name": "Nocturnal: initiative -1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "init",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "init"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Tick these penalties on rolls made between dawn and midday."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "PyvbADyoVMVg2ikS",
+      "origin": null,
+      "_key": "!items.effects!kgoHo1PQgiZDz2jw.PyvbADyoVMVg2ikS"
+    },
+    {
+      "name": "Nocturnal: formulaic -1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "formulaicMagic",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "formulaicMagic"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Tick these penalties on rolls made between dawn and midday."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "rIY4SUuzALGm55jK",
+      "origin": null,
+      "_key": "!items.effects!kgoHo1PQgiZDz2jw.rIY4SUuzALGm55jK"
+    },
+    {
+      "name": "Nocturnal: spontaneous -1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "spontMagic",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "spontMagic"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Tick these penalties on rolls made between dawn and midday."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "X9x7SIgZvZggthaw",
+      "origin": null,
+      "_key": "!items.effects!kgoHo1PQgiZDz2jw.X9x7SIgZvZggthaw"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {

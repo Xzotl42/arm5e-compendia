@@ -1,0 +1,205 @@
+{
+  "_id": "pdmzUlUKFneez0U0",
+  "name": "The Master’s Chart",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Carles possesses an arcane connection to each ship in the fleet in the form of a carved miniature made from the wood of their frames. When these are individually placed onto this enchanted map, which is the triggering mechanism, the miniatures sail to their appropriate locations.</p>\n<p>Hilde knows of this map, and Matilda Page suspects, having found a recently cut section of Trinite’s keel. Hilde has a copy of the laboratory text for this device, which was commissioned from a magus of Verdi in the Roman Tribunal.</p>\n<p>The chart has two effects. The first finds the fleet through individual arcane connections to the vessels placed upon the chart. The second uses the information provided by the first to move these wooden tokens to their appropriate place on the chart.</p>\n<p>The large chart of wood and parchment has been opened with eight pawns of vis and the two enchantments currently use four of those pawns.</p>",
+    "source": "TtA",
+    "page": 29,
+    "indexKey": "the-masters-chart",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "JB4xjyk015sCzXWd",
+          "sizeMultiplier": "large",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Finding the Fleet",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "JB4xjyk015sCzXWd",
+          "system": {
+            "description": "<p>Provides information on the location of a target ship given an arcane connection to it.</p><p>(Effect: Base 2, +4 Arcane Connection; Modifications: +4 for 12/day)</p>",
+            "source": "TtA",
+            "page": 29,
+            "indexKey": "finding-the-fleet",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Mark the Fleet",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "JB4xjyk015sCzXWd",
+          "system": {
+            "description": "<p>Moves the token placed upon the chart to the location indicated by the Finding the Fleet effect.</p><p>(Effect: Base 3, +1 Touch; Modifications: +4 for 12/day, +3 triggered by Finding the Fleet)</p>",
+            "source": "TtA",
+            "page": 29,
+            "indexKey": "mark-the-fleet",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered by Finding the Fleet",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "the-masters-chart",
+      "line": 2167
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!pdmzUlUKFneez0U0"
+}

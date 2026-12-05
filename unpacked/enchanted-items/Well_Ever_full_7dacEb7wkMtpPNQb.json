@@ -1,0 +1,205 @@
+{
+  "_id": "7dacEb7wkMtpPNQb",
+  "name": "Well Ever-full",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This well is an invested item. It has two effects enchanted in it: one periodically fills the well with water from the sea, the other removes the salt from the water. As both effects are momentary, once the water has been affected it is no longer under a magical effect. The water is thus drinkable by characters with Magic Resistance. If there is a suitable river or lake near the covenant, then the well could source its water from there, without the need to remove the salt from the water. However, many naturally-occurring volcanoes are located on islands remote from sources of fresh water. River and lake sources can also be problematic as they may not be available year-round (through either evaporation or freezing), and may even dry up completely for years at a time.</p>\n<p>As the two effects require 6 and 3 pawns of vis respectively, the well must be opened for enchantment using at least 9 pawns of vis. A well (a huge item made of stone) takes 20 pawns of vis to open for enchantment (leaving room for extra effects to be invested if desired). It takes one season to open the well for enchantment, which requires a Magic Theory Score of 10.</p>",
+    "source": "HP",
+    "page": 23,
+    "indexKey": "well-ever-full",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "OK6hvFaKtcf6Kcxx",
+          "sizeMultiplier": "huge",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Fill the Well",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "OK6hvFaKtcf6Kcxx",
+          "system": {
+            "description": "<p>This effect is triggered every sunrise and sunset. It instantaneously fills the well with water from the sea (which must be within seven leagues).</p>\n<p>The effect requires an Arcane Connection to the sea. Any water which remains from the previous triggering of the effect is sufficient for this. However, if the well is ever completely drained of water, it must be primed with a cup of water from the sea. If the well ceases to work (for some reason) for more than a few months, then the well must also be refilled with a cup of water from the sea, as the Arcane Connection to the sea will have expired.</p>\n<p>The volume of water that is transported daily into the well is sufficient to supply the water needs of a covenant of several hundred people.</p>\n<p>Note that the water is only transported a distance of seven leagues, so for this to be effective the well must be located with seven leagues of the water source. A version of this effect, using the guideline one magnitude higher, would enable the water to be transported any distance.</p><p>(Base 20, +4 Arcane; +3 environmental trigger, +1 2 uses per day)</p>",
+            "source": "HP",
+            "page": 23,
+            "indexKey": "fill-the-well",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 20,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Cleanse the Undine’s Tears",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "OK6hvFaKtcf6Kcxx",
+          "system": {
+            "description": "<p>This effect eliminates the salt in the water in the well. This effect is triggered by the <em>Fill the Well</em> power, and is activated one round later.</p>\n<p>Note that the salinity of the water will not return once it has been removed. This is because salt is not part of the essential nature of water.</p><p>(Base 15, +1 Touch; +3 linked trigger, +1 2 uses per day)</p>",
+            "source": "HP",
+            "page": 24,
+            "indexKey": "cleanse-the-undines-tears",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "well-ever-full",
+      "line": 966
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!7dacEb7wkMtpPNQb"
+}

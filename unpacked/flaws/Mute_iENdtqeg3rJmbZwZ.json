@@ -2,7 +2,83 @@
   "name": "Mute",
   "type": "flaw",
   "img": "systems/arm5e/assets/icons/VF/generalFlaw.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Mute: -10 to spellcasting",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.stances.voice.loud",
+            "value": -10,
+            "priority": null,
+            "type": "override"
+          },
+          {
+            "key": "system.stances.voice.firm",
+            "value": -10,
+            "priority": null,
+            "type": "override"
+          },
+          {
+            "key": "system.stances.voice.quiet",
+            "value": -10,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "spellcasting",
+            "spellcasting",
+            "spellcasting"
+          ],
+          "subtype": [
+            "voiceLoud",
+            "voiceFirm",
+            "voiceQuiet"
+          ],
+          "option": [
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "EmhX7ctlrk12KUGR",
+      "origin": null,
+      "_key": "!items.effects!iENdtqeg3rJmbZwZ.EmhX7ctlrk12KUGR"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -12,9 +88,9 @@
     }
   },
   "system": {
-    "description": "<p>You cannot speak; perhaps your tongue was cut out. You probably use rudimentary hand gestures and grunts to communicate your needs. You can still understand languages perfectly well, and may learn to read and write if you have an appropriate Virtue. Note that magi with this Flaw get a –10 penalty to all spellcasting, although this may be offset by taking the Quiet Magic Virtue (page @@). A magus with this Flaw can be assumed to be able to make sounds, which are sufficient to allow normal use of the Voice Range.</p>",
+    "description": "<p>You cannot speak; perhaps your tongue was cut out. You probably use rudimentary hand gestures and grunts to communicate your needs. You can still understand languages perfectly well, and may learn to read and write if you have an appropriate Virtue. Note that magi with this Flaw get a –10 penalty to all spellcasting, although this may be offset by taking the @UUID[Compendium.arm5e-compendia.virtues.Item.0WY13kLD6k24OU0V]{Quiet Magic} Virtue (@ArsBook[arm5-de.e9SjR61mMcjuVanm#quiet-magic p=105 alt=arm5-core.lkuzYxfq6VF9SeS0#quiet-magic title=\"Ars Magica Definitive Edition\"]{page 105}). A magus with this Flaw can be assumed to be able to make sounds, which are sufficient to allow normal use of the Voice Range.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 138,
     "type": "general",
     "impact": {
       "value": "major"

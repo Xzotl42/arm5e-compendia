@@ -5,7 +5,7 @@
   "system": {
     "description": "<p>The character is weak of build and easily hurt when undertaking physical activities. He has a –3 penalty to his Soak score.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 131,
     "indexKey": "frail",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -17,7 +17,65 @@
     "tainted": false,
     "ownership": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Soak -3",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.traits.soak",
+            "value": -3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "vitals"
+          ],
+          "subtype": [
+            "soak"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "B5SC79b9AfGVFcYB",
+      "origin": null,
+      "_key": "!items.effects!Lyzn5HvlL2jBZ4VC.B5SC79b9AfGVFcYB"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {

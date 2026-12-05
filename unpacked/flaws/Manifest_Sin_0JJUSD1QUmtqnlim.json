@@ -5,7 +5,7 @@
   "system": {
     "description": "<p>A sin or crime this character has committed in the past stains his spirit and is manifest to those who can perceive things hidden to mortal senses. Characters with Second Sight, Sense Holiness &amp; Unholiness, or similar Supernatural Powers or Abilities perceive the sin through one or more senses.&nbsp;</p><p>The manifestation of the sin or crime should be chosen by you and the storyguide together, and should always be appropriate to the sin or crime in question. For instance, the perpetrator of a violent crime may appear to have blood on his hands, or be accompanied by the sobbing of his victim, while lustful sins may be seen to play across the sinner’s leering face.&nbsp;</p><p>In addition, the character suffer a –1 penalty to all social interaction rolls or totals as the intangible aura of their past sins affects those with whom they interact.&nbsp;</p><p>While his spirit is tainted and the manifestation will always be with him, he may spend a Faith Point, including Faith Points gained from taking Holy Communion and from relics, to banish the manifestation for Sun duration. While banished, the sin cannot be perceived and the social penalty is also suspended.&nbsp;</p><p>This Flaw originates from either the Divine or the Infernal Realm, as a mark of punishment, penitence, or temptation.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 136,
     "indexKey": "manifest-sin",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -17,7 +17,65 @@
     "tainted": false,
     "ownership": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "-1 social interaction rolls",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "3SYccviKGAc8i9d0",
+      "origin": null,
+      "_key": "!items.effects!0JJUSD1QUmtqnlim.3SYccviKGAc8i9d0"
+    }
+  ],
   "folder": "FxRILmyYavwmreBA",
   "flags": {},
   "_stats": {

@@ -1,0 +1,143 @@
+{
+  "_id": "4Gw4Ive3utFpb4Od",
+  "name": "Neptune’s Anchors",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This is a series of small weights attached to a long length of rope and dragged behind the <em>Paregro Mare.</em> Using a system akin to modern trawl fishing, Maris scours the seas for sources of magical power. When the <em>Paregro Mare</em> comes near one of these underwater sites, the rope pulls tight as the anchor points the way. With a successful Intelligence + Navigation roll against an Ease Factor of 9, the user can nail down the location of a discovered site with enough accuracy to make a dive.</p>\n<h4>Seek the Enchanted Waters</h4>\n<p>InVi 19<br>\nPen +0, Constant Effect<br>\nR: Vision, D: Sun, T: Ind<br>\nThis effect detects nearby vis sources.</p>\n<p>(Base 1, +4 Vision, +2 Sun, +1 2/day, +3 environmental trigger: sunrise/set)</p>",
+    "source": "MoH",
+    "page": 77,
+    "indexKey": "neptunes-anchors",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "RffYdUAlRaGFkMpj",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Guide the Seeker",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "RffYdUAlRaGFkMpj",
+          "system": {
+            "description": "<p>This effect pulls the rope towards the sensed vis, much like a magnet. The taut guide rope may be then followed to the source of the vis.</p><p>(Base 3; +3 linked trigger, +10 unlimited uses/day)</p>",
+            "source": "MoH",
+            "page": 77,
+            "indexKey": "guide-the-seeker",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "Constant Effect",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "neptunes-anchors",
+      "review": [
+        "Guide the Seeker: Base note's item modifiers (+10) ≠ fields (+13)",
+        "Seek the Enchanted Waters: not automated, text only (R/D/T or Arts not recognised)"
+      ],
+      "line": 6303
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!4Gw4Ive3utFpb4Od"
+}

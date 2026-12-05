@@ -2,7 +2,68 @@
   "name": "Magian Lineage -Minor",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/generalVirtue.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Aging rolls -1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.traits.aging",
+            "value": 1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "vitals"
+          ],
+          "subtype": [
+            "aging"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "disabled": "aging-bonus-adds-warping"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "10S1I8meC9WbD6ms",
+      "origin": null,
+      "_key": "!items.effects!vf7TxXuGzMO3xFNE.10S1I8meC9WbD6ms"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +75,7 @@
   "system": {
     "description": "<p>This Virtue makes the character a true blood descendent of the Median tribe of Magians, the original priestly caste of Persia. Many mobeds, the priests of Zoroastrianism, possess this Virtue, either Minor or Major, but it is not a requisite. More details about Mythic Zoroastrianism can be found in <em>The Cradle and the Crescent, </em>Chapter 5<em>.</em></p><p> </p><p><strong>Minor:</strong> Your character’s lineage is weak, although he or she is still ethnically Magian, and gains a strong constitution due to his purity. The character gains a –1 bonus to Aging rolls and a +3 bonus to resist the effects of disease. </p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 92,
     "type": "general",
     "impact": {
       "value": "minor"

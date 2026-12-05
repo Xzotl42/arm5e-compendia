@@ -1,0 +1,271 @@
+{
+  "_id": "ONKrkEAz7lGC7huH",
+  "name": "Bucephalos",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Marcus began to develop his talisman comparatively late in his career, since he has been obsessively pursuing his original research. It shares its name (meaning “oxfaced”) with Alexander the Great’s favorite horse. It is a wooden staff four feet long, which for the giant-sized Marcus is proportioned like a walking stick rather than a weapon. The shaft is made of linden wood and is wide — three inches in diameter. The staff’s head is a glossy chunk of magnetite carved into the shape of a bull’s head. The eyes of the bull are topaz. It was prepared for enchantment with 12 pawns of Vim vis (the highest single-cost part of the item is the tiny semi-precious stones), and has been attuned as a talisman. It currently has 3 effects occupying 9 pawns’ worth of space.</p>",
+    "source": "MoH",
+    "page": 86,
+    "indexKey": "bucephalos",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "TpceRb3ZYQlchdyH",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Mastering the Unruly Beast",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "TpceRb3ZYQlchdyH",
+          "system": {
+            "description": "<p>As the spell of the same name. The effect is triggered by pointing the bull-head at the creature and slowly lowering it.</p><p>(base 15, +1 Touch, +1 Sun; +8 Penetration)</p>",
+            "source": "MoH",
+            "page": 86,
+            "indexKey": "mastering-the-unruly-beast",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 16,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Punishment of Midas",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "TpceRb3ZYQlchdyH",
+          "system": {
+            "description": "<p>One limb of each target turns into that of a random animal. Roll two simple dice: one for the limb, and one for the animal.</p>\n<p><strong>Limb:</strong> 1 to 2 – Head; 3 to 6 – Arm (odd: left, even: right); 7 to 10 – Leg (odd: left, even: right)</p>\n<p><strong>Animal:</strong> 1 – goat; 2 – pig; 3 – hare; 4 – chicken; 4 – donkey; 5 – dog; 6 – lizard; 7 – toad; 8 – cow; 9 – rat; 10 – beetle.</p>\n<p>All limbs are re-scaled in size to match that of the replaced limb. Anything held in a transformed hand is dropped, and a transformed leg becomes inappropriate to the current footwear and may trip up the wearer. If the head is transformed, the target cannot speak but retains his intelligence. Up to 10 people can be simultaneously affected; if there are fewer than 10 individuals, then some targets may experience a change in more than one limb. The effect is triggered by pointing the bull-head at a group and making a circling gesture while speaking the command word. Marcus had only intended to cause changes in land animals, but his experimentation caused the anomalous result of a chicken.</p><p>(base 10, +2 Voice, +2 Sun, +2 Group)</p>",
+            "source": "MoH",
+            "page": 86,
+            "indexKey": "punishment-of-midas",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": true,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Return to the Earth",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "TpceRb3ZYQlchdyH",
+          "system": {
+            "description": "<p>A metal or stone object targeted by this effect is momentarily transformed into sand. This is sufficient to destroy most handheld weapons, as they become metal grains around the feet of the wielder. But if the object remains undisturbed, it is unaffected when it becomes metal again moments later. The effect can target any single object that can be carried in one hand, such as a sword. The effect is triggered by pointing the butt of the staff at the target in a short jabbing motion while speaking the command word.</p><p>(base 2, +2 Voice, +2 affect metal; +5 Penetration, +5 24/day)</p>",
+            "source": "MoH",
+            "page": 86,
+            "indexKey": "return-to-the-earth",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 10,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "talisman-bucephalos",
+      "line": 7041
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ONKrkEAz7lGC7huH"
+}

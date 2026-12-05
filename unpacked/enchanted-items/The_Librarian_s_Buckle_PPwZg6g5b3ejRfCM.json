@@ -1,0 +1,143 @@
+{
+  "_id": "PPwZg6g5b3ejRfCM",
+  "name": "The Librarian’s Buckle",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This enchanted buckle allows the wearer to move with freedom in any direction, even unsupported into the air. It was designed for and awarded to the librarian of a now-dissolved covenant and became a symbol of the office, passed down through generations of librarians. That covenant had a library built in a tall narrow tower, with the most valuable books and scrolls stored in a chamber near the roof that was inaccessible without using the buckle.</p>",
+    "source": "Gr",
+    "page": 126,
+    "indexKey": "the-librarians-buckle",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "FzsIOJ537jgDcwux",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Librarian’s Buckle",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "FzsIOJ537jgDcwux",
+          "system": {
+            "description": "<p>This enchanted buckle allows the wearer to move with freedom in any direction, even unsupported into the air. It was designed for and awarded to the librarian of a now-dissolved covenant and became a symbol of the office, passed down through generations of librarians. That covenant had a library built in a tall narrow tower, with the most valuable books and scrolls stored in a chamber near the roof that was inaccessible without using the buckle.</p><p>(Base 5, +1 Touch, +1 Concentration; +5 for 24 uses per day; +5 levels to allow the device to maintain concentration)</p>",
+            "source": "Gr",
+            "page": 126,
+            "indexKey": "the-librarians-buckle",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "zRmp76TN59XedCqL",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "grogs",
+      "anchor": "new-spell-the-librarians-buckle",
+      "review": [
+        "The Librarian’s Buckle: Base note's magnitudes (1) ≠ the 2 the level needs",
+        "The Librarian’s Buckle: Base note's item modifiers (+11) ≠ fields (+10)"
+      ],
+      "line": 4382
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!PPwZg6g5b3ejRfCM"
+}

@@ -1,0 +1,211 @@
+{
+  "_id": "g35s87sjtT0ghdXT",
+  "name": "A Crown for the Sovereign’s Host",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This gold crown rests atop the corpse’s head. It has three powers, <em>The Rising of the King</em>, <em>The Anointing of the King</em>, and <em>Perceive the Presence of Magic</em>.</p>\n<h4>The Rising of the King</h4>\n<p>ReCo(Me) 37<br>\nPen: 0, Constant effect<br>\nR: Touch, D: Sun, T: Ind<br>\nWhen activated, this spell-like effect causes the corpse to stand, using the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.S1TPGjIdFSL6Qc0F]{Animate the Slumbering Corpse}</em>. The effect’s default command is, “Stand up.”</p>\n<p>(Base 10, +1 Touch, +2 Day, +1 Mentem requisite; +1 frequency, +3 environmental trigger, +3 linking trigger)</p>\n<p>Required Lab Total: 1 season (74), 2 seasons (56), 3 seasons (50), 4 seasons (47)<br></p>\n<p>This effect costs 4 pawns of vis.</p>",
+    "source": "HP",
+    "page": 101,
+    "indexKey": "a-crown-for-the-sovereigns-host",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "H1FzjDPHpBw7fgPe",
+          "sizeMultiplier": "small",
+          "materialBase": "base10",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Anointing of the King",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "H1FzjDPHpBw7fgPe",
+          "system": {
+            "description": "<p>This effect casts <em>@UUID[Compendium.arm5e-compendia.spells.Item.hb5LsRVMXw2KyJRo]{Passing the Reins of Corpus}</em>, which allows the ghost to control the animated corpse.</p><p>(Base effect 25 (to affect a level 30 Corpus effect), +1 Touch; +1 2 uses/day, +3 linked trigger, +15 Penetration 30)</p>",
+            "source": "HP",
+            "page": 101,
+            "indexKey": "the-anointing-of-the-king",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 25,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 30,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Perceive the Presence of Magic",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "H1FzjDPHpBw7fgPe",
+          "system": {
+            "description": "<p>This spell detects if magic of the sixth magnitude or higher (level 30) has recently been cast in the targeted room. Its intent is to notice when the spell-like effect, <em>An Orb for the Spectral Sovereign</em>, is activated, at which point it will activate its two linked powers in the crown. There is a chance that it notices other spells. If so, it activates its linked powers and the corpse is again animated. Since the corpse is already animated, there is no visible effect.</p><p>(Base 3, +1 Touch, +2 Sun, +2 Room; +1 frequency, +3 environmental trigger)</p>",
+            "source": "HP",
+            "page": 102,
+            "indexKey": "perceive-the-presence-of-magic",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "a-crown-for-the-sovereigns-host",
+      "review": [
+        "The Anointing of the King: no base level printed",
+        "Perceive the Presence of Magic: Base note's magnitudes (6) ≠ the 5 the level needs",
+        "Perceive the Presence of Magic: Base note's item modifiers (+3) ≠ fields (+4)",
+        "The Rising of the King: not automated, text only (spell part 33 (level 37 − item 4) unreachable from base 10)"
+      ],
+      "line": 4577
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!g35s87sjtT0ghdXT"
+}

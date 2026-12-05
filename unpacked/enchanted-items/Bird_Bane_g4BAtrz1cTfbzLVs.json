@@ -1,0 +1,139 @@
+{
+  "_id": "g4BAtrz1cTfbzLVs",
+  "name": "Bird Bane",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This item is a tiny leather harness with bird feathers glued to it. When the harness is strapped onto a cat, the cat grows large, functional, feathered wings. After a diameter or so of total confusion, most cats quickly adapt and become adept flying hunters (use Athletics Ability for flying maneuvers).</p>\n<p>Convincing the cat to remain still while the harness is attached may be traumatic.</p>",
+    "source": "ML",
+    "page": 108,
+    "indexKey": "bird-bane",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "jGbngQFr8hj3WDle",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Bird Bane",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "jGbngQFr8hj3WDle",
+          "system": {
+            "description": "<p>This item is a tiny leather harness with bird feathers glued to it. When the harness is strapped onto a cat, the cat grows large, functional, feathered wings. After a diameter or so of total confusion, most cats quickly adapt and become adept flying hunters (use Athletics Ability for flying maneuvers).</p>\n<p>Convincing the cat to remain still while the harness is attached may be traumatic.</p><p>(Effect: Base 25, +1 Touch, +2 Sun; +1 uses, +3 sunset/sunrise trigger) (7 pawns)</p>",
+            "source": "ML",
+            "page": 108,
+            "indexKey": "bird-bane",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 25,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "sunset/sunrise trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "SIy6h0tnN6hNz429",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "mythic-locations",
+      "anchor": "bird-bane",
+      "line": 4991
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!g4BAtrz1cTfbzLVs"
+}

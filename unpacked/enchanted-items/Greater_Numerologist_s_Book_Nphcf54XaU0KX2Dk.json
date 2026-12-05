@@ -1,0 +1,142 @@
+{
+  "_id": "Nphcf54XaU0KX2Dk",
+  "name": "Greater Numerologist’s Book",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This heavy book brings together copies of <em>De Astrologia</em> (a work on astrology containing the Chaldean Observations), <em>Parapegma</em> (forecasts of the risings and settings of the stars), and <em>Pros Thrasydaion</em> (a mathematical work concerning conics and circles and their intersections). This unique collection of works, kept alive by the Cononites, serves as a focus for both Numerological and Astrological spell casting.</p>\n<p>Petalichus has enchanted several copies of this volume, including his own, with <em>@UUID[Compendium.arm5e-compendia.spells.Item.zJoQY39UyO40ciGV]{Sense the Hour}</em> as per @ArsBook[the-mysteries-revised.BoYV3m1ohhuuNzLD#sense-the-hour p=51 title=\"The Mysteries (Revised Edition)\"]{The Mysteries Revised Edition , page 51}. In addition, his own volume contains the following enchantments:</p>\n<h4>The Worldly Halysis</h4>\n<p>InTe 10<br>\nR: Arc, D: Mom, T: Ind<br>\nPen: +0, 3/Day<br>\nThis effect informs the caster of the exact distance, expressed in paces, from his current location to the location described by the Arcane Connection.</p>\n<p>This effect combines well with other spells using the Arcane Line Range, Arcane Circle Target and Arcane Ring Duration (all granted by the Hermetic Geometry Mystery Virtue) as it reduces the time the caster needs to spend calculating the distance between the caster and the target. Using this effect reduces the Distance Level (see @ArsBook[the-mysteries-revised.rv3EYy0WCszugIcj#distance-level p=95 title=\"The Mysteries (Revised Edition)\"]{The Mysteries Revised Edition , page 95}) between the caster and his target by 3. So a target at Distance Level 8 (180 – 225 paces) can be targeted as though he were at Distance Level 5 (75 – 105 paces).</p>\n<p>Although the effect provides an accurate number of paces between caster and target, this number must still be included in the caster’s calculations for remote spell-casting, hence the reduction in the Distance Level rather than an outright negation of it.</p>\n<p>The effect is named for the Halysis, an ancient Greek measuring chain used by mathematicians and engineers to ensure measurements were constant and correct.</p>\n<p>(base 2, +4 Arcane Connection; +2 3/day)</p>",
+    "source": "MoH",
+    "page": 104,
+    "indexKey": "greater-numerologists-book",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "t35zvmvmw3rmZgWd",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Bodily Halysis",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "t35zvmvmw3rmZgWd",
+          "system": {
+            "description": "<p>As <em>The Worldly Halysis</em> except that this effect operates through the form of Corpus and informs the caster of the exact number of paces between the caster and the target described by the Arcane Connection.</p><p>(base 3, +4 Arcane Connection; +2 3/day, +15 penetration)</p>",
+            "source": "MoH",
+            "page": 105,
+            "indexKey": "the-bodily-halysis",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 30,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "greater-numerologists-book",
+      "review": [
+        "The Worldly Halysis: not automated, text only (spell part 8 (level 10 − item 2) unreachable from base 2)"
+      ],
+      "line": 8438
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Nphcf54XaU0KX2Dk"
+}

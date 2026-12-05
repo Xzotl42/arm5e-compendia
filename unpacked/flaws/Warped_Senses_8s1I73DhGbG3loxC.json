@@ -3,9 +3,9 @@
   "type": "flaw",
   "img": "systems/arm5e/assets/icons/VF/generalFlaw.svg",
   "system": {
-    "description": "<div class=\"el-p\"><p dir=\"auto\">The character has become overly sensitive to environmental conditions, which affects his behavior in certain uncommon circumstances. Some examples include:</p></div><div class=\"el-p\"><p dir=\"auto\"><strong>Sensitive (Sense):</strong> One of your senses is so sensitive that it is overwhelmed under circumstances that others find normal. If it is sight, normal daylight dazzles you. If it is hearing, sounds above normal speaking volume hurt your ears. If it is taste, only bland food is tolerable. If it is smell, strong odors, good or bad, are nauseating. You suffer a –2 penalty on all activities under relevant circumstances. (It is inadvisable to combine Sensitive Sight with Keen Vision, and Sensitive Hearing with Sharp Ears, and these are incompatible with Blind and Deaf, respectively.)</p></div><div class=\"el-p\"><p dir=\"auto\"><strong>Weak (Sense):</strong> One of your senses is so weak that it is useless under circumstances that others find normal. If it is sight, you can only see well in good illumination (e.g. broad daylight). If it is hearing, you can only hear sounds above normal speaking volume. If taste, only highly flavored food is palatable. If smell, you can only detect strong odors. You suffer a –2 penalty on all activities under relevant circumstances. (Weak Sight is incompatible with Sensitive Sight, Keen Vision, and Blind and you cannot take Weak Hearing with Sensitive Hearing, Sharp Ears, or Deaf.)</p></div><div class=\"el-p\"><p dir=\"auto\"><strong>Sensitive to Cold:</strong> You function normally at temperatures considerably above the norm for your part of the world. You lose 1 Fatigue level for every hour you spend in an environment two steps or more below your accustomed conditions on the Environmental Temperatures chart (see sidebar). Your responses to heat are reduced in intensity by 2 (page @@).</p></div><div class=\"el-p\"><p dir=\"auto\"><strong>Sensitive to Heat:</strong> You function normally at temperatures considerably below the norm for your part of the world. You lose 1 Fatigue level for every hour you spend in an environment two steps or more above your habituated conditions on the Environmental Temperatures chart (see page @@). Your response to ice is reduced in intensity to 0 (page @@).</p></div><div class=\"el-p\"><p dir=\"auto\">This is a common Flaw for characters who become Warped by a strong magic environment.</p></div>",
+    "description": "<div class=\"el-p\"><p dir=\"auto\">The character has become overly sensitive to environmental conditions, which affects his behavior in certain uncommon circumstances. Some examples include:</p></div><div class=\"el-p\"><p dir=\"auto\"><strong>Sensitive (Sense):</strong> One of your senses is so sensitive that it is overwhelmed under circumstances that others find normal. If it is sight, normal daylight dazzles you. If it is hearing, sounds above normal speaking volume hurt your ears. If it is taste, only bland food is tolerable. If it is smell, strong odors, good or bad, are nauseating. You suffer a –2 penalty on all activities under relevant circumstances. (It is inadvisable to combine Sensitive Sight with Keen Vision, and Sensitive Hearing with Sharp Ears, and these are incompatible with Blind and Deaf, respectively.)</p></div><div class=\"el-p\"><p dir=\"auto\"><strong>Weak (Sense):</strong> One of your senses is so weak that it is useless under circumstances that others find normal. If it is sight, you can only see well in good illumination (e.g. broad daylight). If it is hearing, you can only hear sounds above normal speaking volume. If taste, only highly flavored food is palatable. If smell, you can only detect strong odors. You suffer a –2 penalty on all activities under relevant circumstances. (Weak Sight is incompatible with Sensitive Sight, Keen Vision, and Blind and you cannot take Weak Hearing with Sensitive Hearing, Sharp Ears, or Deaf.)</p></div><div class=\"el-p\"><p dir=\"auto\"><strong>Sensitive to Cold:</strong> You function normally at temperatures considerably above the norm for your part of the world. You lose 1 Fatigue level for every hour you spend in an environment two steps or more below your accustomed conditions on the Environmental Temperatures chart (see sidebar). Your responses to heat are reduced in intensity by 2 (@ArsBook[arm5-de.Rb6f6icKIJ1UgNf4#deprivation p=407 alt=arm5-core.AVbAMraMNN3i6H3R#deprivation title=\"Ars Magica Definitive Edition\"]{page 407}).</p></div><div class=\"el-p\"><p dir=\"auto\"><strong>Sensitive to Heat:</strong> You function normally at temperatures considerably below the norm for your part of the world. You lose 1 Fatigue level for every hour you spend in an environment two steps or more above your habituated conditions on the Environmental Temperatures chart (see @ArsBook[arm5-de.ZdmKVo5aptlcdnq7#environmental-temperatures p=152 title=\"Ars Magica Definitive Edition\"]{page 152}). Your response to ice is reduced in intensity to 0 (@ArsBook[arm5-de.Rb6f6icKIJ1UgNf4#deprivation p=407 alt=arm5-core.AVbAMraMNN3i6H3R#deprivation title=\"Ars Magica Definitive Edition\"]{page 407}).</p></div><div class=\"el-p\"><p dir=\"auto\">This is a common Flaw for characters who become Warped by a strong magic environment.</p></div>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 151,
     "indexKey": "warped-senses",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -16,7 +16,68 @@
     "hidden": false,
     "tainted": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "-2 in relevant circumstances",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -2,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Note which sense or temperature you are sensitive to; the -2 applies to the Sensitive/Weak (Sense) variants only."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "iBqirCtzxXgeOUKv",
+      "origin": null,
+      "_key": "!items.effects!8s1I73DhGbG3loxC.iBqirCtzxXgeOUKv"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {

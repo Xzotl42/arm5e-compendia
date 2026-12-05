@@ -1,0 +1,103 @@
+{
+  "_id": "UhV9oHApUTJHHcBE",
+  "name": "Transformed (Being)",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/supernatural.svg",
+  "system": {
+    "description": "<p>The character has been transformed by the power of Magic, losing his mundane nature and changing into a supernatural being — see the Special Virtues Magic Animal, Magic Human, Magic Spirit, or Magic Thing, above, for examples of how Magic changes a character.</p>\n<p>Initially the character has a Might Score of 0 and no Magic Qualities, though the player may take a number of Magic Inferiorities equal to his maximum allotment of Flaws during this transformation — three points for a grog character, and ten for a magus or companion — and gaining a corresponding number of Magic Qualities. The magic character also gains an Essential Trait at +3 that describes the character’s origin or true form, what the character is at a fundamental level. This should be related to the Form of the character’s Might in some way.</p>\n<p>Characters with a Might Score associated with any realm of power other than Magic cannot take this Virtue. If the character has Supernatural Virtues or Flaws associated with other realms, these are also affected by the transformation. Generally, divine powers are lost, faerie powers become magic ones, and infernal powers become magic but tainted with evil (see <em>Realms of Power: The Infernal</em> for more information about tainted powers). For example, a character’s Strong Faerie Blood might become a Greater Power, infernal Entrancement would become magical but would be infernally tainted, and True Faith would be gone forever.</p>",
+    "source": "RoP:M",
+    "page": 47,
+    "type": "supernatural",
+    "impact": {
+      "value": "major"
+    },
+    "indexKey": "transformed-being",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "Magic aligned",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.realms.magic.aligned",
+            "value": true,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "realm"
+          ],
+          "subtype": [
+            "magic"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "IqFephmZ3NObMNNO",
+      "origin": null,
+      "_key": "!items.effects!UhV9oHApUTJHHcBE.IqFephmZ3NObMNNO"
+    }
+  ],
+  "folder": "0OQRzSgdRuhLkPDf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "rop-magic",
+      "anchor": "transformed-being"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!UhV9oHApUTJHHcBE"
+}

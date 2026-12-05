@@ -57,6 +57,7 @@
         "flaws",
         "spells",
         "equipment",
+        "enchanted-items",
         "creatures",
         "npcs",
         "covenants",
@@ -246,6 +247,18 @@
       "name": "equipment",
       "label": "Equipment",
       "path": "packs/equipment.db",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "arm5e",
+      "flags": {}
+    },
+    {
+      "name": "enchanted-items",
+      "label": "Enchanted Items",
+      "path": "packs/enchanted-items.db",
       "type": "Item",
       "ownership": {
         "PLAYER": "OBSERVER",

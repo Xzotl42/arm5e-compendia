@@ -1,0 +1,94 @@
+{
+  "_id": "S7Q9WNaAvjg0rz2d",
+  "name": "Call to Arms",
+  "type": "spell",
+  "img": "systems/arm5e/assets/magic/me.png",
+  "system": {
+    "technique": {
+      "value": "re"
+    },
+    "form": {
+      "value": "me"
+    },
+    "baseLevel": 4,
+    "range": {
+      "value": "arc"
+    },
+    "duration": {
+      "value": "event"
+    },
+    "target": {
+      "value": "room"
+    },
+    "complexity": 1,
+    "ritual": true,
+    "technique-req": {
+      "cr": false,
+      "in": true,
+      "mu": false,
+      "pe": false,
+      "re": false
+    },
+    "form-req": {
+      "an": false,
+      "aq": false,
+      "au": false,
+      "co": true,
+      "he": false,
+      "ig": false,
+      "im": false,
+      "me": false,
+      "te": false,
+      "vi": false
+    },
+    "description": "<p>Special: Requires ability to use Event duration<br>\nThis Ritual wakes all of the grogs (or any other predefined group) in one room of the covenant if the condition described at the time of casting occurs within the walls of the covenant.</p><p>(Base 4, +4 Arcane Connection, +1 Event [Mom], +2 Room)</p>",
+    "source": "AnM",
+    "page": 44,
+    "indexKey": "call-to-arms",
+    "targetSize": 0,
+    "enhancingRequisite": 0,
+    "general": false,
+    "levelOffset": 0,
+    "baseEffectDescription": "",
+    "applyFocus": false,
+    "bonus": 0,
+    "bonusDesc": "",
+    "xp": 0,
+    "masteryAbilities": "",
+    "level": 35
+  },
+  "effects": [],
+  "folder": "1pvsnakh22Vd3qoP",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "ancient-magic",
+      "anchor": "call-to-arms",
+      "revisedBy": {
+        "book": "the-grand-grimoire-of-hermetic-spells",
+        "page": "182",
+        "anchor": "call-to-arms"
+      },
+      "revisedFields": [
+        "baseLine",
+        "description"
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!S7Q9WNaAvjg0rz2d"
+}

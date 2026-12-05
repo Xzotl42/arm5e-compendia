@@ -2,7 +2,68 @@
   "name": "Troupe Upbringing",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/generalVirtue.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Troupe upbringing +2",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.athletics.bonus",
+            "value": 2,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "bonusGeneralAbility"
+          ],
+          "subtype": [
+            "athletics"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Change to the Abilities in your selected area (e.g. Athletics for tumbling, Thrown Weapon for knife throwing); add a +2 change for each."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "ZG5tuKkinmUM3nxA",
+      "origin": null,
+      "_key": "!items.effects!9vt8UaeytpS9Sk5m.ZG5tuKkinmUM3nxA"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +75,7 @@
   "system": {
     "description": "<p>You were raised among a group of entertainers, spending much of your childhood traveling from town to town. Rolls involving Abilities in a selected area (which you should have approved by the storyguide) receive a +2 modifier. Examples might include tumbling and acrobatics, knife throwing and juggling, or storytelling and acting.</p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 113,
     "type": "general",
     "impact": {
       "value": "minor"

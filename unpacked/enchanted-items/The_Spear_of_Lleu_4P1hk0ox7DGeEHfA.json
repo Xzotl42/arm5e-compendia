@@ -1,0 +1,205 @@
+{
+  "_id": "4P1hk0ox7DGeEHfA",
+  "name": "The Spear of Lleu",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>With his advancing years, Yestin became less trusting of his brothers across the Order and took to employing a bodyguard to whom he entrusted this spear. He commissioned the Spear of Lleu from a Verditius working on the Isle of Oxney, a man rumored to have visited the forge of Wayland Smith himself.</p>",
+    "source": "MoH",
+    "page": 143,
+    "indexKey": "the-spear-of-lleu",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "dBeHbkhseIzZmQ0T",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Neither Rock nor Steel",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "dBeHbkhseIzZmQ0T",
+          "system": {
+            "description": "<p>This Perdo Terram effect is able to destroy rock or metal on contact, and is what gives the weapon its name. According to legend, Lleu Llaw Gyffes, seeking revenge on Gronw Pebr for attempting to kill him with a spear, allowed Gronw to hold a great rock between him and Lleu’s spear. But so hard did Lleu throw his spear that it tore through the rock and killed Gronw where he stood.</p>\n<p>The effect is triggered by being plunged into metal armor. The target armor is instantly weakened, rusting and fracturing in the blink of an eye, and the spear pierces the armor and ignores its contribution to Soak. Against subsequent attacks, the armor has its Soak bonus reduced to half.</p>\n<p>The Target for this spell is Part, allowing it to affect a quantity of material equivalent to Individual, even where the whole is larger than a standard Individual — a great giant’s stone armor for instance.</p><p>(Base 3, +1 Touch, +1 Part, +2 Base Metal; +11 Penetration)</p>",
+            "source": "MoH",
+            "page": 143,
+            "indexKey": "neither-rock-nor-steel",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 22,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Telling Blow",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "dBeHbkhseIzZmQ0T",
+          "system": {
+            "description": "<p>Also enchanted into the Spear of Lleu, this effect inflicts a Heavy Wound on a human or humanoid target of up to Size +1. It is triggered when the blade comes into contact with a target and the haft is twisted in the wielder’s hands. The blade does not have to draw blood, meaning that great care must be taken when carrying this weapon.</p><p>(base 15, +1 Touch; +3 6/day, +11 Penetration)</p>",
+            "source": "MoH",
+            "page": 143,
+            "indexKey": "the-telling-blow",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 22,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "the-spear-of-lleu",
+      "line": 11412
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!4P1hk0ox7DGeEHfA"
+}

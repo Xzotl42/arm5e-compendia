@@ -1,0 +1,142 @@
+{
+  "_id": "Tz7qTD0F8iGP9X60",
+  "name": "Clasp of the Ambassador",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A clasp for a cloak made from silver with a violet amethyst mounted so that it can be rotated. It is an invested device prepared with 15 pawns of vis as only the amethyst was enchanted, and the following effects take up 6 pawns of space. It was created by Tacitus of Tremere in the 870s as the badge of office for the Seat of the Ambassador — a title coined by himself in order to inflate his importance on the ruling council of Collem Leonis. Its cost is 22 Build Points.</p>\n<h4>Aura of Beguiling Appearance</h4>\n<p>MuIm 15<br>\nPen 0, 12/day<br>\nR: Touch, D: Sun, T: Ind<br>\nA variant of the spell Aura of Ennobled Presence, which causes the target to appear more friendly, conciliatory, and credible. The character gets +3 on rolls to win trust and make friends, but still suffers any effects of The Gift. This spell was first mentioned in Houses of Hermes: Societates, @ArsBook[through-the-aegis-developed-covenants.XzWQEbtDnq0e3hfy#laboratory-texts-2 p=96 title=\"Through the Aegis: Developed Covenants\"]{page 96}. It is activated by turning the amethyst clockwise in the silver housing.</p>\n<p>(Effect: Base 3, +1 Touch, +2 Sun; Modifications +5 uses/day)</p>",
+    "source": "TtA",
+    "page": 151,
+    "indexKey": "clasp-of-the-ambassador",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "pfzRGhK2ajAOFOCQ",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Aura of Equality",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "pfzRGhK2ajAOFOCQ",
+          "system": {
+            "description": "<p>A variant of the spell Aura of Rightful Authority (@ArsBook[arm5-core.LLoHiduufEgLz9el#aura-of-rightful-authority p=151 alt=arm5-de.u5aucT87GJzP9pXd#aura-of-rightful-authority title=\"Ars Magica Fifth Edition\"]{ArM5 , page 151} / @ArsBook[arm5-de.u5aucT87GJzP9pXd#aura-of-rightful-authority p=357 alt=arm5-core.LLoHiduufEgLz9el#aura-of-rightful-authority title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 357}), causing the target to accept the caster as an equal. This defuses a situation where the target is of higher rank and makes him open to negotiation. Tacitus of Tremere preferred this version as it is less risky compared to forcing orders on high-standing mundanes. His notes on the item also remark that the Penetration is sufficient to affect an archbishop with his Commanding Presence power (Realms of Power: The Divine, @ArsBook[through-the-aegis-developed-covenants.XdSMkMcriUAOarFL#lexora-of-house-bjornaer p=42 title=\"Through the Aegis: Developed Covenants\"]{page 42–43}) while inside a cathedral, where the Dominion protects him even further. Activated by looking the target in the eye, bowing slightly and speaking the words “Greetings my equal”.</p><p>(Effect: Base 5, +1 Eye, +2 Sun; Modifications +4 uses/day; +16 Penetration)</p>",
+            "source": "TtA",
+            "page": 151,
+            "indexKey": "aura-of-equality",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "eye"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 32,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "clasp-of-the-ambassador",
+      "review": [
+        "Aura of Beguiling Appearance: not automated, text only (spell part 11 (level 15 − item 4) unreachable from base 3)"
+      ],
+      "line": 11246
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Tz7qTD0F8iGP9X60"
+}

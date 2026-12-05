@@ -2,7 +2,128 @@
   "name": "Special Circumstances",
   "type": "virtue",
   "img": "systems/arm5e/assets/icons/VF/hermetic.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Special circumstances: formulaic +3",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "formulaicMagic",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "formulaicMagic"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Note your special circumstance; tick these bonuses when casting under it."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "JImdFQaRmOj9grXr",
+      "origin": null,
+      "_key": "!items.effects!KYiLEUHrDZLG2fRx.JImdFQaRmOj9grXr"
+    },
+    {
+      "name": "Special circumstances: spontaneous +3",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "spontMagic",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "spontMagic"
+          ],
+          "option": [
+            null
+          ]
+        },
+        "arm5e-books": {
+          "choice": "Note your special circumstance; tick these bonuses when casting under it."
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "W9ngg2bo7E2LwTE7",
+      "origin": null,
+      "_key": "!items.effects!KYiLEUHrDZLG2fRx.W9ngg2bo7E2LwTE7"
+    }
+  ],
   "flags": {
     "core": {},
     "cf": {
@@ -14,7 +135,7 @@
   "system": {
     "description": "<p>You are able to perform magic better in certain uncommon situations (such as during a storm or while touching the target), gaining a +3 bonus to your Casting Scores and Magic Resistance. (A character only gains a bonus to Magic Resistance if she has Magic Resistance from another source.) You may take this Virtue more than once, but you only gain a +3 bonus even if more than one set of circumstances applies.</p><p> </p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 109,
     "type": "hermetic",
     "impact": {
       "value": "minor"

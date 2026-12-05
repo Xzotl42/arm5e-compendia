@@ -1,0 +1,139 @@
+{
+  "_id": "WrfZhQrK8KXvnRwx",
+  "name": "The Magical Astrolabe",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>When used against an active magical effect, the astrolabe allows the user to determine the horizontal and vertical directions of the magic’s origins. It cannot provide distance information.</p>\n<p>The device is used to locate the source of the sound of the Bell of Summoning. When used in conjunction with charts, this provides a confident view on where the bell is.</p>\n<p>Each ship in the fleet is issued with one of these devices.</p>",
+    "source": "TtA",
+    "page": 30,
+    "indexKey": "the-magical-astrolabe",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 6,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "gcqxOaNVbEtlcnZs",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Magical Astrolabe",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "gcqxOaNVbEtlcnZs",
+          "system": {
+            "description": "<p>When used against an active magical effect, the astrolabe allows the user to determine the horizontal and vertical directions of the magic’s origins. It cannot provide distance information.</p>\n<p>The device is used to locate the source of the sound of the Bell of Summoning. When used in conjunction with charts, this provides a confident view on where the bell is.</p>\n<p>Each ship in the fleet is issued with one of these devices.</p><p>(Effect: Base 10, +1 Touch, +3 for increased information; Modifications +10 unlimited use)</p>",
+            "source": "TtA",
+            "page": 30,
+            "indexKey": "the-magical-astrolabe",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "the-magical-astrolabe",
+      "line": 2216
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!WrfZhQrK8KXvnRwx"
+}

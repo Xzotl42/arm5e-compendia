@@ -1,0 +1,208 @@
+{
+  "_id": "mFqd4LFVqJyOIZPs",
+  "name": "The Hermetic Speculum",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>A sphere of rock crystal filled with flaws, creating many mirror-like surfaces within the body of the crystal. A small crystal is traditionally mounted on a chain worn at the belt; for an enchanted device this chain is often made of silver. Larger crystal spheres are too unwieldy to carry like this, and are instead provided with a stand on which they sit; these stands can be made of orangewood, which provides a +5 bonus to sight-related effects (<em>Houses of Hermes: Mystery Cults</em>, @ArsBook[hoh-mystery-cults.vhnOP6GAVn24j5T5 p=137 title=\"Houses of Hermes: Mystery Cults\"]{page 137}). Because flawed rock crystal is enchanted as hard stone, a chainborn crystal would be a small object prepared with eight pawns of vis, and a free standing Speculum is a medium object needing twelve pawns of vis. Five of these pawns have been used up.</p>",
+    "source": "TME",
+    "page": 95,
+    "indexKey": "the-hermetic-speculum",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "XLjeto0rhZzwDVDH",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base12",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Summoning the Image of the Distant",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "XLjeto0rhZzwDVDH",
+          "system": {
+            "description": "<p>The wielder of the device can see and hear the individual to whom she has an Arcane Connection, provided he has no Magic Resistance. The images are divorced from any surroundings or other beings in the vicinity.</p>\n<p>The effect is normally triggered by rubbing the item with the thumb or palm while holding an Arcane Connection to the person to be viewed. The images appear in the mirror-like flaws in the crystal.</p><p>(Base 2, +4 Arc, +1 Conc; +2 3/day)</p>",
+            "source": "TME",
+            "page": 95,
+            "indexKey": "summoning-the-image-of-the-distant",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 2,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "2",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "The Scrier Spied",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "XLjeto0rhZzwDVDH",
+          "system": {
+            "description": "<p>This spell operates like <em>@UUID[Compendium.arm5e-compendia.spells.Item.MY6SOaYx8Um3gRu6]{The Invisible Eye Revealed}</em> (@ArsBook[arm5-core.kWrf0D19Eiy28QJ4#the-invisible-eye-revealed p=158 alt=arm5-de.zOocOc1bWoGQbX9H#the-invisible-eye-revealed title=\"Ars Magica Fifth Edition\"]{ArM5 , page 157} / @ArsBook[arm5-de.zOocOc1bWoGQbX9H#the-invisible-eye-revealed p=366 alt=arm5-core.kWrf0D19Eiy28QJ4#the-invisible-eye-revealed title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 366}): the Speculum responds whenever a spell of 30th level or lower is used to spy on whoever is carrying it. Note that this spell can detect the presence of scrying spells that have failed to Penetrate its bearer’s Magic Resistance because it can “smell” such spells within a three pace radius of its location. A detected scrying spell is signaled by a soft golden light filling the crystal; this is a cosmetic effect indicating that the power has been triggered.</p><p>(Base effect, +1 to increase Duration from Conc to Sun, +1 to increase Target to Smell; +1 2/day; +3 environmental trigger)</p>",
+            "source": "TME",
+            "page": 95,
+            "indexKey": "the-scrier-spied",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "smell"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "example-device-the-hermetic-speculum",
+      "review": [
+        "The Scrier Spied: no base level printed"
+      ],
+      "line": 3781
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!mFqd4LFVqJyOIZPs"
+}

@@ -1,0 +1,211 @@
+{
+  "_id": "gXLY9gdSgdoombcY",
+  "name": "Laboratory of Ranulf",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Ranulf opened the wooden room that serves as his laboratory as an invested device. The room is opened as a compound device with only the highest vis capacity component (the limestone fireplace) instilled with vis. The room was opened with twelve pawns of vis. Seven of these twelve pawns are filled with enchantments. The room has three effects invested in it.</p>\n<p>With reference to the laboratory personalization rules in @ArsBook[covenants.qVY21dCbiwrf28rA p=109 title=\"Covenants\"]{Covenants , pages 113} and 115, this item provides the Excessive Heating, Excessive Lighting, and Lesser Feature (Ignem specialization) Virtues to Ranulf’s laboratory without any modifications to the laboratory’s Upkeep or Safety values. While this item was being integrated into his laboratory, Ranulf’s laboratory acquired the Highly Organized Virtue, as well.</p>\n<h4>Eyes of the Acolyte</h4>\n<p>InIg 19<br>\nPen +0, constant effect<br>\nR: Touch, D: Constant, T: Room<br>\nThis effect detects any fires in the laboratory larger than a lantern flame that are not in the fireplace or the product of the <em>Facade of Pentecost</em> power.</p>\n<p>(Effect: Base 2, +2 Sun; Modifications +1 level 2 uses per day +3 levels environmental trigger)</p>",
+    "source": "MoH",
+    "page": 114,
+    "indexKey": "laboratory-of-ranulf",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "gmlL7rdFa5OS8Wqw",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Laboratory That Has Learned from Experience",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "gmlL7rdFa5OS8Wqw",
+          "system": {
+            "description": "<p>This effect is triggered by the <em>Eyes of the Acolyte</em> power. The Laboratory of Ranulf automatically extinguishes any fires that are detected by <em>Eyes of the Acolyte</em>. This effect is only capable of extinguishing fires that do +20 damage or less per round. This power can act to dispel Creo Ignem spells with Durations longer than Momentary, such as <em>@UUID[Compendium.arm5e-compendia.spells.Item.RZpwLTFd5dkSHLU8]{Coat of Flame}</em>, but it is not sufficiently quick to counter a spell as it is being cast. On those occasions where Ranulf desires to have fires in his laboratory that are larger than a lantern flame, not in the fireplace, or not the product of the <em>Facade of Pentecost</em> power, he exhausts the 24 daily uses of this effect.</p><p>(Effect: Base 4, Special (based on Touch) +2, +3 more intense fires; Modifications +5 levels 24 uses per day +3 levels linked trigger)</p>",
+            "source": "MoH",
+            "page": 114,
+            "indexKey": "laboratory-that-has-learned-from-experience",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "special"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 5,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Facade of Pentecost",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "gmlL7rdFa5OS8Wqw",
+          "system": {
+            "description": "<p>This effect calls into being up to ten flames that may appear at any specified point within the laboratory, even floating unsupported in mid-air. These flames burn without fuel until they are dismissed by the user or until sunrise/sunset. The flames move under the control of the user and can be used to flawlessly burn intricate patterns into objects, or to illuminate the laboratory in a myriad of ways. In theory, these flames could be used to defend the laboratory, with each flame doing +10 damage per round to a target. Ranulf has never had the need to defend his laboratory in this manner (although during the design of the item he did consider adding a linked trigger to an Intellego Animal effect so that any vermin intruding into the room would be automatically dispatched).</p><p>(Effect: Base 10, Special (based on Touch) +2, +1 Rego requisite, +1 concentration, +2 group; Modifications +5 levels item maintains concentration, +6 levels 50/day)</p>",
+            "source": "MoH",
+            "page": 114,
+            "indexKey": "facade-of-pentecost",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": true
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "special"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "6",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "laboratory-of-ranulf",
+      "review": [
+        "Laboratory That Has Learned from Experience: Base note's item modifiers (+5) ≠ fields (+8)",
+        "Facade of Pentecost: Base note's magnitudes (5) ≠ the 6 the level needs",
+        "Facade of Pentecost: Base note's item modifiers (+12) ≠ fields (+11)",
+        "Eyes of the Acolyte: not automated, text only (R/D/T or Arts not recognised)"
+      ],
+      "line": 9097
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!gXLY9gdSgdoombcY"
+}

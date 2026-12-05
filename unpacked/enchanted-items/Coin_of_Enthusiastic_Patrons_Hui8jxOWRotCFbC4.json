@@ -1,0 +1,139 @@
+{
+  "_id": "Hui8jxOWRotCFbC4",
+  "name": "Coin of Enthusiastic Patrons",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Lambert acquired these two silver coins through trade with a fellow magus. Each coin bears a crown on one side and a likeness of Mercere on the other. The image of Mercere is laughing on the Coin of Enthusiastic Patrons, and grimacing on the Coin of Petulant Customers. Each of the two coins is a lesser enchanted device created with three pawns of vis. Lambert does not always keep these items to himself; rather they are frequently held by other members of his family. Lambert finds that the most valuable use of the coins is not in using them to strike advantageous bargains, but in allowing his family to receive copious accurate feedback regarding what people think of their merchandise (indeed, frequent use of the coins could lead to Warping of his family).</p>",
+    "source": "MoH",
+    "page": 68,
+    "indexKey": "coin-of-enthusiastic-patrons",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "6IWAVCNsCvxTL3jQ",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Blessing of Enthusiastic Patrons",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "6IWAVCNsCvxTL3jQ",
+          "system": {
+            "description": "<p>When the coin enchanted with Blessing of Enthusiastic Patrons is touched to the wall of a room, the coin enchants the room to alter the proclivities of people within it. People within the enchanted room are compelled to dwell on and talk about the positive and desirable qualities of any merchandise that is shown or discussed. Use of this effect adds a modifier of −6 to any Bargain rolls made by purchasers affected by the spell.</p><p>(Effect: Base 10, +1 Touch +2 Room)</p>",
+            "source": "MoH",
+            "page": 68,
+            "indexKey": "blessing-of-enthusiastic-patrons",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": -2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "coins-of-loose-tongued-patrons",
+      "line": 5631
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Hui8jxOWRotCFbC4"
+}

@@ -1,0 +1,143 @@
+{
+  "_id": "9z6aMcDOFCuSbWRI",
+  "name": "A Denarius to Hold the Recalled Centurion",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>An antique Roman silver coin, a denarius, is instilled with the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.ZVctX2X9wbQ7R1CZ]{Imprison a Ghost in a Vessel}</em>, which forces a ghost inside the silver coin. The silver coin is place on the floor of the room in which the ghost is present, and once the command word is spoken, the magic targets the room and the enclosed ghost.</p>",
+    "source": "HP",
+    "page": 100,
+    "indexKey": "a-denarius-to-hold-the-recalled-centurion",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "5EIFqGSGWLTteByK",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base6",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "A Denarius to Hold the Recalled Centurion",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "5EIFqGSGWLTteByK",
+          "system": {
+            "description": "<p>An antique Roman silver coin, a denarius, is instilled with the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.ZVctX2X9wbQ7R1CZ]{Imprison a Ghost in a Vessel}</em>, which forces a ghost inside the silver coin. The silver coin is place on the floor of the room in which the ghost is present, and once the command word is spoken, the magic targets the room and the enclosed ghost.</p><p>(Base 5, +1 Touch, +2 Sun, +2 Room; +1 frequency, +3 environmental trigger, +10 penetration.)</p>",
+            "source": "HP",
+            "page": 100,
+            "indexKey": "a-denarius-to-hold-the-recalled-centurion",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 20,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "a-denarius-to-hold-the-recalled-centurion",
+      "review": [
+        "A Denarius to Hold the Recalled Centurion: Base note's magnitudes (6) ≠ the 5 the level needs",
+        "A Denarius to Hold the Recalled Centurion: Base note's item modifiers (+13) ≠ fields (+14)"
+      ],
+      "line": 4495
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!9z6aMcDOFCuSbWRI"
+}

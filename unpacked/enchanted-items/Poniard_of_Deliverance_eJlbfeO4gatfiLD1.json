@@ -1,0 +1,139 @@
+{
+  "_id": "eJlbfeO4gatfiLD1",
+  "name": "Poniard of Deliverance",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Tolides deployed an almost-identical dagger during his apprenticeship, but that weapon was confiscated by the Quaesitores at the time he turned in his former master. It had to be reconstructed from scratch by the now-ownerless magus. Although Tolides usually shuns open combat as worthy only of fools, he sometimes still succumbs to his predatory nature, and makes use of melee weapons instead of ranged magic to deal with an opponent face to face.</p>\n<p>The Lab Total used to create this Lesser Enchantment includes a +2 shape bonus for Precise Destruction for daggers. It cost two pawns of vis to create.</p>",
+    "source": "MoH",
+    "page": 134,
+    "indexKey": "poniard-of-deliverance",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "6uamesflcXCIQD8W",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Appliance of Wrath",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "6uamesflcXCIQD8W",
+          "system": {
+            "description": "<p>When activated by quickly flicking it in the wielder’s wrist, this dagger works as a medium for the embedded spell of destruction. Upon touching its target, the narrow blade deals a Light Wound in addition to any damage that is caused by the physical aspect of the weapon.</p><p>(Effect: Base 5, +1 Touch; +5 penetration, +5 24/day)</p>",
+            "source": "MoH",
+            "page": 134,
+            "indexKey": "appliance-of-wrath",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "5",
+            "penetration": 10,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "poniard-of-deliverance",
+      "line": 10726
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!eJlbfeO4gatfiLD1"
+}

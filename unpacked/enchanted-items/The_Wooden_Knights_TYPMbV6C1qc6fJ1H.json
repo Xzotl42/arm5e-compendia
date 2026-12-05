@@ -1,0 +1,211 @@
+{
+  "_id": "TYPMbV6C1qc6fJ1H",
+  "name": "The Wooden Knights",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This pair of wooden knight puppets (each about two feet high) are invested items. The knights are each invested with two effects, one to read the thoughts of a puppeteer, and the other to move the wooden puppet about. The idea is that two characters can mentally command the knights to fight each other. (18 pawns)</p>",
+    "source": "ML",
+    "page": 111,
+    "indexKey": "the-wooden-knights",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 2,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "mztmCf45DpvuYTsn",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Read the Master’s Thoughts",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/me.png",
+          "receptacleId": "mztmCf45DpvuYTsn",
+          "system": {
+            "description": "<p>This effect reads the thoughts of the puppeteer.</p><p>(Effect: Base 15, +3 Sight, +1 Concentration; +5 item maintains Concentration, +10 unlimited uses)</p>",
+            "source": "ML",
+            "page": 111,
+            "indexKey": "read-the-masters-thoughts",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "me"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "sight"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 15,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Move the Limbs",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "mztmCf45DpvuYTsn",
+          "system": {
+            "description": "<p>This effect moves the puppet at the puppeteer’s direction. If the skill of this direction needs to be determined use the puppeteer’s Finesse Score in any relevant rolls.</p><p>(Effect: Base 4, +1 Concentration; +5 item maintains Concentration, +10 unlimited uses, +3 Linked trigger)</p>",
+            "source": "ML",
+            "page": 111,
+            "indexKey": "move-the-limbs",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "Linked trigger",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "SIy6h0tnN6hNz429",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "mythic-locations",
+      "anchor": "the-wooden-knights",
+      "review": [
+        "Read the Master’s Thoughts: Base note's magnitudes (3) ≠ the 4 the level needs",
+        "Read the Master’s Thoughts: Base note's item modifiers (+16) ≠ fields (+15)",
+        "Move the Limbs: Base note's magnitudes (0) ≠ the 1 the level needs",
+        "Move the Limbs: Base note's item modifiers (+19) ≠ fields (+18)"
+      ],
+      "line": 5212
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!TYPMbV6C1qc6fJ1H"
+}

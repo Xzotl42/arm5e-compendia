@@ -1,0 +1,271 @@
+{
+  "_id": "opLiX0AOkb0g5gW0",
+  "name": "The Labyrinth of the Open Mind",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Marcus has enchanted the floor to his laboratory to assist in his magical investigations. It is made from two types of wood, one pale and the other stained dark. The complex pattern produced at Marcus’ exacting instructions forms a labyrinth, and Marcus’ sanctum has been arranged so that items of furniture and pieces of laboratory equipment are located in mystically significant locations. Each “path” of the interlaced design is enchanted with a different effect, all of which are designed to provide magical enhancements to his laboratory activities (see @ArsBook[covenants.qVY21dCbiwrf28rA#laboratory-features p=121 title=\"Covenants\"]{Covenants , page 121} for details of Magic Items for Laboratories).</p>\n<p>The floor was prepared with 10 pawns of Vim vis (a huge item made of wood). It has been enchanted with three effects that occupy 9 pawns’ worth of space.</p>",
+    "source": "MoH",
+    "page": 85,
+    "indexKey": "the-labyrinth-of-the-open-mind",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "ADMBqs8qLMfuPvhn",
+          "sizeMultiplier": "huge",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Path to Serendipitous Discovery",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/vi.png",
+          "receptacleId": "ADMBqs8qLMfuPvhn",
+          "system": {
+            "description": "<p>Everything in Marcus’ sanctum is tainted slightly with magic. This gives him a +2 laboratory specialization in Experimentation, but unfortunately has the unintended side effect of increasing its Warping Score by 1.</p><p>(base 3, +1 Touch, +2 Sun, +2 Room; +1 2/day, +3 environmental trigger)</p>",
+            "source": "MoH",
+            "page": 85,
+            "indexKey": "path-to-serendipitous-discovery",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "vi"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "environmental trigger",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Path to Enlightened Operations",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "ADMBqs8qLMfuPvhn",
+          "system": {
+            "description": "<p>Items made of animal products — like most of Marcus’ custom-built laboratory equipment — are supported in the air wherever they are released, and maintained there until plucked free. If left floating, Marcus’ tools slowly move, aligning themselves into propitious arrangements that actually enhance the activity in question. This enchantment gives Marcus’s laboratory a +1 General Quality.</p><p>(base 1, +1 Touch, +1 Conc, +2 Room; +10 unlimited/day, +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 85,
+            "indexKey": "path-to-enlightened-operations",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Path of Shadows Beneath the Skin",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "ADMBqs8qLMfuPvhn",
+          "system": {
+            "description": "<p>This effect grants the target the ability to see the internal organs of humans or animals as a magical sense. This greatly enhances laboratory operations employing Corpus or Animal (or, indeed, both), granting a +2 laboratory specialization in both Arts.</p><p>(base 5, +1 Conc, +4 Vision, +1 Animal requisite; +5 item maintains concentration)</p>",
+            "source": "MoH",
+            "page": 85,
+            "indexKey": "path-of-shadows-beneath-the-skin",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": true,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "sight"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "the-labyrinth-of-the-open-mind",
+      "line": 6980
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!opLiX0AOkb0g5gW0"
+}

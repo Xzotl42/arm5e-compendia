@@ -5,7 +5,7 @@
   "system": {
     "description": "<p>The character cannot easily withstand pain and fatigue. Increase the penalties for reduced Fatigue levels by one point, and increase the total penalty from wounds the character has received by one point. You also suffer a –3 penalty on rolls for the character to resist pain.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 135,
     "indexKey": "low-tolerance",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -17,7 +17,110 @@
     "tainted": false,
     "ownership": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Fatigue and wound penalties +1",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.fatigue.weary.number",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.fatigue.tired.number",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.fatigue.dazed.number",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.penalties.wounds.light",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.penalties.wounds.medium",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.penalties.wounds.heavy",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "fatigue",
+            "fatigue",
+            "fatigue",
+            "wounds",
+            "wounds",
+            "wounds"
+          ],
+          "subtype": [
+            "weary",
+            "tired",
+            "dazed",
+            "light",
+            "medium",
+            "heavy"
+          ],
+          "option": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "fEE68XYS9FpPa5HI",
+      "origin": null,
+      "_key": "!items.effects!4kZEBJvbh92xARs7.fEE68XYS9FpPa5HI"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {

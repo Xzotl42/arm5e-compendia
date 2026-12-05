@@ -1,0 +1,205 @@
+{
+  "_id": "bu1j1MVYuubI3kTf",
+  "name": "Loom of the Kabouters",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This beautiful loom is expertly made from elm and is a vertical loom, a relatively recent introduction into Mythic Europe from the East. Every component is made from carefully carved wood; it does not have a single metal hinge, nail, or bolt. The only components that are not wooden are the stone weights keeping the warp threads taut during weaving, and these can be easily removed. The kabouters after whom the loom is named are a diminutive race of urban faeries from Julia’s Flemish homeland, and she thought it appropriate to honor their skill in naming the item. The loom is a huge item of wood, and thus was prepared with ten pawns of Vim vis, of which six spaces still remain.</p>",
+    "source": "MoH",
+    "page": 58,
+    "indexKey": "loom-of-the-kabouters",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "1M4yPhQFzp5gZ7qD",
+          "sizeMultiplier": "huge",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Loom of Elfin Proportions",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "1M4yPhQFzp5gZ7qD",
+          "system": {
+            "description": "<p>The loom can be shrunk to a tenth of its former size in each dimension, entailing a thousand-fold reduction in weight. Whereas it once stood six feet high, it is now only seven inches tall and can be easily carried in a backpack. Julia has a special box in which she keeps the shrunken loom so that none of the components will be lost or damaged in transit.</p>\n<p>This spell is designed based on the <em>@UUID[Compendium.arm5e-compendia.spells.Item.ZFqMytogo9qwUidV]{Object of Increased Size}</em> spell (@ArsBook[arm5-core.kP315QezhjDfG8NY#object-of-increased-size p=154 alt=arm5-de.fiWLL2fhZq9Eqg0Z#object-of-increased-size title=\"Ars Magica Fifth Edition\"]{ArM5 , page 154} / @ArsBook[arm5-de.fiWLL2fhZq9Eqg0Z#object-of-increased-size p=361 alt=arm5-core.kP315QezhjDfG8NY#object-of-increased-size title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 361}), but has an extra magnitude of complexity to make the loom shrink to a smaller size than allowed by that spell.</p><p>(base 4, +1 Conc, +1 size, +1 complexity; +5 item maintains concentration, +3 6 per day)</p>",
+            "source": "MoH",
+            "page": 59,
+            "indexKey": "loom-of-elfin-proportions",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 1,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "3",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Panorama of the Heinzelmännchen",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/an.png",
+          "receptacleId": "1M4yPhQFzp5gZ7qD",
+          "system": {
+            "description": "<p>The loom weaves wool into an intricate tapestry described when the effect is triggered. The operator’s skill at describing the effect in magical terms determines the quality of the tapestry; a Finesse roll of Ease Factor 12 is the minimum for a simple scene of standard quality. More-complex designs require higher Ease Factors. The finished tapestry can be any size up to one hundred square paces, and is woven exceptionally quickly rather than literally in a moment. The Heinzelmännchen are German brownies who are skilled at making clothes and weaving cloth.</p><p>(base 1, +1 Touch, +2 Group, +1 size, +1 intricacy)</p>",
+            "source": "MoH",
+            "page": 59,
+            "indexKey": "panorama-of-the-heinzelmannchen",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "an"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "group"
+            },
+            "targetSize": 1,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "loom-of-the-kabouters",
+      "line": 5011
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!bu1j1MVYuubI3kTf"
+}

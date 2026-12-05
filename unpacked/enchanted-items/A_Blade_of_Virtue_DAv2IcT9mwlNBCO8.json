@@ -1,0 +1,139 @@
+{
+  "_id": "DAv2IcT9mwlNBCO8",
+  "name": "A Blade of Virtue",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This excellent quality long sword has a +2 bonus to both attack and defend. But it has also been enchanted by a magical craftsman with the following effect, granting a further +1 to both attack and defend when wielded by its intended owner.</p>\n<p>The blade is enchanted for a specific individual, likely to be the knight who wins one of Geoffroi’s tournaments, and takes a number of seasons to complete. If the raw materials for the blade are first treated as per the alchemical steel described in @ArsBook[art-and-academe.Q4XYcsWm0FpJPv9n#refrigerant-salt p=76 title=\"Art & Academe\"]{Art & Academe , page 76}, the sword naturally gains a further +2 bonus to damage. Truly a prize worth winning.</p>",
+    "source": "Ant",
+    "page": 22,
+    "indexKey": "a-blade-of-virtue",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "60zrBZRXdWw1tCHG",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Rarefied Blade",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "60zrBZRXdWw1tCHG",
+          "system": {
+            "description": "<p>In the hands of its intended owner, and upon the secret incantation being spoken, the sword’s property of weight is altered such that it is lighter and more balanced in the hand. This grants +1 to both attack and defense.</p>\n<p>When the effect is active, the sword has a Penetration of 0 and is resisted by any character or creature with a Magic Resistance of 0 or greater.</p><p>(Base 3, +2 Sun, +2 metal)</p>",
+            "source": "Ant",
+            "page": 22,
+            "indexKey": "the-rarefied-blade",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "personal"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 2,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ge3GlN4tqddOOqw5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "antagonists",
+      "anchor": "a-blade-of-virtue",
+      "line": 947
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!DAv2IcT9mwlNBCO8"
+}

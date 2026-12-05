@@ -1,0 +1,139 @@
+{
+  "_id": "QZqlDQP3tcenHtkh",
+  "name": "The Instant Breach",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Triggered when touching a stone wall, this Charged Item destroys a section of that wall. It destroys 270 cubic feet of stone; enough to make a 6 foot diameter breach in a castle wall that is 10 feet thick, or 10 feet in diameter in wall that is 3 feet thick.</p>\n<p>The charges are usually placed into separate boulders which are flung in groups by a trebuchet along with ordinary rocks.</p>",
+    "source": "TME",
+    "page": 126,
+    "indexKey": "the-instant-breach",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "charged",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "qb4l0rVozzpZ6N9Y",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base1",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Instant Breach",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "qb4l0rVozzpZ6N9Y",
+          "system": {
+            "description": "<p>Triggered when touching a stone wall, this Charged Item destroys a section of that wall. It destroys 270 cubic feet of stone; enough to make a 6 foot diameter breach in a castle wall that is 10 feet thick, or 10 feet in diameter in wall that is 3 feet thick.</p>\n<p>The charges are usually placed into separate boulders which are flung in groups by a trebuchet along with ordinary rocks.</p><p>(Base 3, +1 Touch, +1 Part, +1 affect stone, +1 Size)</p>",
+            "source": "TME",
+            "page": 126,
+            "indexKey": "the-instant-breach",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "part"
+            },
+            "targetSize": 1,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "6r7ggNCT597BGOis",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "transforming-mythic-europe",
+      "anchor": "the-instant-breach",
+      "line": 4791
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!QZqlDQP3tcenHtkh"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "Kxi8tM6kSg5LQfJv",
+  "name": "The Distant Council Chamber",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Magi living in the Great Tower may not necessarily spend their time together as magi in other covenants do, but they must still come together for councils to decide covenant and tower business. To facilitate this, each magus in the tower can create an enchanted wooden circle that is set into the floor of his sanctum or another chamber of his choosing. This forms part of the floor but is well defined through an outer ring.</p>\n<p>The wooden ring has an arcane connection to a further remote iron ring set into the floor of the council chamber, which could be anywhere within the tower. When the magus enters the circle set into his chambers, his image and the image of everything else within that circle is displayed in the remote, central circle. In addition, everything visible within that remote circle is also copied and made visible to the magus. In this way, as magi join the council, they become visible to those already in session.</p>",
+    "source": "HP",
+    "page": 43,
+    "indexKey": "the-distant-council-chamber",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "YczLFbqxQz84ZFHt",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Convening the Council",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "YczLFbqxQz84ZFHt",
+          "system": {
+            "description": "<p>Projects the image, affecting of all the senses, of everything in this circle into another circle to which it has an arcane connection. The Intellego requisite also shows the contents of the remote circle, linked through the arcane connection present in the device, including all magically created species. It operates over all five senses, so that the magus in his own circle can see, hear, touch, smell, and taste everything that is projected into the distant council chamber.</p>\n<p>Note, the species given off by the magus in the circle are not encumbered or inhibited by his Parma Magica and can therefore be sent from the local circle to the remote target. This is essentially an application of the common Haunt of the Living Ghost spell (@ArsBook[arm5-core.RKzNYIhcdbCQwmpu#haunt-of-the-living-ghost p=144 alt=arm5-de.TCUxpkV6cKxaZ81q#haunt-of-the-living-ghost title=\"Ars Magica Fifth Edition\"]{ArM5 , page 144} / @ArsBook[arm5-de.TCUxpkV6cKxaZ81q#haunt-of-the-living-ghost p=348 alt=arm5-core.RKzNYIhcdbCQwmpu#haunt-of-the-living-ghost title=\"Ars Magica Definitive Edition\"]{Definitive Edition, page 348}) in device form.</p><p>(Base 5, +4 Arcane Connection, +2 Sun, +2 for moving images, +1 intricacy, +1 Intellego requisite; +1 for 2/day, +3 triggered at sunrise and sunset)</p>",
+            "source": "HP",
+            "page": 44,
+            "indexKey": "convening-the-council",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": true,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "circle"
+            },
+            "targetSize": 0,
+            "complexity": 4,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 5,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise and sunset",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-distant-council-chamber",
+      "line": 1857
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Kxi8tM6kSg5LQfJv"
+}

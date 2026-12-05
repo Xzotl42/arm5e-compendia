@@ -1,0 +1,103 @@
+{
+  "_id": "leeYVw0SZhM4aMnA",
+  "name": "Sure Traveler",
+  "type": "virtue",
+  "img": "systems/arm5e/assets/icons/VF/heroic.svg",
+  "system": {
+    "description": "<p>As long as you have traveled the route before, you never become lost on a journey, and you may add +3 to any Survival rolls based on finding your way through unfamiliar terrain. You are never adversely affected by weather, bad roads, or other negative travel conditions; you can muddle through no matter what, making nearly the same time as you would in ideal circumstances. If you are leading other travelers you can speed the journey for all of you by encouraging them to match your pace. This does not apply when you do not control of the means of travel (riding in a cart, traveling by ship); then you are at the mercy of your driver.</p>",
+    "source": "HoH:TL",
+    "page": 107,
+    "type": "heroic",
+    "impact": {
+      "value": "minor"
+    },
+    "indexKey": "sure-traveler",
+    "review_status": "toReview",
+    "reviewer": "",
+    "hidden": false,
+    "tainted": false
+  },
+  "effects": [
+    {
+      "name": "+3 Survival to find the way",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": 3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "tdavyPSDthAXCynX",
+      "origin": null,
+      "_key": "!items.effects!leeYVw0SZhM4aMnA.tdavyPSDthAXCynX"
+    }
+  ],
+  "folder": "eCAbh566qMF3sg2g",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hoh-true-lineages",
+      "anchor": "sure-traveler"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!leeYVw0SZhM4aMnA"
+}

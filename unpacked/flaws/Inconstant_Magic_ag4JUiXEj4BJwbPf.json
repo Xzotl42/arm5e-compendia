@@ -5,7 +5,7 @@
   "system": {
     "description": "<p>The character’s magic is easily distracted, and it stutters and starts. Spells that require his guidance (e.g. concentration, or aimed spells) after being cast are not immediately responsive, as if the character must focus the spell’s attention, and spells that are triggered by a condition (such as <em>Waiting Spells </em>or enchanted devices) take about two minutes to activate, as if the magic had wandered off when the caster was not watching it carefully. Any magic items he creates with constant effects are interrupted at sunrise and sunset; the magic is not seamless. The character suffers a –3 penalty to all Finesse rolls.</p>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 134,
     "indexKey": "inconstant-magic",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -17,7 +17,65 @@
     "tainted": false,
     "ownership": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Finesse -3",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.skills.finesse.bonus",
+            "value": -3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "bonusArcaneAbility"
+          ],
+          "subtype": [
+            "finesse"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "f8xxj5TkR7BGYevW",
+      "origin": null,
+      "_key": "!items.effects!ag4JUiXEj4BJwbPf.f8xxj5TkR7BGYevW"
+    }
+  ],
   "folder": "8FTSMAxaThguRoxc",
   "flags": {},
   "_stats": {

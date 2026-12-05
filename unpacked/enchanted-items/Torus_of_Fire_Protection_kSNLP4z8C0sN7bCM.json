@@ -1,0 +1,139 @@
+{
+  "_id": "kSNLP4z8C0sN7bCM",
+  "name": "Torus of Fire Protection",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>An inconspicuous pendant, this enchanted item comes in the form of a small, brown torus made of fired clay. For Tolides, it serves as a constant means of protection against fire as long as the size of the threat does not exceed the size of a campfire.</p>\n<p>The Lab Total used to create this Lesser Enchantment includes a +4 material bonus for protection from fire for fired clay, and +4 for knowing <em>@UUID[Compendium.arm5e-compendia.spells.Item.053IrZA8KjgoybTC]{Extinguish the Abhorrent Flame}</em>, a similar spell. The enchantment cost two pawns of vis.</p>",
+    "source": "MoH",
+    "page": 134,
+    "indexKey": "torus-of-fire-protection",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "vCJnN4e0SBhFgJxS",
+          "sizeMultiplier": "small",
+          "materialBase": "base3",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Quench the Open Fire",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "vCJnN4e0SBhFgJxS",
+          "system": {
+            "description": "<p>Small mundane fires that come into contact with the item are extinguished, as are magical flames that do not exceed +5 damage. Because it is the enchanted item that must be bathed in flames to extinguish a fire, and not the person who wears it, the pendant should be worn on top of the user’s clothes, and not underneath.</p><p>(Effect: Base 4, +1 Touch; +10 unlimited uses)</p>",
+            "source": "MoH",
+            "page": 134,
+            "indexKey": "quench-the-open-fire",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "moment"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "YB2qaFqrqctfIRIS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "magi-of-hermes",
+      "anchor": "torus-of-fire-protection",
+      "line": 10712
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!kSNLP4z8C0sN7bCM"
+}

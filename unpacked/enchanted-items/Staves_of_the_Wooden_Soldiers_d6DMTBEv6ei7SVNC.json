@@ -1,0 +1,346 @@
+{
+  "_id": "d6DMTBEv6ei7SVNC",
+  "name": "Staves of the Wooden Soldiers",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Throughout Coeris there are many human-sized wooden mannequins. These mannequins are dressed in armor and carry weapons. Several of the wooden features on each mannequin, such as eyes and hair and fingernails, are detachable. At any given time, one detachable object from each mannequin is stored with the Staves of the Wooden Soldiers to function as an arcane connection to the mannequin. The particular feature of each mannequin held with the staves is switched regularly to keep the arcane connection from decaying. Note that, as the arcane connections loaded into the staves in this room have been in the Twilight Void, they have not decayed, as no time has passed for them.</p>\n<p>The Staves of Wooden Soldiers are used to animate and control these mannequins to be used against threats to the covenant. Hermanus hoped that many of the weapons that the enemies of Coeris would employ would be ineffective when used against senseless wooden dolls that were immune to pain, rather than against human soldiers. It was also realized that chunks of human-shaped wood were far easier for the House to replace than trained soldiers. In fact, it was assumed that, when used, the mannequins would be destroyed frequently; as a result, there are large supplies of the mannequins at Coeris.</p>\n<p>Each Staff of the Wooden Soldiers is an invested device, created from a thick hazel wood staff with an eye of crafted silver mounted on the top. On each staff there is a small chamber near the top where an arcane connection to one of the wooden dolls can be inserted. The two staves located in the receiving room contain arcane connections to the mannequins located in the spare laboratory. The staff located in Hermanus' lab contains a connection to the remains of the mannequin that Hermanus used to explore the sea floor. The staves were opened with 14 pawns of vis. Each is enchanted with four powers. These powers fill up all of the staves’ 14-pawn capacity.</p>",
+    "source": "LH",
+    "page": 112,
+    "indexKey": "staves-of-the-wooden-soldiers",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "major",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "iTFq0XUpenUglSs6",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Pretense of Humanity",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "iTFq0XUpenUglSs6",
+          "system": {
+            "description": "<p>The target mannequin changes in appearance to resemble a human the same size as the mannequin.</p><p>(Effect: Base 1, +4 Arcane connection, +1 Concentration; Modifications, +5 levels item maintains concentration, +4 levels 12 uses per day)</p>",
+            "source": "LH",
+            "page": 112,
+            "indexKey": "pretense-of-humanity",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "mu"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Animate Mannequin",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/he.png",
+          "receptacleId": "iTFq0XUpenUglSs6",
+          "system": {
+            "description": "<p>The target mannequin moves under the command of the staff’s holder. The mannequin moves as if it were the holder, it uses the holder’s Dexterity, Quickness, and Abilities. Mannequins have a Strength score of +3 and do not suffer damage in the same manner as living beings. However, it is possible to remove a limb from a mannequin (at least the ones used in Coeris and the laboratory complex) with any blow that has a damage value of 10 or more (19 or more on the armored mannequins in the complex). Weapons used in melee by the mannequins are resisted by Magic Resistance; mannequins are frequently armed with crossbows which are not hindered by Magic Resistance, because the bolts are not being driven by a magical force.</p><p>(Effect: Base 3, +4 Arcane connection, +1 Concentration, +1 complexity; Modifications, +5 levels item maintains concentration, +4 levels 12 uses per day)</p>",
+            "source": "LH",
+            "page": 112,
+            "indexKey": "animate-mannequin",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "he"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "View from the Mannequin",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "iTFq0XUpenUglSs6",
+          "system": {
+            "description": "<p>Upon activation, the holder’s sense of sight is transferred from his present location to the location of the object to which the staff carries an arcane connection. This effect allows the wearer to see his surroundings as though he were at the location of the targeted object (including being able to see creatures with Magic Resistance). The spell does not enhance the wielder’s natural sight, it only transfers the location of it.</p>\n<p>The target is based on Room but is more complex as it allows the staff’s holder to see as if he were actually in the item’s location (into adjacent rooms, out of windows and such).</p><p>(Effect: Base 1, +4 Arcane connection, +1 Concentration, +3 Special target based on Room, and one grade higher; Modifications, +5 levels item maintains concentration, + 4 levels 12 uses per day)</p>",
+            "source": "LH",
+            "page": 113,
+            "indexKey": "view-from-the-mannequin",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "special"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Ears of the Mannequin",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/im.png",
+          "receptacleId": "iTFq0XUpenUglSs6",
+          "system": {
+            "description": "<p>Upon activation, the holder’s sense of hearing is transferred from his present location to the location of the object to which the staff carries an arcane connection. This effect allows the wearer to hear his surroundings as though he were at the location of the targeted object (including being able to hear creatures with Magic Resistance). The spell does not enhance the wielder’s natural hearing, it only transfers the location of it.</p>\n<p>The target is based on Room but is more complex as it allows the staff’s holder to hear as if he were actually in the item’s location, into adjacent rooms, out of windows and such.</p><p>(Effect: Base 1, +4 Arcane connection, +1 Concentration, +3 Special target based on Room +1; Modifications, +5 levels item maintains concentration, + 4 levels 12 uses per day)</p>",
+            "source": "LH",
+            "page": 113,
+            "indexKey": "ears-of-the-mannequin",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "in"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "im"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "arc"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "special"
+            },
+            "targetSize": 0,
+            "complexity": 3,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 1,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "iQKEIha30wHYO00R",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "legends-of-hermes",
+      "anchor": "staves-of-the-wooden-soldiers",
+      "review": [
+        "Pretense of Humanity: Base note's magnitudes (4) ≠ the 5 the level needs",
+        "Pretense of Humanity: Base note's item modifiers (+10) ≠ fields (+9)",
+        "Animate Mannequin: Base note's magnitudes (5) ≠ the 6 the level needs",
+        "Animate Mannequin: Base note's item modifiers (+10) ≠ fields (+9)",
+        "View from the Mannequin: Base note's magnitudes (7) ≠ the 8 the level needs",
+        "View from the Mannequin: Base note's item modifiers (+10) ≠ fields (+9)",
+        "Ears of the Mannequin: Base note's item modifiers (+10) ≠ fields (+9)"
+      ],
+      "line": 4586
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!d6DMTBEv6ei7SVNC"
+}

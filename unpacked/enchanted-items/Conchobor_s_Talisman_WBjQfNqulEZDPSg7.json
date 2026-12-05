@@ -1,0 +1,347 @@
+{
+  "_id": "WBjQfNqulEZDPSg7",
+  "name": "Conchobor’s Talisman",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>Conchobor enchanted a bronze glove, created for him by a smith of the Túatha Dé Danann. The bronze was smelted in fires fueled by exotic citrus woods from far across the seas and the glove was as supple as calf-leather. Before he took this wondrous item into his laboratory, however, he had Faventinus of Verditius carefully replace each rivet with one made of iron.</p>\n<p>He then opened the device for enchantment and with its first effect invested took it to the Túatha Dé Danann. He tried to use its new power to best his allies, to become their master, but he misjudged their power and their response was swift. They caused the glove to grow and to fuse with his flesh such that it now covers his left arm from shoulder to finger tip. The pain of that experience stays with him still as does the memory that the Túatha Dé Danann still hold a powerful Arcane Connection to him: a coin forged by Ruadan of the Túatha Dé Danann from Conchobor’s pain.</p>",
+    "source": "TtA",
+    "page": 104,
+    "indexKey": "conchobors-talisman",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "talisman",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "loh73zESnEveQ1U2",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base5",
+          "desc": "",
+          "prepared": true
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Guiding Hand",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "loh73zESnEveQ1U2",
+          "system": {
+            "description": "<p>Causes pain to people or creatures normally affected by Corpus effects, such as faeries that adopt human forms and identities.</p><p>(Effect: Base 4, +2 Voice, +1 Concentration; Modifications: +11 for +22 Penetration, +4 for 12/day)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "the-guiding-hand",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 22,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Bring the Light",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "loh73zESnEveQ1U2",
+          "system": {
+            "description": "<p>Like Lamp without Flame, Conchobor’s arm gives off a white light, illuminating an area about ten paces across. Once triggered, the device maintains concentration.</p><p>(Effect: Base 4, +1 Touch, +1 Concentration; Modifications: +4 for 12/day, +5 device maintains concentration)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "bring-the-light",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "cr"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "4",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "Banish the Light",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/ig.png",
+          "receptacleId": "loh73zESnEveQ1U2",
+          "system": {
+            "description": "<p>As the spell Well Without Light, all light is magically subdued in the target structure. Creo Ignem effects greater than level 20 can overcome this magical darkness.</p><p>(Effect: Base 3, +1 Touch, +1 Concentration, +3 Structure; +5 device maintains concentration)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "banish-the-light",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "pe"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "ig"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "struct"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        },
+        {
+          "name": "This Room is Mine to Command",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "loh73zESnEveQ1U2",
+          "system": {
+            "description": "<p>Allows Conchobor to remotely manipulate items in his environment as though he had Strength +5. Particularly fine control requires Finesse stress rolls against Ease Factors of 12 or more.</p><p>(Effect: Base 3, +1 Touch, +1 Concentration, +2 Room; Modifications: +5 device maintains concentration, +10 unlimited use)</p>",
+            "source": "TtA",
+            "page": 104,
+            "indexKey": "this-room-is-mine-to-command",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "room"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": true,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "gkR2fTKX7TmtKqEI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "through-the-aegis-developed-covenants",
+      "anchor": "conchobors-talisman",
+      "review": [
+        "The Guiding Hand: Base note's magnitudes (2) ≠ the 3 the level needs",
+        "The Guiding Hand: Base note's item modifiers (+16) ≠ fields (+15)",
+        "Bring the Light: Base note's magnitudes (1) ≠ the 2 the level needs",
+        "Bring the Light: Base note's item modifiers (+10) ≠ fields (+9)",
+        "Banish the Light: Base note's magnitudes (4) ≠ the 5 the level needs",
+        "Banish the Light: Base note's item modifiers (+6) ≠ fields (+5)",
+        "This Room is Mine to Command: Base note's magnitudes (3) ≠ the 4 the level needs",
+        "This Room is Mine to Command: Base note's item modifiers (+16) ≠ fields (+15)"
+      ],
+      "line": 7960
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!WBjQfNqulEZDPSg7"
+}

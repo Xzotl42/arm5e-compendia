@@ -1,0 +1,143 @@
+{
+  "_id": "f0jMDEIeD620Rg85",
+  "name": "The Laborer’s Rest",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This small wooden wand allows the wielder to move blocks of stone with the power of his voice. The blocks are hefted into the air by magical forces, following their master’s commands.</p>",
+    "source": "HP",
+    "page": 41,
+    "indexKey": "the-laborers-rest",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "0Yhcg245SWaS4FdU",
+          "sizeMultiplier": "small",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Laborer’s Rest",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/te.png",
+          "receptacleId": "0Yhcg245SWaS4FdU",
+          "system": {
+            "description": "<p>This small wooden wand allows the wielder to move blocks of stone with the power of his voice. The blocks are hefted into the air by magical forces, following their master’s commands.</p>\n<p>Use of this device adds +1 to the mason’s Craft: Mason when determining how long construction takes.</p><p>(Base 3, +2 Voice, +1 Concentration, +1 stone; +10 for unlimited use)</p>",
+            "source": "HP",
+            "page": 41,
+            "indexKey": "the-laborers-rest",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "te"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "conc"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 3,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "10",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-laborers-rest",
+      "review": [
+        "The Laborer’s Rest: Base note's magnitudes (3) ≠ the 4 the level needs",
+        "The Laborer’s Rest: Base note's item modifiers (+11) ≠ fields (+10)"
+      ],
+      "line": 1759
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!f0jMDEIeD620Rg85"
+}

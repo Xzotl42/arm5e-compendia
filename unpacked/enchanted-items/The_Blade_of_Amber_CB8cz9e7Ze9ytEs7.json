@@ -1,0 +1,139 @@
+{
+  "_id": "CB8cz9e7Ze9ytEs7",
+  "name": "The Blade of Amber",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This dagger made of amber is instilled with the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.S1TPGjIdFSL6Qc0F]{Animate the Slumbering Corpse}</em>. Because the corpse does not have Magic Resistance, the spell-like effect does not need Penetration.</p>",
+    "source": "HP",
+    "page": 101,
+    "indexKey": "the-blade-of-amber",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "PrD9jXbgyDosIfbc",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base12",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "The Blade of Amber",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/co.png",
+          "receptacleId": "PrD9jXbgyDosIfbc",
+          "system": {
+            "description": "<p>This dagger made of amber is instilled with the spell <em>@UUID[Compendium.arm5e-compendia.spells.Item.S1TPGjIdFSL6Qc0F]{Animate the Slumbering Corpse}</em>. Because the corpse does not have Magic Resistance, the spell-like effect does not need Penetration.</p><p>(Base 10, +2 Voice, +3 Moon, +1 Mentem requisite)</p>",
+            "source": "HP",
+            "page": 101,
+            "indexKey": "the-blade-of-amber",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "co"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": true,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "voice"
+            },
+            "duration": {
+              "value": "moon"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 1,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 10,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "0",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "the-blade-of-amber",
+      "line": 4537
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!CB8cz9e7Ze9ytEs7"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "qP2LyubhqKyadhlh",
+  "name": "Cutting the Waves",
+  "type": "item",
+  "img": "icons/commodities/treasure/token-engraved-blue-glowing.webp",
+  "system": {
+    "description": "<p>This device is a shaped wooden plank, attached to the stem, or leading edge, of the ship. The Rego Aquam enchantment breaks the waves ahead of the vessel, which eases the path of the ship through the water. Each wave is treated as an individual, rather than a part of a larger whole. This is by analogy with Rego Auram, which treats distinct winds as individuals.</p>",
+    "source": "HP",
+    "page": 71,
+    "indexKey": "cutting-the-waves",
+    "review_status": "toReview",
+    "reviewer": "",
+    "credits": "",
+    "quantity": 1,
+    "weight": 0,
+    "cost": {
+      "value": "n-a",
+      "amount": 0
+    },
+    "carried": false,
+    "state": "enchanted",
+    "enchantments": {
+      "author": "",
+      "year": 1220,
+      "season": "spring",
+      "attunementVisible": true,
+      "preparedBy": null,
+      "locked": false,
+      "state": "lesser",
+      "bonuses": [],
+      "aspects": [],
+      "capacities": [
+        {
+          "id": "ctlJA3yz7QIKxpUo",
+          "sizeMultiplier": "tiny",
+          "materialBase": "base2",
+          "desc": "",
+          "prepared": false
+        }
+      ],
+      "compounded": true,
+      "capacityMode": "sum",
+      "effects": [
+        {
+          "name": "Cutting the Waves",
+          "type": "enchantment",
+          "img": "systems/arm5e/assets/magic/aq.png",
+          "receptacleId": "ctlJA3yz7QIKxpUo",
+          "system": {
+            "description": "<p>This device is a shaped wooden plank, attached to the stem, or leading edge, of the ship. The Rego Aquam enchantment breaks the waves ahead of the vessel, which eases the path of the ship through the water. Each wave is treated as an individual, rather than a part of a larger whole. This is by analogy with Rego Auram, which treats distinct winds as individuals.</p>\n<p>The effect, once the captain and crew are familiar with the ship’s handling, is to improve its speed through the water. An unfamiliar crew or captain suffers a –1 penalty to any ship handling rolls for the first season working with the device, but once familiarized, they gain a +2 bonus to any sailing rolls and totals for speed.</p><p>(Base 4, +1 Touch, +2 Sun; +1 for 2/day, +3 triggered at sunrise/set)</p>",
+            "source": "HP",
+            "page": 71,
+            "indexKey": "cutting-the-waves",
+            "review_status": "toReview",
+            "reviewer": "",
+            "credits": "",
+            "technique": {
+              "value": "re"
+            },
+            "technique-req": {
+              "cr": false,
+              "in": false,
+              "mu": false,
+              "pe": false,
+              "re": false
+            },
+            "form": {
+              "value": "aq"
+            },
+            "form-req": {
+              "an": false,
+              "aq": false,
+              "au": false,
+              "co": false,
+              "he": false,
+              "ig": false,
+              "im": false,
+              "me": false,
+              "te": false,
+              "vi": false
+            },
+            "range": {
+              "value": "touch"
+            },
+            "duration": {
+              "value": "sun"
+            },
+            "target": {
+              "value": "ind"
+            },
+            "targetSize": 0,
+            "complexity": 0,
+            "enhancingRequisite": 0,
+            "general": false,
+            "levelOffset": 0,
+            "baseLevel": 4,
+            "baseEffectDescription": "",
+            "bonus": 0,
+            "bonusDesc": "",
+            "effectfrequency": "1",
+            "penetration": 0,
+            "maintainConc": false,
+            "environmentalTrigger": "triggered at sunrise/set",
+            "restrictedUse": "",
+            "linkedTrigger": "",
+            "charges": 0,
+            "hidden": false
+          }
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "folder": "ebkZIODBzEkycvlh",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "arm5e-books": {
+      "generated": true,
+      "book": "hermetic-projects",
+      "anchor": "cutting-the-waves",
+      "line": 3096
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!qP2LyubhqKyadhlh"
+}

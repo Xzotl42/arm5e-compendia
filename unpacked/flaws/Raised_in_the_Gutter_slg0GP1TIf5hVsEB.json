@@ -5,7 +5,7 @@
   "system": {
     "description": "<div class=\"el-p\"><p dir=\"auto\">This character was raised on the margins of society. She is able to use her social abilities normally with those of the lower and middle classes, but doesn’t know how to act among her “betters.” When using Charm or Guile, it is obvious that she’s from the bad part of town, and this makes convincing people to do what she wants harder (–3 on rolls). She can use Etiquette normally if she’s holding her social place (which means staying silent and doing exactly what she’s told) but suffers a –3 penalty if she tries to go beyond this.</p></div>",
     "source": "ArM5Def",
-    "page": 0,
+    "page": 142,
     "indexKey": "raised-in-the-gutter",
     "review_status": "reviewed",
     "reviewer": "xzotl",
@@ -16,7 +16,65 @@
     "hidden": false,
     "tainted": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "-3 Charm/Guile with social betters",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "ability",
+            "value": -3,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {
+        "arm5e": {
+          "type": [
+            "optionalRollBonus"
+          ],
+          "subtype": [
+            "ability"
+          ],
+          "option": [
+            null
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "arm5e",
+        "systemVersion": "3.0.1.23",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_id": "OcuZeMxcQYEaucZh",
+      "origin": null,
+      "_key": "!items.effects!slg0GP1TIf5hVsEB.OcuZeMxcQYEaucZh"
+    }
+  ],
   "folder": "UfPp46NPMX0jIrJv",
   "flags": {},
   "_stats": {
